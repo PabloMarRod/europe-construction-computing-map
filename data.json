@@ -78075,7 +78075,7 @@
     "geoSource": "nominatim:name",
     "city": "Beijing",
     "lastChecked": "2026-11-17",
-    "cost": "-",
+    "cost": "5000 - 6000",
     "computingTopics": [
       "BIM",
       "AI & Machine Learning",
@@ -78128,7 +78128,7 @@
     "geoSource": "nominatim:name",
     "city": "Beijing",
     "lastChecked": "2026-11-17",
-    "cost": "5000 - 10000",
+    "cost": "5000 - 114000",
     "computingTopics": [
       "BIM",
       "Construction Informatics",
@@ -78190,7 +78190,7 @@
     "geoSource": "nominatim:name",
     "city": "Beijing",
     "lastChecked": "2026-11-17",
-    "cost": "5000 - 10000",
+    "cost": "5000 - 30000",
     "computingTopics": [
       "BIM",
       "Digital Construction",
@@ -78297,7 +78297,7 @@
       "https://sem.tongji.edu.cn/semen/programs/undergraduate/bachelor-of-management-science/intelligent-building",
       "https://caup.tongji.edu.cn/bd/e0/c33362a310752/page.htm"
     ],
-    "cost": "6500 - 10000",
+    "cost": "6500 - 154000",
     "topics": [
       "BIM",
       "Digital Twins",
@@ -78539,7 +78539,7 @@
       "https://tm.hebut.edu.cn/docs/2024-10/bc13bd375a7945ab88fe10847953c8d5.pdf",
       "https://tm.hebut.edu.cn/yjsjy/pyfayjs/bsyjspyfa/3c56ab56f23345b98ac760b82716da22.htm"
     ],
-    "cost": "5000 - 5800",
+    "cost": "5000 - 30000",
     "topics": [
       "BIM",
       "Digital Construction",
@@ -78595,7 +78595,7 @@
       "https://come.tju.edu.cn/kxyj/yxsz/gcglx.htm",
       "https://come.tju.edu.cn/kxyj/yxsz/gcglx.htm"
     ],
-    "cost": "10000",
+    "cost": "24900 - 39000",
     "topics": [
       "BIM",
       "Construction Informatics",
@@ -78654,7 +78654,7 @@
       "http://www.msre.cqu.edu.cn/jyjx/bkjx/zyjs.htm",
       "http://www.msre.cqu.edu.cn/jyjx/bkjx/zyjs.htm"
     ],
-    "cost": "5610 - 10000",
+    "cost": "5610 - 34000",
     "topics": [
       "BIM",
       "AI & Machine Learning",
@@ -79074,7 +79074,7 @@
     "programLinks": [
       "https://civil.cqust.edu.cn/info/1066/3353.htm"
     ],
-    "cost": "-",
+    "cost": "0",
     "topics": [
       "BIM",
       "AI & Machine Learning",
@@ -79360,7 +79360,7 @@
       "https://hhbs.hhu.edu.cn/",
       "https://hhbs.hhu.edu.cn/"
     ],
-    "cost": "5200 - 6380",
+    "cost": "5200 - 32000",
     "topics": [
       "BIM",
       "Digital Construction",
@@ -79409,7 +79409,7 @@
       "http://cace.cumt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1543440311&wbfileid=1FB95543DDE5A7E292C7E5B8BD7C0DB8",
       "https://gdue.cumt.edu.cn/"
     ],
-    "cost": "5200 - 5800",
+    "cost": "5200 - 17000",
     "topics": [
       "BIM",
       "BIM Software",
@@ -79505,7 +79505,7 @@
       "https://civil.usts.edu.cn/bksjy/zysz.htm",
       "https://civil.usts.edu.cn/xygk/xyjj1.htm"
     ],
-    "cost": "5800 - 6380",
+    "cost": "5800 - 30000",
     "topics": [
       "BIM",
       "Digital Construction",
@@ -79810,7 +79810,7 @@
       "https://www.xjtlu.edu.cn/en/find-a-programme/undergraduate/civil-engineering",
       "https://scholar.xjtlu.edu.cn:443/en/persons/FangyuGuo"
     ],
-    "cost": "93000",
+    "cost": "75000 - 99000",
     "topics": [
       "BIM",
       "AI & Machine Learning",
@@ -80163,7 +80163,7 @@
       "http://www.ccea.zju.edu.cn/cceaenglish/2017/0124/c5974a430722/page.htm",
       "https://person.zju.edu.cn/caojixing"
     ],
-    "cost": "6000 - 10000",
+    "cost": "6000 - 42800",
     "topics": [
       "BIM",
       "BIM Software",
@@ -80250,7 +80250,7 @@
     "programLinks": [
       "https://jgxy.zust.edu.cn/info/1091/5916.htm"
     ],
-    "cost": "-",
+    "cost": "17000 - 24000",
     "topics": [
       "BIM",
       "Digital Twins",
@@ -80934,7 +80934,7 @@
       "https://ce.szu.edu.cn/info/1030/6972.htm",
       "https://bim.szu.edu.cn/yjly/jyBIMdzhjz.htm"
     ],
-    "cost": "8000 - 28000",
+    "cost": "8000 - 40000",
     "topics": [
       "BIM",
       "Digital Twins",
@@ -81075,7 +81075,7 @@
       "https://eng.stu.edu.cn/info/1051/3227.htm",
       "https://eng.stu.edu.cn/xyjs/xygk/xyjs.htm"
     ],
-    "cost": "-",
+    "cost": "5510 - 7660",
     "topics": [
       "BIM",
       "BIM Software",
@@ -81181,7 +81181,7 @@
     "programLinks": [
       "https://www.wyu.edu.cn/english/info/1101/1321.htm"
     ],
-    "cost": "-",
+    "cost": "17000 - 25000",
     "topics": [
       "BIM",
       "Digital Construction",
@@ -81314,7 +81314,7 @@
       "https://jzgc.baiyunu.edu.cn/zszy/zszyjs/gczj.htm",
       "https://jzgc.baiyunu.edu.cn/zszy/zszyjs/znjz.htm"
     ],
-    "cost": "-",
+    "cost": "32800",
     "topics": [
       "BIM",
       "nD BIM",
@@ -81404,7 +81404,7 @@
     "programLinks": [
       "https://www.hualixy.edu.cn/upload/history/UpFile/20211117/16371133648738737.pdf"
     ],
-    "cost": "-",
+    "cost": "34800",
     "topics": [
       "BIM",
       "BIM Software",
@@ -81563,6 +81563,628 @@
     "domains": [
       "Prefabrication & Modular Construction",
       "Construction Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "CIOB",
+      "RICS",
+      "HKIS"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "47000 - 375000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "The University of Hong Kong (HKU)",
+    "programs": [
+      "MSc in Digital Management of Built Assets",
+      "MSc in Construction Project Management",
+      "MSc(Eng) in Infrastructure Engineering and Management",
+      "MSc(Eng) in Civil Engineering",
+      "PhD Real Estate and Construction"
+    ],
+    "programLinks": [
+      "https://foa-media.arch.hku.hk/media/upload/2015/02/2025-26_MScDMBA-Syl_2024-25-cohort_20231120_r2_clean.pdf",
+      "https://foa-media.arch.hku.hk/media/upload/2026/06/MScCPM-2526_2627-Syllabus_20251107_final_clean-version14.pdf",
+      "https://www.civil.hku.hk/pdf/msc/MScEng-Infrastructure_Engineering_ Management_2025-26_Syllabus.pdf",
+      "https://www.civil.hku.hk/pdf/MSc_Eng_CivE_2024-25_Syllabus.pdf",
+      "https://ilab.hku.hk/about/"
+    ],
+    "website": "https://www.hku.hk",
+    "lat": 22.2828768,
+    "lon": 114.1378586,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "ISO 19650",
+      "Data Management",
+      "Digital Twins",
+      "Collaborative Workflows",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning",
+      "Heritage BIM",
+      "Facility & Asset Management",
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "ISO 19650",
+      "Data Management",
+      "Digital Twins",
+      "Collaborative Workflows",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning",
+      "Heritage BIM"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "RICS"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "49500 - 285000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "The Hong Kong Polytechnic University (PolyU)",
+    "programs": [
+      "MSc in Intelligent Construction",
+      "MSc in Construction and Real Estate",
+      "PhD Construction Management",
+      "Bachelor of Engineering (Honours) in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://www.polyu.edu.hk/cmi/study/taught-postgraduate-programmes/master-of-science-in-intelligent-construction/",
+      "https://www.polyu.edu.hk/study/pg/tpg/20262/32111-rfm-rpm",
+      "https://www.polyu.edu.hk/cmi/study/taught-postgraduate-programmes/master-of-science-in-intelligent-construction/",
+      "https://www.polyu.edu.hk/cee/docdrive/2026/lv02/CSE2708_IC2708.pdf"
+    ],
+    "website": "https://www.polyu.edu.hk",
+    "lat": 22.3044867,
+    "lon": 114.1796935,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Data Management",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "VR/AR",
+      "Digital Construction",
+      "BIM Software",
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Data Management",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "VR/AR",
+      "Digital Construction",
+      "BIM Software"
+    ],
+    "domains": [
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "49500 - 258000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "City University of Hong Kong (CityU)",
+    "programs": [
+      "MSc Intelligent Construction and Project Management",
+      "Bachelor of Science (Honours) in Surveying",
+      "Bachelor of Engineering (Honours) in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2026/college-of-engineering/department-of-architecture-and-civil-engineering/p52",
+      "https://www.cityu.edu.hk/catalogue/ug/current/course/CA4424.htm",
+      "https://www.cityu.edu.hk/catalogue/ug/current/course/CA3168.htm"
+    ],
+    "website": "https://www.cityu.edu.hk",
+    "lat": 22.3400205,
+    "lon": 114.1697162,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "BIM Software",
+      "ISO 19650",
+      "openBIM & IFC",
+      "Collaborative Workflows",
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction",
+      "BIM Software",
+      "ISO 19650",
+      "openBIM & IFC",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management",
+      "Project Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "144000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "Hong Kong Metropolitan University (HKMU)",
+    "programs": [
+      "MSc in Intelligent Construction and Building Information Modelling",
+      "Master of Applied Science in Intelligent Construction and Building Information Modelling"
+    ],
+    "programLinks": [
+      "https://www.hkmu.edu.hk/st/programmes/department-of-construction-and-quality-management/masc-msc-in-intelligent-construction-and-building-information-modelling-mascicbim-mscicbim/",
+      "https://www.hkmu.edu.hk/st/programmes/department-of-construction-and-quality-management/masc-msc-in-intelligent-construction-and-building-information-modelling-mascicbim-mscicbim/"
+    ],
+    "website": "https://www.hkmu.edu.hk",
+    "lat": 22.316392,
+    "lon": 114.1802004,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Sustainability",
+      "Construction Management",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Sustainability",
+      "Construction Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "JBM",
+      "HKICM"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "47000 - 210000",
+    "name": "The Hong Kong University of Science and Technology (HKUST)",
+    "city": "Hong Kong",
+    "programs": [
+      "MSc in Civil Infrastructural Engineering and Management",
+      "PhD Civil Engineering"
+    ],
+    "programLinks": [
+      "https://seng.hkust.edu.hk/msc/ciem",
+      "https://digitaltwin.hkust.edu.hk/aboutUs.html"
+    ],
+    "website": "https://hkust.edu.hk",
+    "lat": 22.339353,
+    "lon": 114.2582348,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "Data Management",
+      "Digital Construction",
+      "Infrastructure BIM",
+      "Digital Twins",
+      "IoT",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning",
+      "openBIM & IFC",
+      "Civil Engineering",
+      "Construction Management",
+      "Facility & Asset Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Data Management",
+      "Digital Construction",
+      "Infrastructure BIM",
+      "Digital Twins",
+      "IoT",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning",
+      "openBIM & IFC"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Construction Management",
+      "Facility & Asset Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "HKIBIM"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "117000 - 187020",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "Technological and Higher Education Institute of Hong Kong (THEi)",
+    "programs": [
+      "Professional Diploma in Building Information Modelling",
+      "Bachelor of Engineering (Honours) in Building Services Engineering"
+    ],
+    "programLinks": [
+      "https://thei.edu.hk/programme/construction-technology-and-engineering/PDBIM",
+      "https://thei.edu.hk/?p=19489"
+    ],
+    "website": "https://www.thei.edu.hk",
+    "lat": 22.3411032,
+    "lon": 114.1100518,
+    "geoSource": "nominatim:street",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "Collaborative Workflows",
+      "Facility & Asset Management",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "HKIBIM",
+      "HKICM"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "35140 - 79000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "Hong Kong Institute of Vocational Education (IVE)",
+    "programs": [
+      "Higher Diploma in Civil Engineering",
+      "Higher Diploma in Building Services Engineering",
+      "Higher Diploma in Architectural Studies",
+      "Higher Diploma in Architectural Technology and Design",
+      "Higher Diploma in Surveying"
+    ],
+    "programLinks": [
+      "https://miao.vtc.edu.hk/nls-admission/programme/higher-diploma/eg114101",
+      "https://miao.vtc.edu.hk/nls-admission/programme/higher-diploma/eg114702",
+      "https://www.vtc.edu.hk/admission/en/programme/eg114128-higher-diploma-in-architectural-studies",
+      "https://www.vtc.edu.hk/admission/en/programme/eg114142-higher-diploma-in-architectural-technology-and-design",
+      "https://www.vtc.edu.hk/admission/en/programme/eg114111-higher-diploma-in-surveying"
+    ],
+    "website": "https://www.vtc.edu.hk",
+    "lat": 22.276354,
+    "lon": 114.1776781,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning",
+      "Digital Fabrication",
+      "Digital Construction",
+      "Civil Engineering",
+      "Architecture",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning",
+      "Digital Fabrication",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Architecture",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "5840 - 31995",
+    "name": "HKU School of Professional and Continuing Education (HKU SPACE)",
+    "city": "Hong Kong",
+    "programs": [
+      "Certificate in Building Information Modelling (BIM)",
+      "Certificate for Module (Strategic Application of Building Information Modelling in Architecture and Project Management)",
+      "Certificate for Module (Technical Application of Building Information Modelling in Architecture and Project Management)",
+      "Certificate for Module (Parametric Modeling with Grasshopper in Rhinoceros)"
+    ],
+    "programLinks": [
+      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
+      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
+      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
+      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf"
+    ],
+    "website": "https://hkuspace.hku.hk",
+    "lat": 22.2828768,
+    "lon": 114.1378586,
+    "geoSource": "manual",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "CIC"
+    ],
+    "language": "English",
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "10000 - 18000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "BSI Hong Kong",
+    "programs": [
+      "Global BIM Manager Professional Training",
+      "Global BIM Coordinator Professional Training"
+    ],
+    "programLinks": [
+      "https://bsigroup.com/en-HK/Building-Information-Modelling-BIM/Training-courses-for-Building-Information-Modelling-BIM/global-bim-manager-professional-training",
+      "https://hkie.org.hk/cpd-courses/global-bim-coordinator-professional-training-course-7/"
+    ],
+    "website": "https://www.bsigroup.com/en-HK/",
+    "lat": 22.2869261,
+    "lon": 114.212456,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Data Management",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Data Management"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "CIC"
+    ],
+    "language": "English",
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "12000",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "SGS Academy Hong Kong",
+    "programs": [
+      "CIC Accredited BIM Coordinator Course"
+    ],
+    "programLinks": [
+      "https://academy.sgs.com/en-hk/product/professional-development-course-for-bim-coordinator/"
+    ],
+    "website": "https://www.sgs.com/en-hk",
+    "lat": 22.4262461,
+    "lon": 114.2112753,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "Hong Kong",
+    "accreditation": [
+      "CIC"
+    ],
+    "language": "English",
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "HKD",
+    "cost": "15000 - 21600",
+    "city": "Hong Kong",
+    "lastChecked": "2026-12-02",
+    "name": "VTC Continuing and Professional Education",
+    "programs": [
+      "Certificate in Building Information Modelling Manager",
+      "Professional Certificate in Building Information Modelling (Building Services Engineering)"
+    ],
+    "programLinks": [
+      "https://cpe.vtc.edu.hk/en/admission/programmes/%E5%BB%BA%E7%AF%89%E4%BF%A1%E6%81%AF%E6%A8%A1%E6%93%AC%E7%B6%93%E7%90%86%E8%AD%89%E6%9B%B8/EG424129Q/1",
+      "https://cpe.vtc.edu.hk/en/admission/programmes/%E5%BB%BA%E7%AF%89%E4%BF%A1%E6%81%AF%E6%A8%A1%E6%93%AC_%E6%A8%93%E5%AE%87%E5%B7%A5%E7%A8%8B_%E5%B0%88%E6%A5%AD%E8%AD%89%E6%9B%B8/EG424115P/2"
+    ],
+    "website": "https://cpe.vtc.edu.hk",
+    "lat": 22.2765158,
+    "lon": 114.1774873,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "Macau",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "MOP",
+    "cost": "48900 - 87000",
+    "name": "University of Macau (UM)",
+    "city": "Macau",
+    "programs": [
+      "Master of Science in Construction Project Management"
+    ],
+    "programLinks": [
+      "https://www.fst.um.edu.mo/cee/degrees/mastercpm_from2024"
+    ],
+    "website": "https://www.um.edu.mo",
+    "lat": 22.1284604,
+    "lon": 113.5438378,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Prefabrication & Modular Construction",
+      "Construction Management",
+      "Project Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Construction Management",
+      "Project Management"
     ]
   }
 ]
