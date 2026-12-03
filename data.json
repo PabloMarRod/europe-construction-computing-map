@@ -77916,16 +77916,16 @@
     "costCurrency": "CNY",
     "name": "Beijing Jiaotong University (BJTU)",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Railway Engineering",
-      "Bachelor of Intelligent Construction",
-      "Dual Bachelor of Civil Engineering and Finance"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Railway Engineering",
+      "Bachelor of Engineering in Intelligent Construction",
+      "Dual Bachelor's Degree in Civil Engineering and Finance"
     ],
     "programLinks": [
-      "https://civil.bjtu.edu.cn/media/attachments/2026/05/20260516115332_802.pdf",
-      "https://civil.bjtu.edu.cn/media/attachments/2026/05/20260516115332_802.pdf",
-      "https://civil.bjtu.edu.cn/media/attachments/2026/05/20260516115332_802.pdf",
-      "https://civil.bjtu.edu.cn/media/attachments/2026/05/20260516115332_802.pdf"
+      "https://en.bjtu.edu.cn/departments/index.htm",
+      "https://en.bjtu.edu.cn/departments/index.htm",
+      "https://en.bjtu.edu.cn/departments/index.htm",
+      "https://en.bjtu.edu.cn/departments/index.htm"
     ],
     "topics": [
       "BIM",
@@ -77973,10 +77973,10 @@
     "costCurrency": "CNY",
     "name": "University of Science and Technology Beijing (USTB)",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
-      "https://news.ustb.edu.cn/info/1154/56494.htm"
+      "https://encres.ustb.edu.cn/Admission/Undergraduates/18c7430023964d82bc4aac6f926ec4c8.htm"
     ],
     "topics": [
       "BIM",
@@ -78016,14 +78016,22 @@
     "costCurrency": "CNY",
     "name": "North China University of Technology (NCUT)",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction",
+      "Master of Engineering in Intelligent Construction"
     ],
     "programLinks": [
-      "https://znjz.ncut.edu.cn/info/1114/1251.htm"
+      "https://civil.ncut.edu.cn/bksjx/pyfa/znjz.htm",
+      "https://civil.ncut.edu.cn/info/1048/6586.htm"
     ],
     "topics": [
       "BIM",
       "Digital Construction",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Fabrication",
       "Prefabrication & Modular Construction",
       "Civil Engineering"
     ],
@@ -78033,10 +78041,16 @@
     "geoSource": "nominatim:name",
     "city": "Beijing",
     "lastChecked": "2026-11-17",
-    "cost": "5000",
+    "cost": "5000 - 30000",
     "computingTopics": [
       "BIM",
-      "Digital Construction"
+      "Digital Construction",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Fabrication"
     ],
     "domains": [
       "Prefabrication & Modular Construction",
@@ -78057,7 +78071,7 @@
     "costCurrency": "CNY",
     "name": "China University of Mining and Technology, Beijing (CUMTB)",
     "programs": [
-      "Intelligent Construction Micro-major"
+      "Micro-major in Intelligent Construction"
     ],
     "programLinks": [
       "https://ljxy.cumtb.edu.cn/info/1030/5221.htm"
@@ -78100,16 +78114,16 @@
     "costCurrency": "CNY",
     "name": "Tsinghua University",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "BSc in Engineering Management",
-      "Master in Civil and Hydraulic Engineering",
-      "PhD Civil Engineering"
+      "Master of Engineering in Civil and Hydraulic Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
-      "https://www.tsinghua.edu.cn/jxjywj/bkzy2023/zxzy/10.pdf",
-      "https://www.tsinghua.edu.cn/jxjywj/bkzy2023/zxzy/10.pdf",
-      "https://www.civil.tsinghua.edu.cn/cm/info/1075/1410.htm",
-      "https://www.civil.tsinghua.edu.cn/ce/info/1131/1837.htm"
+      "https://www.civil.tsinghua.edu.cn/cmen/Education/Undergraduate.htm",
+      "https://www.civil.tsinghua.edu.cn/cmen/Education/Undergraduate.htm",
+      "https://www.civil.tsinghua.edu.cn/cmen/Education/Graduate.htm",
+      "https://www.civil.tsinghua.edu.cn/cmen/Education/Graduate.htm"
     ],
     "topics": [
       "BIM",
@@ -78157,18 +78171,18 @@
     "costCurrency": "CNY",
     "name": "Beijing University of Technology (BJUT)",
     "programs": [
-      "Bachelor of Intelligent Construction",
-      "Bachelor of Civil Engineering",
-      "Dual Bachelor of Building Environment and Energy Application Engineering and Information and Computing Science",
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering in Civil Engineering",
+      "Dual Bachelor's Degree in Building Environment and Energy Application Engineering and Information and Computing Science",
       "Bachelor of Architecture",
-      "PhD Civil Engineering"
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "https://english.bjut.edu.cn/info/1753/8279.htm",
       "https://english.bjut.edu.cn/Academics/Undergraduate/Degree_Programs2/College_of_Architecture_and_Civil_Engineering.htm",
       "https://english.bjut.edu.cn/info/1753/8283.htm",
-      "https://undergrad.bjut.edu.cn/__local/8/8E/42/37B98FAE14903C01E9AEEB233A3_74D3FF65_14243B.pdf",
-      "https://cace.bjut.edu.cn/info/1171/1851.htm"
+      "https://english.bjut.edu.cn/Academics/Undergraduate/Degree_Programs2/College_of_Architecture_and_Civil_Engineering.htm",
+      "https://english.bjut.edu.cn/info/1468/6150.htm"
     ],
     "topics": [
       "BIM",
@@ -78223,9 +78237,9 @@
     "name": "Beijing University of Civil Engineering and Architecture (BUCEA)",
     "city": "Beijing",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Bachelor of Construction Management",
-      "Bachelor of Cost Engineering",
+      "Bachelor of Engineering Cost",
       "Bachelor of Architecture"
     ],
     "programLinks": [
@@ -78284,18 +78298,18 @@
     "name": "Tongji University",
     "city": "Shanghai",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction",
-      "Professional Master in Intelligent Construction",
-      "PhD Management Science and Engineering",
-      "PhD Architecture"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction",
+      "Master of Engineering in Intelligent Construction",
+      "PhD in Management Science and Engineering",
+      "PhD in Architecture"
     ],
     "programLinks": [
       "http://civileng.tongji.edu.cn/18097/list.htm",
       "https://sem.tongji.edu.cn/semen/programs/undergraduate/bachelor-of-management-science/intelligent-building",
       "https://ncee.tongji.edu.cn/info/1039/1074.htm",
-      "https://sem.tongji.edu.cn/semen/programs/undergraduate/bachelor-of-management-science/intelligent-building",
-      "https://caup.tongji.edu.cn/bd/e0/c33362a310752/page.htm"
+      "https://sem.tongji.edu.cn/semen/programs/phd/doctor-of-management-science",
+      "https://caup.tongji.edu.cn/caupen/c0/ab/c11082a114859/page.htm"
     ],
     "cost": "6500 - 154000",
     "topics": [
@@ -78351,14 +78365,14 @@
     "name": "Shanghai Jiao Tong University (SJTU)",
     "city": "Shanghai",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "MS Civil Engineering",
-      "PhD Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering",
+      "Master of Engineering in Civil Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
-      "https://naoce.sjtu.edu.cn/upload/file/20221130/20221130094812.pdf",
-      "https://naoce.sjtu.edu.cn/teachers/10937.html",
-      "https://naoce.sjtu.edu.cn/teachers/10937.html"
+      "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/778",
+      "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/267",
+      "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270"
     ],
     "cost": "7000 - 10000",
     "topics": [
@@ -78402,10 +78416,10 @@
     "name": "University of Shanghai for Science and Technology (USST)",
     "city": "Shanghai",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
-      "https://sea.usst.edu.cn/_upload/article/files/3e/b3/6257dd6847f7846256d30c635fa6/088f38db-c1b6-43ef-acff-0226f2872fe7.pdf"
+      "https://seaen.usst.edu.cn/2018/0827/c5625a101626/page.htm"
     ],
     "cost": "7000",
     "topics": [
@@ -78441,10 +78455,10 @@
     "name": "Shanghai University (SHU)",
     "city": "Shanghai",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
-      "https://bksy.shu.edu.cn/2023tumugongcheng.pdf"
+      "https://apply.shu.edu.cn/program/index?category_id=5"
     ],
     "cost": "50000",
     "topics": [
@@ -78485,8 +78499,8 @@
     "costCurrency": "CNY",
     "name": "Tianjin Chengjian University (TCU)",
     "programs": [
-      "Bachelor of Intelligent Construction",
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://recruit.tcu.edu.cn/College/detail/item/69.html",
@@ -78532,11 +78546,11 @@
     "costCurrency": "CNY",
     "name": "Hebei University of Technology (HEBUT)",
     "programs": [
-      "Bachelor of Intelligent Construction",
-      "PhD Civil Engineering"
+      "Bachelor of Engineering in Intelligent Construction",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
-      "https://tm.hebut.edu.cn/docs/2024-10/bc13bd375a7945ab88fe10847953c8d5.pdf",
+      "https://eweb.hebut.edu.cn/FacultySchools/SOCATE/index.htm",
       "https://tm.hebut.edu.cn/yjsjy/pyfayjs/bsyjspyfa/3c56ab56f23345b98ac760b82716da22.htm"
     ],
     "cost": "5000 - 30000",
@@ -78583,15 +78597,15 @@
     "name": "Tianjin University (TJU)",
     "programs": [
       "Master of Science in Building Engineering",
-      "PhD Management Science and Engineering",
-      "PhD Architecture",
-      "MS Management Science and Engineering",
+      "PhD in Management Science and Engineering",
+      "PhD in Architecture",
+      "Master of Management Science and Engineering",
       "Master of Engineering Management"
     ],
     "programLinks": [
-      "https://tiei.tju.edu.cn/info/1366/1963.htm",
-      "https://come.tju.edu.cn/info/1624/6948.htm",
-      "https://arch.tju.edu.cn/info/1165/7501.htm",
+      "https://jgxy.tju.edu.cn/Home/Education.htm",
+      "https://come.tju.edu.cn/jyxm/yjs/bs/jj.htm",
+      "https://come.tju.edu.cn/jyxm/yjs/bs/jj.htm",
       "https://come.tju.edu.cn/kxyj/yxsz/gcglx.htm",
       "https://come.tju.edu.cn/kxyj/yxsz/gcglx.htm"
     ],
@@ -78645,14 +78659,14 @@
     "costCurrency": "CNY",
     "name": "Chongqing University (CQU)",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction",
-      "PhD Management Science and Engineering"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction",
+      "PhD in Management Science and Engineering"
     ],
     "programLinks": [
       "https://ecivil.cqu.edu.cn/Undergraduate/Program.htm",
       "http://www.msre.cqu.edu.cn/jyjx/bkjx/zyjs.htm",
-      "http://www.msre.cqu.edu.cn/jyjx/bkjx/zyjs.htm"
+      "https://english.cqu.edu.cn/info/1152/1251.htm"
     ],
     "cost": "5610 - 34000",
     "topics": [
@@ -78698,7 +78712,7 @@
     "costCurrency": "CNY",
     "name": "Chongqing Jiaotong University (CQJTU)",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://civil.cqjtu.edu.cn/info/1021/11903.htm"
@@ -78787,7 +78801,7 @@
     "name": "Beijing City University (BCU)",
     "city": "Beijing",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://zs.bcu.edu.cn/info/1005/4552.htm"
@@ -79022,7 +79036,7 @@
     "name": "Southwest University (SWU)",
     "city": "Chongqing",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "http://gcjsxy.swu.edu.cn/info/1145/3537.htm"
@@ -79069,7 +79083,7 @@
     "name": "Chongqing University of Science and Technology (CQUST)",
     "city": "Chongqing",
     "programs": [
-      "Intelligent Low-Carbon Building Management Micro-major"
+      "Micro-major in Intelligent Low-Carbon Building Management"
     ],
     "programLinks": [
       "https://civil.cqust.edu.cn/info/1066/3353.htm"
@@ -79117,9 +79131,9 @@
     "lastChecked": "2026-11-17",
     "name": "Chongqing City Science and Technology College (CQCST)",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Bachelor of Engineering Management",
-      "Bachelor of Construction Cost"
+      "Bachelor of Engineering Cost"
     ],
     "programLinks": [
       "https://rjcsxy.cqcst.edu.cn/zyjs/znjz/A111002009index_1.htm",
@@ -79170,7 +79184,7 @@
     "lastChecked": "2026-11-17",
     "name": "Chongqing Institute of Engineering (CQIE)",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://www.cqie.edu.cn/xwzx/article/98011064150351873"
@@ -79210,11 +79224,11 @@
     "name": "China University of Geosciences, Beijing (CUGB)",
     "city": "Beijing",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
-      "https://set.cugb.edu.cn/upload/resources/file/2024/12/14/255754.pdf",
+      "https://set.cugb.edu.cn/rcpy/bksjy/",
       "https://set.cugb.edu.cn/rcpy/bksjy/"
     ],
     "cost": "5500",
@@ -79253,7 +79267,7 @@
     "name": "Shanghai Zhongqiao Vocational and Technical University",
     "city": "Shanghai",
     "programs": [
-      "Bachelor of Construction Cost"
+      "Bachelor of Engineering Cost"
     ],
     "programLinks": [
       "https://jzgc.shzq.edu.cn/zyjs_4424/list.htm"
@@ -79294,14 +79308,18 @@
     "name": "Southeast University (SEU)",
     "city": "Nanjing",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Bachelor of Engineering Management",
-      "PhD Architecture"
+      "PhD in Architecture",
+      "Master of Engineering in Civil Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "https://civil.seu.edu.cn/zyjs/list.htm",
       "https://civil.seu.edu.cn/tm_en/29733/list.htm",
-      "https://arch.seu.edu.cn/jzysyyy/list.htm"
+      "https://arch.seu.edu.cn/jzysyyy/list.htm",
+      "https://civil.seu.edu.cn/zyjs",
+      "https://civil.seu.edu.cn/zyjs"
     ],
     "cost": "5800 - 33000",
     "topics": [
@@ -79312,6 +79330,8 @@
       "AI & Machine Learning",
       "Robotics & Automation",
       "BIM Software",
+      "Smart Cities & Buildings",
+      "nD BIM",
       "Civil Engineering",
       "Architecture",
       "Construction Management"
@@ -79328,7 +79348,9 @@
       "Digital Fabrication",
       "AI & Machine Learning",
       "Robotics & Automation",
-      "BIM Software"
+      "BIM Software",
+      "Smart Cities & Buildings",
+      "nD BIM"
     ],
     "domains": [
       "Civil Engineering",
@@ -79351,9 +79373,9 @@
     "name": "Hohai University",
     "city": "Nanjing",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Master of Engineering Management",
-      "PhD Management Science and Engineering"
+      "PhD in Management Science and Engineering"
     ],
     "programLinks": [
       "http://ccte.hhu.edu.cn/6223/list.htm",
@@ -79396,18 +79418,18 @@
     "name": "China University of Mining and Technology (CUMT)",
     "city": "Xuzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "Bachelor of Engineering Management",
-      "Bachelor of Intelligent Construction",
-      "Bachelor of Building Environment and Energy Application Engineering",
-      "PhD Civil Engineering"
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering in Building Environment and Energy Application Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
-      "http://cace.cumt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1543440311&wbfileid=1FB95543DDE5A7E292C7E5B8BD7C0DB8",
-      "http://cace.cumt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1543440311&wbfileid=1FB95543DDE5A7E292C7E5B8BD7C0DB8",
-      "http://cace.cumt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1543440311&wbfileid=1FB95543DDE5A7E292C7E5B8BD7C0DB8",
-      "http://cace.cumt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1543440311&wbfileid=1FB95543DDE5A7E292C7E5B8BD7C0DB8",
-      "https://gdue.cumt.edu.cn/"
+      "http://cace.cumt.edu.cn/bksjy1/zysz.htm",
+      "http://cace.cumt.edu.cn/bksjy1/zysz.htm",
+      "http://cace.cumt.edu.cn/bksjy1/zysz.htm",
+      "http://cace.cumt.edu.cn/bksjy1/zysz.htm",
+      "http://cace.cumt.edu.cn/yjsjy/pygz.htm"
     ],
     "cost": "5200 - 17000",
     "topics": [
@@ -79455,11 +79477,11 @@
     "name": "Nanjing Tech University",
     "city": "Nanjing",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Master of Engineering Management"
     ],
     "programLinks": [
-      "https://eerc.njtech.edu.cn/info/1011/1244.htm",
+      "https://cce.njtech.edu.cn/",
       "https://mba.njtech.edu.cn/info/1016/2016.htm"
     ],
     "cost": "5800 - 32000",
@@ -79498,8 +79520,8 @@
     "name": "Suzhou University of Science and Technology (SUST)",
     "city": "Suzhou",
     "programs": [
-      "Bachelor of Intelligent Construction",
-      "PhD Civil Engineering"
+      "Bachelor of Engineering in Intelligent Construction",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "https://civil.usts.edu.cn/bksjy/zysz.htm",
@@ -79539,7 +79561,7 @@
     "name": "Jiangsu University (UJS)",
     "city": "Zhenjiang",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Bachelor of Construction Management"
     ],
     "programLinks": [
@@ -79582,7 +79604,7 @@
     "name": "Jiangsu University of Science and Technology (JUST)",
     "city": "Zhenjiang",
     "programs": [
-      "Intelligent Materials and Construction Technology Micro-major"
+      "Micro-major in Intelligent Materials and Construction Technology"
     ],
     "programLinks": [
       "https://tmjz.just.edu.cn/2026/0319/c5812a371401/page.htm"
@@ -79628,7 +79650,7 @@
       "Bachelor of Engineering Management"
     ],
     "programLinks": [
-      "https://jttm.ntu.edu.cn/_upload/article/files/2a/d4/006379dd4838a8a59b527ac80fc7/16f436f7-9f52-4641-aa7c-0b1722f312a8.docx"
+      "https://jttm.ntu.edu.cn/"
     ],
     "cost": "5200 - 6380",
     "topics": [
@@ -79666,12 +79688,12 @@
     "name": "Changzhou Institute of Technology",
     "city": "Changzhou",
     "programs": [
-      "Bachelor of Intelligent Construction",
+      "Bachelor of Engineering in Intelligent Construction",
       "Bachelor of Engineering Management"
     ],
     "programLinks": [
       "https://tjxy.czu.cn/xygl/list.htm",
-      "https://tjxy.czu.cn/_upload/article/files/ed/46/186f6942410a8137b8d74d67b7b2/679bcfff-a5da-4f51-bd32-4e42f094e972.pdf"
+      "https://tjxy.czu.cn/xygl/list.htm"
     ],
     "cost": "5200 - 5800",
     "topics": [
@@ -79711,9 +79733,9 @@
     "name": "Xuzhou University of Technology",
     "city": "Xuzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "Bachelor of Engineering Management",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://tmxy.xzit.edu.cn/5546/list.htm",
@@ -79762,7 +79784,7 @@
     "name": "Jiangsu Ocean University",
     "city": "Lianyungang",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://civil.jou.edu.cn/info/1065/3895.htm"
@@ -79803,12 +79825,12 @@
     "name": "Xi'an Jiaotong-Liverpool University (XJTLU)",
     "city": "Suzhou",
     "programs": [
-      "BEng Civil Engineering",
-      "PhD Civil Engineering"
+      "BEng (Hons) Civil Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "https://www.xjtlu.edu.cn/en/find-a-programme/undergraduate/civil-engineering",
-      "https://scholar.xjtlu.edu.cn:443/en/persons/FangyuGuo"
+      "https://www.xjtlu.edu.cn/en/study/doctoral/civil-engineering"
     ],
     "cost": "75000 - 99000",
     "topics": [
@@ -79850,7 +79872,7 @@
     "name": "Nanjing University of Science and Technology Zijin College",
     "city": "Nanjing",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://zj.njust.edu.cn/jxgc/znjz/list.htm"
@@ -79893,7 +79915,7 @@
     "name": "Nanjing University of Aeronautics and Astronautics (NUAA)",
     "city": "Nanjing",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://ciee.nuaa.edu.cn/programs/bachelors-in-civil-engineering"
@@ -79981,7 +80003,7 @@
     "name": "Jiangsu Vocational University of Architectural Technology",
     "city": "Xuzhou",
     "programs": [
-      "Bachelor of Intelligent Construction Engineering",
+      "Bachelor of Engineering in Intelligent Construction Engineering",
       "Bachelor of Construction Engineering Management",
       "Diploma in Construction Cost"
     ],
@@ -80076,7 +80098,7 @@
     "name": "Zhejiang University of Technology (ZJUT)",
     "city": "Hangzhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://www.tmxy.zjut.edu.cn/2304/list.htm"
@@ -80115,7 +80137,7 @@
     "name": "Ningbo University (NBU)",
     "city": "Ningbo",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://jgxy.nbu.edu.cn/info/1030/16489.htm"
@@ -80126,14 +80148,16 @@
       "Digital Construction",
       "Facility & Asset Management",
       "Prefabrication & Modular Construction",
-      "Civil Engineering"
+      "Civil Engineering",
+      "3D Modeling & Scanning"
     ],
     "website": "https://www.nbu.edu.cn",
     "lat": 29.9095694,
     "lon": 121.6350569,
     "geoSource": "nominatim:name",
     "computingTopics": [
-      "Digital Construction"
+      "Digital Construction",
+      "3D Modeling & Scanning"
     ],
     "domains": [
       "Facility & Asset Management",
@@ -80156,12 +80180,12 @@
     "name": "Zhejiang University (ZJU)",
     "city": "Hangzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "PhD Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "http://www.ccea.zju.edu.cn/cceaenglish/2017/0124/c5974a430722/page.htm",
-      "https://person.zju.edu.cn/caojixing"
+      "http://www.ccea.zju.edu.cn/cceaenglish/main.psp"
     ],
     "cost": "6000 - 42800",
     "topics": [
@@ -80208,7 +80232,7 @@
     "lastChecked": "2026-11-17",
     "name": "Zhejiang A&F University (ZAFU)",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://laas.zafu.edu.cn/info/1172/5322.htm"
@@ -80216,14 +80240,16 @@
     "cost": "6900",
     "topics": [
       "Digital Construction",
-      "Civil Engineering"
+      "Civil Engineering",
+      "Construction Informatics"
     ],
     "website": "https://www.zafu.edu.cn",
     "lat": 30.2588962,
     "lon": 119.7237543,
     "geoSource": "nominatim:name",
     "computingTopics": [
-      "Digital Construction"
+      "Digital Construction",
+      "Construction Informatics"
     ],
     "domains": [
       "Civil Engineering"
@@ -80245,7 +80271,7 @@
     "lastChecked": "2026-11-17",
     "name": "Zhejiang University of Science and Technology (ZUST)",
     "programs": [
-      "Digital Construction Technology Micro-major"
+      "Micro-major in Digital Construction Technology"
     ],
     "programLinks": [
       "https://jgxy.zust.edu.cn/info/1091/5916.htm"
@@ -80287,7 +80313,7 @@
     "name": "Wenzhou University",
     "city": "Wenzhou",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "http://cace.wzu.edu.cn/rcpy/bkspy/zyjs.htm"
@@ -80295,7 +80321,8 @@
     "cost": "6325",
     "topics": [
       "Digital Construction",
-      "Civil Engineering"
+      "Civil Engineering",
+      "Digital Design"
     ],
     "website": "https://www.wzu.edu.cn",
     "lat": 27.9301214,
@@ -80303,7 +80330,8 @@
     "geoSource": "nominatim:name",
     "lastChecked": "2026-11-17",
     "computingTopics": [
-      "Digital Construction"
+      "Digital Construction",
+      "Digital Design"
     ],
     "domains": [
       "Civil Engineering"
@@ -80325,7 +80353,7 @@
     "name": "Taizhou University",
     "city": "Taizhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://jzgc.tzc.edu.cn/rcpy1/bkspy/zyjs.htm"
@@ -80376,7 +80404,7 @@
     "name": "Shaoxing University",
     "city": "Shaoxing",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://tmgcxy.usx.edu.cn/rcpy/bksjy1/zyjs.htm"
@@ -80414,9 +80442,9 @@
     "name": "Quzhou University",
     "city": "Quzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "Bachelor of Engineering Management",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://jgxy.qzc.edu.cn/2025/1226/c3301a81352/page.htm",
@@ -80471,7 +80499,7 @@
     "name": "Wenzhou University of Technology",
     "city": "Wenzhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://civil.wzut.edu.cn/col/col1714/index.html"
@@ -80518,10 +80546,10 @@
     "name": "Shaoxing University of Technology",
     "city": "Shaoxing",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "Bachelor of Engineering Management",
-      "Bachelor of Construction Cost",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering Cost",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://jgfy.zsit.edu.cn/info/1007/1014.htm",
@@ -80610,7 +80638,7 @@
     "name": "Zhejiang University of Water Resources and Electric Power",
     "city": "Hangzhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://jg.zuwe.edu.cn/2274/list.htm"
@@ -80649,8 +80677,8 @@
     "name": "Zhejiang Guangsha Vocational and Technical University of Construction",
     "city": "Dongyang",
     "programs": [
-      "Bachelor of Intelligent Construction Engineering",
-      "Bachelor of Building Engineering"
+      "Bachelor of Engineering in Intelligent Construction Engineering",
+      "Bachelor of Engineering in Building Engineering"
     ],
     "programLinks": [
       "https://jzgcxy.zjgsdx.edu.cn/zyjs5/zyjs6/content_69699",
@@ -80694,7 +80722,7 @@
     "name": "University of Nottingham Ningbo China (UNNC)",
     "city": "Ningbo",
     "programs": [
-      "BEng Civil Engineering"
+      "BEng (Hons) Civil Engineering"
     ],
     "programLinks": [
       "https://www.nottingham.edu.cn/en/course/BEng-Civil"
@@ -80831,7 +80859,7 @@
     "name": "Sun Yat-sen University (SYSU)",
     "city": "Zhuhai",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://civil.sysu.edu.cn/article/1459"
@@ -80876,10 +80904,10 @@
     "name": "South China University of Technology (SCUT)",
     "city": "Guangzhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
-      "https://www2.scut.edu.cn/_upload/article/files/cd/11/a46689da46acb216accb73b60b29/b859561b-ade3-441c-a8a4-ba0e8f3c5724.pdf"
+      "https://www2.scut.edu.cn/jtxy_en/2026/0106/c6510a616881/page.htm"
     ],
     "cost": "6850",
     "topics": [
@@ -80927,12 +80955,14 @@
     "name": "Shenzhen University (SZU)",
     "city": "Shenzhen",
     "programs": [
-      "MS Civil Engineering",
-      "PhD Management Science and Engineering"
+      "Bachelor of Engineering in Intelligent Construction",
+      "Master of Engineering in Civil Engineering",
+      "PhD in Management Science and Engineering"
     ],
     "programLinks": [
+      "https://ce.szu.edu.cn/en/info/6802/79582.htm",
       "https://ce.szu.edu.cn/info/1030/6972.htm",
-      "https://bim.szu.edu.cn/yjly/jyBIMdzhjz.htm"
+      "https://ce.szu.edu.cn/info/1318/3792.htm"
     ],
     "cost": "8000 - 40000",
     "topics": [
@@ -80940,6 +80970,9 @@
       "Digital Twins",
       "3D Modeling & Scanning",
       "AI & Machine Learning",
+      "Smart Cities & Buildings",
+      "Programming",
+      "Robotics & Automation",
       "Sustainability",
       "Construction Management",
       "Civil Engineering"
@@ -80953,7 +80986,10 @@
       "BIM",
       "Digital Twins",
       "3D Modeling & Scanning",
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Smart Cities & Buildings",
+      "Programming",
+      "Robotics & Automation"
     ],
     "domains": [
       "Sustainability",
@@ -80976,7 +81012,7 @@
     "name": "South China Agricultural University (SCAU)",
     "city": "Guangzhou",
     "programs": [
-      "Bachelor of Civil Engineering"
+      "Bachelor of Engineering in Civil Engineering"
     ],
     "programLinks": [
       "https://wcce.scau.edu.cn/2024/0918/c13547a385695/page.htm"
@@ -81019,8 +81055,8 @@
     "name": "Foshan University (FOSU)",
     "city": "Foshan",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://www.fosu.edu.cn/tca/benkesheng/28861.html",
@@ -81068,8 +81104,8 @@
     "name": "Shantou University (STU)",
     "city": "Shantou",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://eng.stu.edu.cn/info/1051/3227.htm",
@@ -81115,10 +81151,10 @@
     "name": "Guangzhou Maritime University",
     "city": "Guangzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
+      "Bachelor of Engineering in Civil Engineering",
       "Bachelor of Engineering Management",
-      "Bachelor of Road, Bridge and River-crossing Engineering",
-      "Bachelor of Port, Waterway and Coastal Engineering"
+      "Bachelor of Engineering in Road, Bridge and River-crossing Engineering",
+      "Bachelor of Engineering in Port, Waterway and Coastal Engineering"
     ],
     "programLinks": [
       "http://tmygcgl.gzmtu.edu.cn/info/1175/2923.htm",
@@ -81176,7 +81212,7 @@
     "name": "Wuyi University",
     "city": "Jiangmen",
     "programs": [
-      "Master of Civil and Hydraulic Engineering"
+      "Master of Engineering in Civil and Hydraulic Engineering"
     ],
     "programLinks": [
       "https://www.wyu.edu.cn/english/info/1101/1321.htm"
@@ -81258,8 +81294,8 @@
     "name": "Guangdong University of Petrochemical Technology",
     "city": "Maoming",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "http://site.gdupt.edu.cn/jiangong/info/1101/2355.htm",
@@ -81305,9 +81341,9 @@
     "name": "Guangdong Baiyun University",
     "city": "Guangzhou",
     "programs": [
-      "Bachelor of Civil Engineering",
-      "Bachelor of Construction Cost",
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering Cost",
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://jzgc.baiyunu.edu.cn/zszy/zszyjs/tmgc.htm",
@@ -81360,7 +81396,7 @@
     "name": "Guangzhou City University of Technology (GCU)",
     "city": "Guangzhou",
     "programs": [
-      "Bachelor of Intelligent Construction"
+      "Bachelor of Engineering in Intelligent Construction"
     ],
     "programLinks": [
       "https://tmjt.gcut.edu.cn/2025/0307/c5201a182601/page.htm"
@@ -81402,7 +81438,7 @@
       "Bachelor of Engineering Management"
     ],
     "programLinks": [
-      "https://www.hualixy.edu.cn/upload/history/UpFile/20211117/16371133648738737.pdf"
+      "https://www.hualixy.edu.cn/cjxy"
     ],
     "cost": "34800",
     "topics": [
@@ -81486,7 +81522,7 @@
       "Diploma in Intelligent Construction Technology"
     ],
     "programLinks": [
-      "https://jwc.bgypt.edu.cn/upload/history/d/file/xingz/jiaoxue/rencaipeiyang/2024-12-02/9c3df55b4cbb27085e6337159733fafa.pdf"
+      "https://zjsj.bgypt.edu.cn/zyjjs"
     ],
     "cost": "14800 - 20800",
     "topics": [
@@ -81584,18 +81620,20 @@
     "lastChecked": "2026-12-02",
     "name": "The University of Hong Kong (HKU)",
     "programs": [
-      "MSc in Digital Management of Built Assets",
-      "MSc in Construction Project Management",
-      "MSc(Eng) in Infrastructure Engineering and Management",
-      "MSc(Eng) in Civil Engineering",
-      "PhD Real Estate and Construction"
+      "Bachelor of Engineering in Civil Engineering",
+      "Master of Science in Digital Management of Built Assets",
+      "Master of Science in Construction Project Management",
+      "Master of Science in Engineering in Infrastructure Engineering and Management",
+      "Master of Science in Engineering in Civil Engineering",
+      "PhD in Real Estate and Construction"
     ],
     "programLinks": [
-      "https://foa-media.arch.hku.hk/media/upload/2015/02/2025-26_MScDMBA-Syl_2024-25-cohort_20231120_r2_clean.pdf",
-      "https://foa-media.arch.hku.hk/media/upload/2026/06/MScCPM-2526_2627-Syllabus_20251107_final_clean-version14.pdf",
-      "https://www.civil.hku.hk/pdf/msc/MScEng-Infrastructure_Engineering_ Management_2025-26_Syllabus.pdf",
-      "https://www.civil.hku.hk/pdf/MSc_Eng_CivE_2024-25_Syllabus.pdf",
-      "https://ilab.hku.hk/about/"
+      "https://www.civil.hku.hk/h4_pros_ug_beng.html",
+      "https://admissions.hku.hk/tpg/node/430",
+      "https://admissions.hku.hk/tpg/programme/master-science-construction-project-management",
+      "https://www.civil.hku.hk/h4_pros_pg_prog_msc_iem.html",
+      "https://www.civil.hku.hk/h4_pros_pg_prog_msc.html",
+      "https://gradsch.hku.hk/current_students/coursework/coursework_requirements/requirements_by_faculty_department/department-of-real-estate-and-construction"
     ],
     "website": "https://www.hku.hk",
     "lat": 22.2828768,
@@ -81653,16 +81691,16 @@
     "lastChecked": "2026-12-02",
     "name": "The Hong Kong Polytechnic University (PolyU)",
     "programs": [
-      "MSc in Intelligent Construction",
-      "MSc in Construction and Real Estate",
-      "PhD Construction Management",
+      "Master of Science in Intelligent Construction",
+      "Master of Science in Construction and Real Estate",
+      "PhD in Construction Management",
       "Bachelor of Engineering (Honours) in Civil Engineering"
     ],
     "programLinks": [
       "https://www.polyu.edu.hk/cmi/study/taught-postgraduate-programmes/master-of-science-in-intelligent-construction/",
       "https://www.polyu.edu.hk/study/pg/tpg/20262/32111-rfm-rpm",
-      "https://www.polyu.edu.hk/cmi/study/taught-postgraduate-programmes/master-of-science-in-intelligent-construction/",
-      "https://www.polyu.edu.hk/cee/docdrive/2026/lv02/CSE2708_IC2708.pdf"
+      "https://www.polyu.edu.hk/study/pg/rpg/20262/cmi",
+      "https://www.polyu.edu.hk/cee/"
     ],
     "website": "https://www.polyu.edu.hk",
     "lat": 22.3044867,
@@ -81714,12 +81752,12 @@
     "lastChecked": "2026-12-02",
     "name": "City University of Hong Kong (CityU)",
     "programs": [
-      "MSc Intelligent Construction and Project Management",
+      "Master of Science in Intelligent Construction and Project Management",
       "Bachelor of Science (Honours) in Surveying",
       "Bachelor of Engineering (Honours) in Civil Engineering"
     ],
     "programLinks": [
-      "https://www.cityu.edu.hk/pg/programme/program-list/2026/college-of-engineering/department-of-architecture-and-civil-engineering/p52",
+      "https://www.cityu.edu.hk/catalogue/pg/202425/programme/MSCM2.htm",
       "https://www.cityu.edu.hk/catalogue/ug/current/course/CA4424.htm",
       "https://www.cityu.edu.hk/catalogue/ug/current/course/CA3168.htm"
     ],
@@ -81769,12 +81807,12 @@
     "lastChecked": "2026-12-02",
     "name": "Hong Kong Metropolitan University (HKMU)",
     "programs": [
-      "MSc in Intelligent Construction and Building Information Modelling",
+      "Master of Science in Intelligent Construction and Building Information Modelling",
       "Master of Applied Science in Intelligent Construction and Building Information Modelling"
     ],
     "programLinks": [
-      "https://www.hkmu.edu.hk/st/programmes/department-of-construction-and-quality-management/masc-msc-in-intelligent-construction-and-building-information-modelling-mascicbim-mscicbim/",
-      "https://www.hkmu.edu.hk/st/programmes/department-of-construction-and-quality-management/masc-msc-in-intelligent-construction-and-building-information-modelling-mascicbim-mscicbim/"
+      "https://www.hkmu.edu.hk/st/?p=40461",
+      "https://www.hkmu.edu.hk/st/?p=40461"
     ],
     "website": "https://www.hkmu.edu.hk",
     "lat": 22.316392,
@@ -81816,12 +81854,12 @@
     "name": "The Hong Kong University of Science and Technology (HKUST)",
     "city": "Hong Kong",
     "programs": [
-      "MSc in Civil Infrastructural Engineering and Management",
-      "PhD Civil Engineering"
+      "Master of Science in Civil Infrastructural Engineering and Management",
+      "PhD in Civil Engineering"
     ],
     "programLinks": [
       "https://seng.hkust.edu.hk/msc/ciem",
-      "https://digitaltwin.hkust.edu.hk/aboutUs.html"
+      "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-civl"
     ],
     "website": "https://hkust.edu.hk",
     "lat": 22.339353,
@@ -81990,10 +82028,10 @@
       "Certificate for Module (Parametric Modeling with Grasshopper in Rhinoceros)"
     ],
     "programLinks": [
-      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
-      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
-      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf",
-      "https://hkuspace.hku.hk/f/programme_collection_landing/180780/Digital%20Building%20Design_S26.pdf"
+      "https://hkuspace.hku.hk/interest/architecture-environment-and-housing/digital-building-design/",
+      "https://hkuspace.hku.hk/interest/architecture-environment-and-housing/digital-building-design/",
+      "https://hkuspace.hku.hk/interest/architecture-environment-and-housing/digital-building-design/",
+      "https://hkuspace.hku.hk/interest/architecture-environment-and-housing/digital-building-design/"
     ],
     "website": "https://hkuspace.hku.hk",
     "lat": 22.2828768,
@@ -82077,7 +82115,7 @@
     "lastChecked": "2026-12-02",
     "name": "SGS Academy Hong Kong",
     "programs": [
-      "CIC Accredited BIM Coordinator Course"
+      "Professional Development Course for BIM Coordinator"
     ],
     "programLinks": [
       "https://academy.sgs.com/en-hk/product/professional-development-course-for-bim-coordinator/"
@@ -82185,6 +82223,2514 @@
       "Prefabrication & Modular Construction",
       "Construction Management",
       "Project Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "24000 - 46000",
+    "city": "Wuhan",
+    "lastChecked": "2026-12-02",
+    "name": "Wuhan University (WHU)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "PhD in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://civ.whu.edu.cn/info/1110/52761.htm",
+      "http://civ.whu.edu.cn/xygk.htm"
+    ],
+    "website": "https://www.whu.edu.cn",
+    "lat": 30.5373773,
+    "lon": 114.361535,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Digital Construction",
+      "Civil Engineering",
+      "BIM Software",
+      "Programming",
+      "IoT"
+    ],
+    "computingTopics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Digital Construction",
+      "BIM Software",
+      "Programming",
+      "IoT"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "20000 - 50000",
+    "city": "Wuhan",
+    "lastChecked": "2026-12-02",
+    "name": "Huazhong University of Science and Technology (HUST)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering Management",
+      "PhD in Civil Engineering"
+    ],
+    "programLinks": [
+      "http://civil.hust.edu.cn/zyjs/szjzygcglx.htm",
+      "http://civil.hust.edu.cn/zyjs/szjzygcglx.htm",
+      "http://civil.hust.edu.cn/xygk/xyjj.htm"
+    ],
+    "website": "https://www.hust.edu.cn",
+    "lat": 30.5202172,
+    "lon": 114.4118463,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "AI & Machine Learning",
+      "Programming",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Twins",
+      "Digital Construction",
+      "Construction Management",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "AI & Machine Learning",
+      "Programming",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Twins",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "20000 - 45000",
+    "city": "Wuhan",
+    "lastChecked": "2026-12-02",
+    "name": "Wuhan University of Technology (WHUT)",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering Management",
+      "Bachelor of Engineering in Building Environment and Energy Application Engineering",
+      "Bachelor of Architecture",
+      "PhD in Civil Engineering"
+    ],
+    "programLinks": [
+      "http://scea.whut.edu.cn/bksjy/zyjs/202311/t20231117_967322.shtml",
+      "http://scea.whut.edu.cn/bksjy/zyjs/202311/t20231117_967322.shtml",
+      "http://scea.whut.edu.cn/bksjy/zyjs/202311/t20231117_967322.shtml",
+      "http://scea.whut.edu.cn/bksjy/zyjs/202311/t20231117_967322.shtml",
+      "http://scea.whut.edu.cn/yjsjy/pygz/"
+    ],
+    "website": "https://www.whut.edu.cn",
+    "lat": 30.5165,
+    "lon": 114.35,
+    "geoSource": "manual",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "Digital Twins",
+      "Digital Construction",
+      "Energy Performance",
+      "Civil Engineering",
+      "Construction Management",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "Digital Twins",
+      "Digital Construction",
+      "Energy Performance"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Construction Management",
+      "Architecture"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "8000 - 15000",
+    "city": "Wuhan",
+    "lastChecked": "2026-12-02",
+    "name": "Wuhan University of Science and Technology (WUST)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://cjxy.wust.edu.cn/"
+    ],
+    "website": "https://www.wust.edu.cn",
+    "lat": 30.4416513,
+    "lon": 114.262633,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Robotics & Automation",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "14000 - 25000",
+    "lastChecked": "2026-12-02",
+    "name": "Hubei University of Technology (HBUT)",
+    "city": "Wuhan",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://tj.hbut.edu.cn/zyjs/znjz.htm",
+      "https://cae.hbut.edu.cn/zyjs/gcgl.htm"
+    ],
+    "website": "https://www.hbut.edu.cn",
+    "lat": 30.4837507,
+    "lon": 114.303178,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Data Management",
+      "Digital Construction",
+      "nD BIM",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Data Management",
+      "Digital Construction",
+      "nD BIM"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "20000 - 25500",
+    "lastChecked": "2026-12-02",
+    "name": "Yangtze University",
+    "city": "Jingzhou",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://chengjian.yangtzeu.edu.cn/info/1050/1413.htm"
+    ],
+    "website": "https://www.yangtzeu.edu.cn",
+    "lat": 30.3333268,
+    "lon": 112.2087362,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": []
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "22000",
+    "lastChecked": "2026-12-02",
+    "name": "Wuhan Huaxia Institute of Technology",
+    "city": "Wuhan",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://www.whhxit.edu.cn/tmjz/zysz/tmgc.htm"
+    ],
+    "website": "https://www.whhxit.edu.cn",
+    "lat": 30.4693478,
+    "lon": 114.4070663,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Twins",
+      "AI & Machine Learning",
+      "Prefabrication & Modular Construction",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Twins",
+      "AI & Machine Learning",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "4000 - 18000",
+    "lastChecked": "2026-12-02",
+    "city": "Wuhan",
+    "name": "Wuhan Polytechnic University (WPU)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://tm.whpu.edu.cn/info/1274/4204.htm",
+      "https://tm.whpu.edu.cn/info/1274/2358.htm"
+    ],
+    "website": "https://www.whpu.edu.cn",
+    "lat": 30.6384266,
+    "lon": 114.2325761,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Twins",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Data Management",
+      "IoT",
+      "Digital Construction",
+      "Construction Management",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Twins",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Data Management",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "16000 - 25000",
+    "lastChecked": "2026-12-02",
+    "city": "Wuhan",
+    "name": "Wuhan College",
+    "programs": [
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://gl.whxy.edu.cn/zyjs/gcgl.htm"
+    ],
+    "website": "https://www.whxy.edu.cn",
+    "lat": 30.4439735,
+    "lon": 114.2900977,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "4000 - 18000",
+    "name": "Hubei Polytechnic University (HBPU)",
+    "city": "Huangshi",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://tjxy.hbpu.edu.cn/info/1090/4666.htm"
+    ],
+    "website": "https://www.hbpu.edu.cn",
+    "lat": 30.2107853,
+    "lon": 115.0245371,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction",
+      "Prefabrication & Modular Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "18000 - 22000",
+    "name": "Hubei University of Arts and Science Technology College",
+    "city": "Xiangyang",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www.hbasstu.net/jzggx/zysz/tmgc.htm",
+      "https://www.hbasstu.net/jzggx/zysz/znjz.htm"
+    ],
+    "website": "https://www.hbasstu.net",
+    "lat": 31.9488006,
+    "lon": 112.0769656,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Robotics & Automation",
+      "AI & Machine Learning",
+      "IoT",
+      "Prefabrication & Modular Construction",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Robotics & Automation",
+      "AI & Machine Learning",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "15000 - 25000",
+    "name": "Wuchang University of Technology",
+    "city": "Wuhan",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Architecture",
+      "Diploma in Building Engineering Technology"
+    ],
+    "programLinks": [
+      "https://city.wut.edu.cn/info/1871/41481.htm",
+      "https://znonline.wut.edu.cn/info/1006/1147941.htm",
+      "https://znonline.net/info/1006/1147061.htm"
+    ],
+    "website": "https://city.wut.edu.cn",
+    "lat": 30.4194638,
+    "lon": 114.3612083,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "AI & Machine Learning",
+      "Programming",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "Parametric & Generative Design",
+      "VR/AR",
+      "Digital Construction",
+      "Architecture",
+      "Digital Fabrication",
+      "Digital Design"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "AI & Machine Learning",
+      "Programming",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "Parametric & Generative Design",
+      "VR/AR",
+      "Digital Construction",
+      "Digital Fabrication",
+      "Digital Design"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "7500 - 10000",
+    "name": "Hubei Polytechnic Institute",
+    "city": "Xiaogan",
+    "programs": [
+      "Diploma in Intelligent Construction Technology"
+    ],
+    "programLinks": [
+      "https://jz.hbvtc.edu.cn/zysz/znjzjs.htm"
+    ],
+    "website": "https://www.hbvtc.edu.cn",
+    "lat": 31.176413,
+    "lon": 113.922434,
+    "geoSource": "nominatim:city",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Data Management",
+      "Robotics & Automation",
+      "Prefabrication & Modular Construction",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000",
+    "name": "Changjiang Institute of Technology",
+    "city": "Wuhan",
+    "programs": [
+      "Diploma in Road and Bridge Engineering Technology"
+    ],
+    "programLinks": [
+      "https://cjxy.cjit.edu.cn/info/1008/7524.htm"
+    ],
+    "website": "https://www.cjit.edu.cn",
+    "lat": 30.4053083,
+    "lon": 114.3103727,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "3D Modeling & Scanning",
+      "Digital Construction",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "3D Modeling & Scanning",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "2000 - 14000",
+    "name": "Changzhou University",
+    "city": "Changzhou",
+    "programs": [
+      "Bachelor of Engineering Management",
+      "Micro-major in Green Intelligent Construction Engineering"
+    ],
+    "programLinks": [
+      "https://suc.cczu.edu.cn/2024/0104/c18624a351664/page.htm",
+      "https://suc.cczu.edu.cn/18618/list.htm"
+    ],
+    "website": "https://www.cczu.edu.cn",
+    "lat": 31.691252,
+    "lon": 119.950989,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-02",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "VR/AR",
+      "AI & Machine Learning",
+      "Data Management",
+      "GIS & BIM Integration",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "VR/AR",
+      "AI & Machine Learning",
+      "Data Management",
+      "GIS & BIM Integration",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 17000",
+    "lastChecked": "2026-12-02",
+    "name": "Hunan University (HNU)",
+    "city": "Changsha",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "PhD in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://ce.hnu.edu.cn/info/1022/13155.htm",
+      "https://ce.hnu.edu.cn/"
+    ],
+    "website": "https://www.hnu.edu.cn",
+    "lat": 28.1795483,
+    "lon": 112.9403739,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "Digital Twins",
+      "IoT",
+      "VR/AR",
+      "AI & Machine Learning",
+      "GIS & BIM Integration",
+      "Digital Construction",
+      "Energy Performance",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "Digital Twins",
+      "IoT",
+      "VR/AR",
+      "AI & Machine Learning",
+      "GIS & BIM Integration",
+      "Digital Construction",
+      "Energy Performance"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 22000",
+    "lastChecked": "2026-12-02",
+    "name": "Changsha University of Science and Technology (CSUST)",
+    "city": "Changsha",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www.csust.edu.cn/tmjz/info/1280/12642.htm"
+    ],
+    "website": "https://www.csust.edu.cn",
+    "lat": 28.0705674,
+    "lon": 113.0029417,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "GIS & BIM Integration",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "GIS & BIM Integration",
+      "Digital Construction"
+    ],
+    "domains": []
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "11000 - 17000",
+    "lastChecked": "2026-12-02",
+    "name": "Hunan University of Science and Technology (HNUST)",
+    "city": "Xiangtan",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://tmxy.hnust.edu.cn/rcpy/bksjy/pyfa/af923fae6ef2464f9c98e0736b49bd92.htm"
+    ],
+    "website": "https://www.hnust.edu.cn",
+    "lat": 27.9063746,
+    "lon": 112.9166685,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Prefabrication & Modular Construction",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "14000 - 20000",
+    "lastChecked": "2026-12-02",
+    "name": "Jishou University",
+    "city": "Jishou",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://tjxy.jsu.edu.cn/bksjy/zysz/6478121fe9434515abcd2f8d8ba5c044.htm",
+      "https://tjxy.jsu.edu.cn/bksjy/zysz/6478121fe9434515abcd2f8d8ba5c044.htm"
+    ],
+    "website": "https://www.jsu.edu.cn",
+    "lat": 28.3163133,
+    "lon": 109.7431231,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "IoT",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "IoT",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5900",
+    "lastChecked": "2026-12-02",
+    "name": "Hunan City University",
+    "city": "Yiyang",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://tmgc.hncu.edu.cn/info/1258/8115.htm"
+    ],
+    "website": "https://www.hncu.edu.cn",
+    "lat": 28.5429583,
+    "lon": 112.3814384,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Data Management",
+      "Robotics & Automation",
+      "Facility & Asset Management",
+      "Prefabrication & Modular Construction",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "15000 - 20000",
+    "lastChecked": "2026-12-02",
+    "name": "Hunan University of Science and Engineering (HUSE)",
+    "city": "Yongzhou",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://www.huse.edu.cn/tmyhj/info/1112/27175.htm",
+      "https://www.huse.edu.cn/tmyhj/info/1077/27135.htm"
+    ],
+    "website": "https://www.huse.edu.cn",
+    "lat": 26.2088844,
+    "lon": 111.6015502,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Programming",
+      "AI & Machine Learning",
+      "Digital Fabrication",
+      "Data Management",
+      "Parametric & Generative Design",
+      "Digital Construction",
+      "BIM Software",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Programming",
+      "AI & Machine Learning",
+      "Digital Fabrication",
+      "Data Management",
+      "Parametric & Generative Design",
+      "Digital Construction",
+      "BIM Software"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "11000 - 69000",
+    "lastChecked": "2026-12-03",
+    "city": "Changsha",
+    "name": "Central South University (CSU)",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering",
+      "Master of Engineering in Civil and Hydraulic Engineering",
+      "PhD in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://civil.csu.edu.cn/English/Introduction.htm",
+      "https://civil.csu.edu.cn/English/Introduction.htm",
+      "https://civil.csu.edu.cn/English/Introduction.htm"
+    ],
+    "website": "https://www.csu.edu.cn",
+    "lat": 28.1578368,
+    "lon": 112.9322974,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Smart Cities & Buildings",
+      "Digital Twins",
+      "Prefabrication & Modular Construction",
+      "VR/AR",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Smart Cities & Buildings",
+      "Digital Twins",
+      "VR/AR"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "6000 - 25000",
+    "lastChecked": "2026-12-03",
+    "city": "Changsha",
+    "name": "Central South University of Forestry and Technology (CSUFT)",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://tmxy.csuft.edu.cn/virtual_attach_file.vsb?afc=Ynz64kUlQ2U8LYn8N74L8VRolVfoRliDUNC8oRlDMmlPMR-0gihFp2hmCIa0nkyanky4UYhRMNnfo7rRn7MVnR-anRlaM8VfMmLYUz98nmWFUllZM8VRMNMFLlUZUmARgjfNQmOelRGYLR-iLzGPMRUaLzNDozCsMzCYLkbaQ2CeosnJQDL0qIbtpYyPLmlPg4UsoRCPgtA8pUDcc&oid=2144085381&tid=1251&nid=47861&e=.pdf"
+    ],
+    "website": "https://www.csuft.edu.cn",
+    "lat": 28.1334272,
+    "lon": 112.9859381,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "12000 - 33000",
+    "lastChecked": "2026-12-03",
+    "name": "Hunan University of Technology (HUT)",
+    "city": "Zhuzhou",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://zsb.hut.edu.cn/xyzy/tmyhgcxy/znjz.htm"
+    ],
+    "website": "https://www.hut.edu.cn",
+    "lat": 27.8235839,
+    "lon": 113.1036921,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Digital Twins",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Digital Twins",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "3800 - 15000",
+    "lastChecked": "2026-12-03",
+    "name": "Hunan Institute of Technology (HNIT)",
+    "city": "Hengyang",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://www.hnit.edu.cn/tmyjzgcxy/info/1153/12783.htm",
+      "https://www.hnit.edu.cn/tmyjzgcxy/info/1153/11544.htm"
+    ],
+    "website": "https://www.hnit.edu.cn",
+    "lat": 26.884814,
+    "lon": 112.6796025,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "IoT",
+      "Digital Twins",
+      "Data Management",
+      "Digital Construction",
+      "Construction Management",
+      "Sustainability"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "IoT",
+      "Digital Twins",
+      "Data Management",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management",
+      "Sustainability"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "15000 - 40000",
+    "name": "Hunan University of Finance and Economics (HUFE)",
+    "city": "Changsha",
+    "programs": [
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://www.hufe.edu.cn/gcglxy/info/1533/12571.htm"
+    ],
+    "website": "https://www.hufe.edu.cn",
+    "lat": 28.2105351,
+    "lon": 112.9212967,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "nD BIM",
+      "Data Management",
+      "Digital Construction",
+      "Facility & Asset Management",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "nD BIM",
+      "Data Management",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "4800 - 16000",
+    "name": "Hunan Polytechnic of Water Resources and Electric Power",
+    "city": "Changsha",
+    "programs": [
+      "Diploma in Construction Cost",
+      "Diploma in Building Engineering Technology"
+    ],
+    "programLinks": [
+      "https://www.hnslsdxy.com/zsw/page/specshow.aspx?id=20130513155942108&cid=2013051308524363254",
+      "https://www.hnslsdxy.com/zsw/page/specshow.aspx?id=2021052016273259753&cid=2013051308524363254"
+    ],
+    "website": "https://www.hnslsdxy.com",
+    "lat": 28.2174793,
+    "lon": 113.1012389,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "20000 - 25000",
+    "lastChecked": "2026-12-03",
+    "city": "Zhengzhou",
+    "name": "Zhengzhou University (ZZU)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction and Smart Transportation"
+    ],
+    "programLinks": [
+      "https://www5.zzu.edu.cn/tmgc/info/1175/5074.htm"
+    ],
+    "website": "https://www.zzu.edu.cn",
+    "lat": 34.8214567,
+    "lon": 113.5297412,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "Data Management",
+      "IoT",
+      "AI & Machine Learning",
+      "Digital Construction",
+      "Infrastructure BIM",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "Data Management",
+      "IoT",
+      "AI & Machine Learning",
+      "Digital Construction",
+      "Infrastructure BIM"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "12000 - 48800",
+    "lastChecked": "2026-12-03",
+    "city": "Zhengzhou",
+    "name": "North China University of Water Resources and Electric Power (NCWU)",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www2.ncwu.edu.cn/tumu/info/1117/4168.htm"
+    ],
+    "website": "https://www.ncwu.edu.cn",
+    "lat": 34.7804494,
+    "lon": 113.7884777,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "Data Management",
+      "Robotics & Automation",
+      "Prefabrication & Modular Construction",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "AI & Machine Learning",
+      "Data Management",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "18000 - 35000",
+    "lastChecked": "2026-12-03",
+    "city": "Zhengzhou",
+    "name": "Zhengzhou University of Science and Technology",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://jycyfw1.zit.edu.cn/bkzy/znjz.htm"
+    ],
+    "website": "https://www.zit.edu.cn",
+    "lat": 34.7086895,
+    "lon": 113.5030721,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Data Management",
+      "Digital Fabrication",
+      "AI & Machine Learning",
+      "IoT",
+      "Prefabrication & Modular Construction",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Data Management",
+      "Digital Fabrication",
+      "AI & Machine Learning",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "4000 - 6000",
+    "lastChecked": "2026-12-03",
+    "city": "Zhengzhou",
+    "name": "Henan Vocational College of Water Conservancy and Environment",
+    "programs": [
+      "Diploma in Intelligent Construction Technology",
+      "Diploma in Construction Engineering Management"
+    ],
+    "programLinks": [
+      "http://tm.hwec.edu.cn/info/1142/5363.htm",
+      "https://tm.hwec.edu.cn/info/1097/1765.htm"
+    ],
+    "website": "https://www.hwec.edu.cn",
+    "lat": 34.3818835,
+    "lon": 113.8238649,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Data Management",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Data Management",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "4400 - 18400",
+    "lastChecked": "2026-12-03",
+    "name": "Henan University of Economics and Law (HUEL)",
+    "city": "Zhengzhou",
+    "programs": [
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://zs.huel.edu.cn/zyjj/glkxygcxy.htm"
+    ],
+    "website": "https://www.huel.edu.cn",
+    "lat": 34.7843333,
+    "lon": 113.8136573,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 18000",
+    "lastChecked": "2026-12-03",
+    "name": "Henan University of Technology (HAUT)",
+    "city": "Zhengzhou",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://zs.haut.edu.cn/info/1103/5852.htm"
+    ],
+    "website": "https://www.haut.edu.cn",
+    "lat": 34.8283818,
+    "lon": 113.5360877,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 22000",
+    "lastChecked": "2026-12-03",
+    "name": "Henan University of Science and Technology (HAUST)",
+    "city": "Luoyang",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://tmgc.haust.edu.cn/info/1035/37851.htm"
+    ],
+    "website": "https://www.haust.edu.cn",
+    "lat": 34.6029839,
+    "lon": 112.4154156,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "AI & Machine Learning",
+      "IoT",
+      "Facility & Asset Management",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "AI & Machine Learning",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Facility & Asset Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "7500 - 20000",
+    "lastChecked": "2026-12-03",
+    "name": "Zhongyuan University of Technology (ZUT)",
+    "city": "Zhengzhou",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://jg.zut.edu.cn/info/1130/1495.htm"
+    ],
+    "website": "https://www.zut.edu.cn",
+    "lat": 34.5862768,
+    "lon": 113.6825692,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Digital Fabrication",
+      "Facility & Asset Management",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Digital Fabrication",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Facility & Asset Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 15000",
+    "name": "Nanyang Institute of Technology (NYIST)",
+    "city": "Nanyang",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://zsw.nyist.edu.cn/info/1230/9446.htm"
+    ],
+    "website": "https://www.nyist.edu.cn",
+    "lat": 32.9704747,
+    "lon": 112.5446231,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Data Management",
+      "IoT",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "Data Management",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 33000",
+    "name": "Huanggang Polytechnic University",
+    "city": "Huanggang",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction Engineering"
+    ],
+    "programLinks": [
+      "https://www.hbhgzy.com.cn/xqxw/zyjs/content_38591"
+    ],
+    "website": "https://www.hbhgzy.com.cn",
+    "lat": 30.4365281,
+    "lon": 114.990869,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "588 - 5600",
+    "lastChecked": "2026-12-03",
+    "name": "Nanyang Normal University",
+    "city": "Nanyang",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www2.nynu.edu.cn/yuanxi/tmgcxy/info/1212/3097.htm"
+    ],
+    "website": "https://www.nynu.edu.cn",
+    "lat": 32.9810151,
+    "lon": 112.5159527,
+    "geoSource": "nominatim:street",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "3000 - 20000",
+    "lastChecked": "2026-12-03",
+    "name": "Anyang Normal University",
+    "city": "Anyang",
+    "programs": [
+      "Bachelor of Architecture"
+    ],
+    "programLinks": [
+      "https://zs.aynu.edu.cn/__local/6/2D/13/BC14885E2F31554A3252BE4480C_53E00E05_1F9A83.pdf"
+    ],
+    "website": "https://www.aynu.edu.cn",
+    "lat": 36.089076,
+    "lon": 114.3525514,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "Heritage BIM",
+      "VR/AR",
+      "Digital Design",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "Heritage BIM",
+      "VR/AR",
+      "Digital Design"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5000 - 18000",
+    "name": "Yangzhou University (YZU)",
+    "city": "Yangzhou",
+    "programs": [
+      "Bachelor of Architecture"
+    ],
+    "programLinks": [
+      "https://jgxy.yzu.edu.cn/info/1036/5717.htm"
+    ],
+    "website": "https://www.yzu.edu.cn",
+    "lat": 32.344177,
+    "lon": 119.3946863,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "Digital Design",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "Digital Design",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "6000 - 15000",
+    "lastChecked": "2026-12-03",
+    "name": "Zhengzhou University of Industrial Technology",
+    "city": "Zhengzhou",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://jg.zzuit.edu.cn/xygk.htm"
+    ],
+    "website": "https://www.zzuit.edu.cn",
+    "lat": 34.413437,
+    "lon": 113.7511576,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "16000 - 25000",
+    "lastChecked": "2026-12-03",
+    "name": "Huanghe Jiaotong University",
+    "city": "Jiaozuo",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction and Smart Transportation"
+    ],
+    "programLinks": [
+      "https://jtgcxy.zjtu.edu.cn/content/bkzy/202405/2253.html"
+    ],
+    "website": "https://www.zjtu.edu.cn",
+    "lat": 35.0861087,
+    "lon": 113.4418459,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "AI & Machine Learning",
+      "Data Management",
+      "Digital Twins",
+      "IoT",
+      "Digital Construction",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "AI & Machine Learning",
+      "Data Management",
+      "Digital Twins",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5500 - 17000",
+    "lastChecked": "2026-12-03",
+    "name": "Qingdao University of Technology (QUT)",
+    "city": "Qingdao",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering in Civil Engineering",
+      "Master of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://zhaosheng.qut.edu.cn/zyjj/tmgcxy/znjz.htm",
+      "https://fwzx.qut.edu.cn/info/1319/18787.htm",
+      "https://fwzx.qut.edu.cn/info/1319/18787.htm"
+    ],
+    "website": "https://www.qut.edu.cn",
+    "lat": 35.9738872,
+    "lon": 120.1998057,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "IoT",
+      "AI & Machine Learning",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning",
+      "VR/AR",
+      "Robotics & Automation",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "IoT",
+      "AI & Machine Learning",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning",
+      "VR/AR",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5500 - 24800",
+    "lastChecked": "2026-12-03",
+    "name": "Liaocheng University (LCU)",
+    "city": "Liaocheng",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://jgxy.lcu.edu.cn/rcpy/bksjy/zyjs/598054.htm"
+    ],
+    "website": "https://www.lcu.edu.cn",
+    "lat": 36.4318169,
+    "lon": 116.005428,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "GIS & BIM Integration",
+      "Digital Construction"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "AI & Machine Learning",
+      "Data Management",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Fabrication",
+      "GIS & BIM Integration",
+      "Digital Construction"
+    ],
+    "domains": []
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5500 - 18000",
+    "lastChecked": "2026-12-03",
+    "name": "Qingdao Binhai University",
+    "city": "Qingdao",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www.qdbhu.edu.cn/characteristicSpecialty/undergraduate/intelligentConstruction_index.html"
+    ],
+    "website": "https://www.qdbhu.edu.cn",
+    "lat": 35.9816964,
+    "lon": 120.1623183,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5500 - 19000",
+    "name": "Qingdao City University",
+    "city": "Qingdao",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction",
+      "Bachelor of Engineering in Civil Engineering",
+      "Bachelor of Engineering Cost"
+    ],
+    "programLinks": [
+      "https://www.qdc.edu.cn/en/major/infobk/89",
+      "https://www.qdc.edu.cn/en/major/infobk/88",
+      "https://www.qdc.edu.cn/major/info/16"
+    ],
+    "website": "https://www.qdc.edu.cn",
+    "lat": 36.306235,
+    "lon": 120.4984636,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "Programming",
+      "AI & Machine Learning",
+      "Digital Twins",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Construction",
+      "nD BIM",
+      "Data Management",
+      "Civil Engineering",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Programming",
+      "AI & Machine Learning",
+      "Digital Twins",
+      "IoT",
+      "Robotics & Automation",
+      "Digital Construction",
+      "nD BIM",
+      "Data Management"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "5500 - 35000",
+    "name": "Shandong University of Science and Technology (SDUST)",
+    "city": "Qingdao",
+    "programs": [
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://zyxy.sdust.edu.cn/xkjs/zysz.htm"
+    ],
+    "website": "https://www.sdust.edu.cn",
+    "lat": 36.0014644,
+    "lon": 120.1163655,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "IoT",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "IoT",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "7500 - 12000",
+    "lastChecked": "2026-12-03",
+    "name": "Shandong Technology and Business University (SDTBU)",
+    "city": "Yantai",
+    "programs": [
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "https://zs.sdtbu.edu.cn/info/2089/6355.htm"
+    ],
+    "website": "https://www.sdtbu.edu.cn",
+    "lat": 37.4856258,
+    "lon": 121.4456565,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "15000 - 24800",
+    "lastChecked": "2026-12-03",
+    "name": "Shandong Jiaotong University (SDJTU)",
+    "city": "Jinan",
+    "programs": [
+      "Bachelor of Engineering Management"
+    ],
+    "programLinks": [
+      "http://tmgc.sdjtu.edu.cn/info/1106/1424.htm"
+    ],
+    "website": "https://www.sdjtu.edu.cn",
+    "lat": 36.5380251,
+    "lon": 116.7871553,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Construction Management",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM"
+    ],
+    "domains": [
+      "Construction Management",
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "1850",
+    "lastChecked": "2026-12-03",
+    "name": "Shandong University (SDU)",
+    "city": "Jinan",
+    "programs": [
+      "Micro-major in Smart Transportation and Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www.qltrans.sdu.edu.cn/info/1021/3212.htm"
+    ],
+    "website": "https://www.sdu.edu.cn",
+    "lat": 36.6762518,
+    "lon": 117.0538936,
+    "geoSource": "nominatim:name",
+    "topics": [
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "IoT",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "16000",
+    "name": "Heze University",
+    "city": "Heze",
+    "programs": [
+      "Bachelor of Engineering in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://zyhj.hezeu.edu.cn/info/1120/1523.htm"
+    ],
+    "website": "https://www.hezeu.edu.cn",
+    "lat": 35.2331078,
+    "lon": 115.4720195,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "8000 - 17000",
+    "name": "Shandong Urban Construction Vocational College",
+    "city": "Jinan",
+    "programs": [
+      "Diploma in Building Engineering Technology"
+    ],
+    "programLinks": [
+      "https://jzgc.sduc.edu.cn/zyjs/jzgcjs.htm"
+    ],
+    "website": "https://www.sduc.edu.cn",
+    "lat": 36.6403767,
+    "lon": 117.2649988,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software"
+    ],
+    "domains": [
+      "Prefabrication & Modular Construction",
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "China",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Eastern Asia",
+    "costCurrency": "CNY",
+    "cost": "12000 - 27500",
+    "name": "Qilu Institute of Technology",
+    "city": "Jinan",
+    "programs": [
+      "Bachelor of Engineering Cost",
+      "Bachelor of Engineering in Intelligent Construction"
+    ],
+    "programLinks": [
+      "https://www.qlit.edu.cn/tmgcxy/zyss/bkzy/bkzyjs/2024/0624/47346.html",
+      "https://www.qlit.edu.cn/tmgcxy/zyss/bkzy/"
+    ],
+    "website": "https://www.qlit.edu.cn",
+    "lat": 36.6752273,
+    "lon": 117.5381075,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-03",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "nD BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
     ]
   }
 ]
