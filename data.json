@@ -5430,7 +5430,9 @@
       "Parametric & Generative Design",
       "Programming",
       "3D Modeling & Scanning",
-      "VR/AR"
+      "VR/AR",
+      "Architecture",
+      "Construction Engineering"
     ],
     "computingTopics": [
       "BIM",
@@ -5442,13 +5444,16 @@
       "3D Modeling & Scanning",
       "VR/AR"
     ],
-    "domains": [],
+    "domains": [
+      "Architecture",
+      "Construction Engineering"
+    ],
     "verificationLevel": 2,
     "website": "https://www.howest.be",
     "lat": 51.19471,
     "lon": 3.2168,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -9138,7 +9143,7 @@
     ],
     "programLinks": [
       "https://www.mci.edu/en/study/master/digital-business-software-engineering",
-      "https://www.mci.edu/en/"
+      "https://www.mci.edu/en/study/bachelor/smart-building-technologies"
     ],
     "accreditation": [
       "AQ Austria"
@@ -9155,7 +9160,9 @@
       "Smart Cities & Buildings",
       "BIM",
       "IoT",
-      "Energy Performance"
+      "Energy Performance",
+      "Construction Engineering",
+      "Facility & Asset Management"
     ],
     "computingTopics": [
       "Digital Twins",
@@ -9165,13 +9172,16 @@
       "IoT",
       "Energy Performance"
     ],
-    "domains": [],
+    "domains": [
+      "Construction Engineering",
+      "Facility & Asset Management"
+    ],
     "verificationLevel": 2,
     "website": "https://www.mci.edu/en/",
     "lat": 47.26543,
     "lon": 11.39277,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -11537,20 +11547,27 @@
     "topics": [
       "BIM",
       "GIS & BIM Integration",
-      "Infrastructure BIM"
+      "Infrastructure BIM",
+      "Architecture",
+      "Civil Engineering",
+      "Infrastructure Engineering"
     ],
     "computingTopics": [
       "BIM",
       "GIS & BIM Integration",
       "Infrastructure BIM"
     ],
-    "domains": [],
+    "domains": [
+      "Architecture",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
     "verificationLevel": 2,
     "website": "https://akademie.rub.de",
     "lat": 51.44416,
     "lon": 7.261,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -15324,7 +15341,8 @@
       "Digital Construction",
       "BIM Software",
       "VR/AR",
-      "Digital Fabrication"
+      "Digital Fabrication",
+      "Construction Management"
     ],
     "computingTopics": [
       "BIM",
@@ -15334,13 +15352,15 @@
       "VR/AR",
       "Digital Fabrication"
     ],
-    "domains": [],
+    "domains": [
+      "Construction Management"
+    ],
     "verificationLevel": 2,
     "website": "https://artsetmetiers.fr/",
     "lat": 48.86547,
     "lon": 2.35611,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -19793,7 +19813,7 @@
     "programLinks": [
       "https://ce.gantep.edu.tr/pages.php?url=ders-icerikleri-10",
       "https://ce.gantep.edu.tr/pages.php?url=ders-icerikleri-10",
-      "https://ce.gantep.edu.tr/"
+      "https://ce.gantep.edu.tr/pages.php?url=mechanic-48&dil=en"
     ],
     "accreditation": [
       "MÜDEK",
@@ -19808,13 +19828,15 @@
       "Programming",
       "CAD/CAM",
       "Construction Informatics",
+      "AI & Machine Learning",
       "Civil Engineering",
       "Construction Management"
     ],
     "computingTopics": [
       "Programming",
       "CAD/CAM",
-      "Construction Informatics"
+      "Construction Informatics",
+      "AI & Machine Learning"
     ],
     "domains": [
       "Civil Engineering",
@@ -19825,7 +19847,7 @@
     "lat": 37.03548,
     "lon": 37.31847,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-06",
     "region": "Western Asia",
     "costCurrency": "TRY"
   },
@@ -21690,7 +21712,9 @@
       "GIS & BIM Integration",
       "3D Modeling & Scanning",
       "CAD/CAM",
-      "Data Management"
+      "Data Management",
+      "Infrastructure Engineering",
+      "Facility & Asset Management"
     ],
     "computingTopics": [
       "GIS & BIM Integration",
@@ -21698,13 +21722,16 @@
       "CAD/CAM",
       "Data Management"
     ],
-    "domains": [],
+    "domains": [
+      "Infrastructure Engineering",
+      "Facility & Asset Management"
+    ],
     "verificationLevel": 2,
     "website": "https://selkirk.ca/programs/geographic-information-systems-advanced-diploma",
     "lat": 49.30722,
     "lon": -117.6473,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-23",
+    "lastChecked": "2026-12-06",
     "region": "North America",
     "costCurrency": "CAD"
   },
@@ -21903,20 +21930,23 @@
     "topics": [
       "GIS & BIM Integration",
       "3D Modeling & Scanning",
-      "Data Management"
+      "Data Management",
+      "Infrastructure Engineering"
     ],
     "computingTopics": [
       "GIS & BIM Integration",
       "3D Modeling & Scanning",
       "Data Management"
     ],
-    "domains": [],
+    "domains": [
+      "Infrastructure Engineering"
+    ],
     "verificationLevel": 2,
     "website": "https://www.viu.ca/programs/arts-humanities-social-sciences/advanced-diploma-geographical-information-systems-gis",
     "lat": 49.15789,
     "lon": -123.96564,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-23",
+    "lastChecked": "2026-12-06",
     "region": "North America",
     "costCurrency": "CAD"
   },
@@ -71024,19 +71054,24 @@
     "topics": [
       "BIM",
       "ISO 19650",
-      "Data Management"
+      "Data Management",
+      "Construction Management",
+      "Project Management"
     ],
     "website": "https://www.bsigroup.com/vi-VN/",
     "lat": 10.7737261,
     "lon": 106.7166008,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-11-17",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
       "ISO 19650",
       "Data Management"
     ],
-    "domains": []
+    "domains": [
+      "Construction Management",
+      "Project Management"
+    ]
   },
   {
     "country": "Malaysia",
@@ -72498,19 +72533,24 @@
     "topics": [
       "BIM",
       "ISO 19650",
-      "Collaborative Workflows"
+      "Collaborative Workflows",
+      "Construction Management",
+      "Project Management"
     ],
     "website": "https://www.bsigroup.com/en-PH/",
     "lat": 14.5904492,
     "lon": 120.9803621,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-11-17",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
       "ISO 19650",
       "Collaborative Workflows"
     ],
-    "domains": []
+    "domains": [
+      "Construction Management",
+      "Project Management"
+    ]
   },
   {
     "country": "Philippines",
@@ -72536,19 +72576,24 @@
     "topics": [
       "BIM",
       "BIM Software",
-      "Digital Construction"
+      "Digital Construction",
+      "Architecture",
+      "Construction Management"
     ],
     "website": "https://www.ilo.org",
     "lat": 14.5774392,
     "lon": 121.0338973,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-11-17",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
       "BIM Software",
       "Digital Construction"
     ],
-    "domains": []
+    "domains": [
+      "Architecture",
+      "Construction Management"
+    ]
   },
   {
     "country": "Philippines",
@@ -76277,20 +76322,25 @@
       "BIM",
       "ISO 19650",
       "Collaborative Workflows",
-      "Data Management"
+      "Data Management",
+      "Construction Management",
+      "Project Management"
     ],
     "website": "https://www.bsigroup.com/ja-JP/",
     "lat": 35.4503381,
     "lon": 139.6343802,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-11-17",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
       "ISO 19650",
       "Collaborative Workflows",
       "Data Management"
     ],
-    "domains": []
+    "domains": [
+      "Construction Management",
+      "Project Management"
+    ]
   },
   {
     "country": "Japan",
@@ -76466,20 +76516,25 @@
       "BIM",
       "BIM Software",
       "Digital Construction",
-      "Collaborative Workflows"
+      "Collaborative Workflows",
+      "Architecture",
+      "Civil Engineering"
     ],
     "website": "https://bhrighu.in",
     "lat": 12.8903178,
     "lon": 77.6389484,
     "geoSource": "nominatim:locality",
-    "lastChecked": "2026-11-17",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
       "BIM Software",
       "Digital Construction",
       "Collaborative Workflows"
     ],
-    "domains": []
+    "domains": [
+      "Architecture",
+      "Civil Engineering"
+    ]
   },
   {
     "country": "Japan",
@@ -91045,14 +91100,21 @@
     "topics": [
       "BIM",
       "BIM Software",
-      "Collaborative Workflows"
+      "Collaborative Workflows",
+      "Architecture",
+      "Civil Engineering",
+      "Construction Management"
     ],
     "computingTopics": [
       "BIM",
       "BIM Software",
       "Collaborative Workflows"
     ],
-    "domains": []
+    "domains": [
+      "Architecture",
+      "Civil Engineering",
+      "Construction Management"
+    ]
   },
   {
     "country": "Ethiopia",
@@ -91530,17 +91592,19 @@
     "lat": -26.188,
     "lon": 28.057,
     "geoSource": "manual:city",
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-06",
     "topics": [
       "BIM",
       "Digital Twins",
       "Digital Construction",
+      "Digital Fabrication",
       "Construction Management"
     ],
     "computingTopics": [
       "BIM",
       "Digital Twins",
-      "Digital Construction"
+      "Digital Construction",
+      "Digital Fabrication"
     ],
     "domains": [
       "Construction Management"
@@ -92100,5 +92164,45 @@
     "lon": 138.6042,
     "geoSource": "manual:campus",
     "website": "https://adelaide.edu.au/"
+  },
+  {
+    "name": "Universidad de Costa Rica (UCR)",
+    "country": "Costa Rica",
+    "city": "San José",
+    "programs": [
+      "Licenciatura en Arquitectura"
+    ],
+    "programLinks": [
+      "https://arquis.ucr.ac.cr/estudiar-arquitectura/licenciatura.html"
+    ],
+    "accreditation": [
+      "ANPADEH (international, valid to 5 December 2029)"
+    ],
+    "language": "Spanish",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "385200 - 1401840",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.ucr.ac.cr/",
+    "lat": 9.9347873,
+    "lon": -84.0525863,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-06",
+    "region": "Central America",
+    "costCurrency": "CRC",
+    "graduatesEstimated": false
   }
 ]

@@ -1,6 +1,6 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1948 institutions in 125 countries: Europe (383), North America (340), Eastern Asia (291), South America (284), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (29), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1949 institutions in 126 countries: Europe (383), North America (340), Eastern Asia (291), South America (284), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (30), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
   "version": "1.7.0",
   "generated": "2026-12-06",
   "license": "CC BY 4.0",
@@ -9,8 +9,8 @@
   "maintainerContact": "<add maintainer email or ORCID>",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1948,
-    "countries": 125,
+    "institutions": 1949,
+    "countries": 126,
     "countryList": [
       "Afghanistan",
       "Albania",
@@ -35,6 +35,7 @@
       "Chile",
       "China",
       "Colombia",
+      "Costa Rica",
       "Croatia",
       "Cyprus",
       "Czech Republic",
@@ -149,7 +150,7 @@
       "Western Asia": 90,
       "Oceania": 41,
       "Northern Africa": 41,
-      "Central America": 29,
+      "Central America": 30,
       "Central Asia": 15,
       "Eastern Africa": 10,
       "Caribbean": 6,
@@ -168,7 +169,7 @@
       "derived": "2026-07-20",
       "geoSourceLegend": {
         "manual:campus": 469,
-        "nominatim:name": 448,
+        "nominatim:name": 449,
         "nominatim:name+city": 392,
         "manual:city": 306,
         "nominatim:city": 202,
@@ -187,26 +188,42 @@
       },
       "geoSourceCounts": {
         "manual:campus": 469,
+        "nominatim:name": 449,
         "nominatim:name+city": 392,
         "manual:city": 306,
         "nominatim:city": 202,
         "nominatim:name (audited)": 85,
-        "nominatim:name": 448,
-        "manual:campus (audited)": 5
+        "nominatim:locality": 17,
+        "nominatim:road": 6,
+        "nominatim:street": 6,
+        "manual:campus (audited)": 5,
+        "nominatim:landmark": 3,
+        "nominatim:district": 3,
+        "nominatim:address": 2,
+        "nominatim:postcode": 1,
+        "nominatim:mandal": 1,
+        "institution:official": 1,
+        "nominatim": 1
       },
-      "campusLevel": 577,
-      "cityCentroidOnly": 900
+      "campusLevel": 1008,
+      "cityCentroidOnly": 900,
+      "countDefinitions": {
+        "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited)",
+        "cityCentroidOnly": "geoSource nominatim:name+city, nominatim:city, manual:city (not an audited campus point)",
+        "cityLevelByMethod": "geoSource nominatim:city, manual:city (city centroid by method)"
+      },
+      "cityLevelByMethod": 508
     },
     "graduatesPerYear": {
       "nature": "Values are annual-graduate estimates, expressed as ranges. They are indicative, not official institutional statistics.",
       "imputation": "Records originally lacking a figure were imputed from the median of peer institutions in this dataset (same country and institution type where n>=3, widening to type, then to all). Imputed records carry `graduatesEstimated: true`.",
       "imputedCount": 295,
-      "notPublishedCount": 1633
+      "notPublishedCount": 1634
     },
     "cost": {
       "unit": "indicative tuition in each record's costCurrency (local currency; per year unless the record states otherwise in its sources).",
       "note": "Ranges run from the lowest to the highest published yearly fee (e.g. home to international, or across the record's programmes), taken from the institution's own pages or, where the institution publishes none, an official national source (e.g. Türkiye's ÖSYM programme guide, Oman's Ministry of Higher Education guide). Per-credit or whole-programme fees are converted to a yearly figure (standard full-time load, or total divided by stated duration). '0' = no tuition charged (e.g. state-university places for citizens, funded places). '-' = fee not published. Values are written as plain integers without thousands separators, as a single figure or 'min - max'.",
-      "numericRecords": 1899,
+      "numericRecords": 1900,
       "notPublishedRecords": 49,
       "notes": [
         "A cost of 0 records confirmed free places (e.g. publicly funded or regimental-gratuity places) and is a lower bound; fee-paying places may also exist."
@@ -220,7 +237,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1915,
+        "2": 1916,
         "3": 1
       }
     },
@@ -231,8 +248,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1948,
-      "recordsWithDomain": 1936,
+      "recordsWithComputingTopic": 1949,
+      "recordsWithDomain": 1949,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",
@@ -260,8 +277,8 @@
     "lastChecked": "ISO date a record's programme/fee data was last verified against source; null = not yet verified in this provenance system"
   },
   "knownLimitations": [
-    "900 institutions are pinned to a location other than an audited campus point (geoSource 'nominatim:name+city', 'nominatim:city', 'manual:city'); many of these are city or regional-capital centroids rather than the campus.",
-    "1633 graduatesPerYear values are 'Not published'; all graduate figures are indicative, not official statistics.",
+    "900 institutions are pinned to a location other than an audited campus point (geoSource 'nominatim:name+city', 'nominatim:city', 'manual:city'); 508 of these are city centroids by method ('nominatim:city', 'manual:city').",
+    "1634 graduatesPerYear values are 'Not published'; all graduate figures are indicative, not official statistics.",
     "49 cost values are '-' because the institution does not publish the fee (enquiry-gated, apprenticeship-funded, calculator-only, or price on request).",
     "'0' cost conflates fully free tuition with tuition-free programmes that still charge semester/administrative contributions.",
     "Cost figures are current-year rates and will drift; re-verify against source before citing.",
@@ -284,7 +301,7 @@
     "overTagged": 0,
     "underTaggedRate": "52% of verified (100% of single-tag records)",
     "mostCommonlyOmitted": "AI & Machine Learning",
-    "recordsVerifiedToDate": 1948,
+    "recordsVerifiedToDate": 1949,
     "censusStatus": "In progress (38/309 verified). Sample rate (>50% under-tagged) warrants full verification; CESI campuses corrected via shared national-programme evidence. Priority: <=2-tag population. Records verified under the rubric carry lastChecked."
   }
 }
