@@ -11,7 +11,7 @@ Interactive map of global higher-education institutions offering programmes in d
 | File / folder | Purpose |
 |---|---|
 | `index.html` | **The map viewer.** Map UI, filters, search and tooltips, with Leaflet loaded from a CDN. Loads `data.json` at runtime, so it must be served over HTTP (GitHub Pages, or `python3 -m http.server` for a local preview); opening the file directly from disk will not load the data. |
-| `data.json` | **The canonical dataset.** Currently 1787 institutions in 110 countries (Europe (385), North America (341), South America (285), Southern Asia (265), Eastern Asia (191), South-eastern Asia (142), Western Asia (90), Oceania (44), Central America (21), Central Asia (15), Caribbean (5), Eastern Africa (3)) and the single source of truth. The viewer reads it directly at runtime; also intended for citation, reuse, and archival deposit. |
+| `data.json` | **The canonical dataset.** Currently 1948 institutions in 125 countries (Europe (383), North America (340), Eastern Asia (291), South America (284), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (29), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2)) and the single source of truth. The viewer reads it directly at runtime; also intended for citation, reuse, and archival deposit. |
 | `dataset-metadata.json` | Dataset-level provenance: version, sources of record, methodology (geocoding, graduate estimation, cost sourcing), verification-level distribution, and known limitations. Not consumed by the app; intended for reuse, review, and archival deposit. |
 | `topic-vocabulary.json` | Controlled vocabulary for the `topics` field: 40 terms split into two facets — computing/digital topics (25) and domains/disciplines (15), each with a definition. New dataset entries should use these controlled terms only. |
 | `tagging-rubric.md` | The rule governing how topics are assigned and verified (named course/module or explicit learning outcome; applied uniformly), plus the interpretation of tags as a confirmed-presence floor. Governs the ongoing verification census. |
@@ -26,12 +26,12 @@ Interactive map of global higher-education institutions offering programmes in d
 | `name`, `city`, `country` | string | Institution identity. |
 | `lat`, `lon` | number | Geographic coordinates (WGS84). |
 | `geoSource` | string | How the coordinates were derived — see below. |
-| `programs`, `programLinks` | string[] | Programme names and their URLs. |
+| `programs`, `programLinks` | string[] | Programme names and their URLs. Each link is a live page on the institution's own site (not a PDF); where no programme page exists, it is the department or faculty page that names the programme. Links last checked 6 December 2026. |
 | `topics` | string[] | All topics covered, from the controlled vocabulary in `topic-vocabulary.json`. |
 | `computingTopics` | string[] | Subset of `topics` that are computing/digital topics (the subject of this map). Derived. |
 | `domains` | string[] | Subset of `topics` that are built-environment domains/disciplines (context, e.g. Architecture). Derived. |
 | `accreditation` | string[] | Accrediting/professional bodies. |
-| `language` | string | Language(s) of instruction. |
+| `language` | string | Language(s) of instruction, taken from the institution's own statement (or an official national source) for the listed programmes. Where more than one language is used, the national language comes first and languages are separated by " / "; the order does not indicate which language dominates. Where no statement could be found, the language of instruction set by national policy is used (usually the national language; "Arabic / English" for Egyptian credit-hours and postgraduate engineering programmes). A national language is never added if it is not used for instruction. |
 | `mode` | string | Full-time / Part-time / Distance / Apprenticeship, combined with ` / ` (e.g. `Full-time / Part-time`). |
 | `delivery` | string | Presential / Online / Hybrid, combined with ` / ` (e.g. `Presential / Online`). |
 | `cost` | string | Indicative annual fee in the record's `costCurrency`. Ranges run lowest to highest published fee. `0` = no tuition; `-` = fee not published by the institution. |

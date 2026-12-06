@@ -1,19 +1,20 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1787 institutions in 110 countries: Europe (385), North America (341), South America (285), Southern Asia (265), Eastern Asia (191), South-eastern Asia (142), Western Asia (90), Oceania (44), Central America (21), Central Asia (15), Caribbean (5), Eastern Africa (3).",
-  "version": "1.6.0",
-  "generated": "2026-11-17",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1948 institutions in 125 countries: Europe (383), North America (340), Eastern Asia (291), South America (284), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (29), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
+  "version": "1.7.0",
+  "generated": "2026-12-06",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "citation": "Construction-Computing Education Map (v1.6.0). CC BY 4.0. <add author / DOI on deposit>.",
+  "citation": "Construction-Computing Education Map (v1.7.0). CC BY 4.0. <add author / DOI on deposit>.",
   "maintainerContact": "<add maintainer email or ORCID>",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1787,
-    "countries": 110,
+    "institutions": 1948,
+    "countries": 125,
     "countryList": [
       "Afghanistan",
       "Albania",
+      "Algeria",
       "Argentina",
       "Armenia",
       "Australia",
@@ -27,6 +28,7 @@
       "Bolivia",
       "Bosnia and Herzegovina",
       "Brazil",
+      "Brunei",
       "Bulgaria",
       "Cambodia",
       "Canada",
@@ -36,16 +38,19 @@
       "Croatia",
       "Cyprus",
       "Czech Republic",
+      "Côte d'Ivoire",
       "Denmark",
       "Dominican Republic",
       "Ecuador",
+      "Egypt",
       "Estonia",
+      "Ethiopia",
       "Finland",
       "France",
       "French Guiana",
-      "French Polynesia",
       "Georgia",
       "Germany",
+      "Ghana",
       "Greece",
       "Guadeloupe",
       "Guatemala",
@@ -59,9 +64,11 @@
       "Ireland",
       "Israel",
       "Italy",
+      "Jamaica",
       "Japan",
       "Jordan",
       "Kazakhstan",
+      "Kenya",
       "Kosovo",
       "Kuwait",
       "Latvia",
@@ -70,17 +77,21 @@
       "Lithuania",
       "Luxembourg",
       "Macau",
+      "Madagascar",
       "Malaysia",
       "Maldives",
       "Malta",
+      "Mauritius",
       "Mayotte",
       "Mexico",
       "Moldova",
       "Mongolia",
+      "Morocco",
       "Nepal",
       "Netherlands",
       "New Caledonia",
       "New Zealand",
+      "Nigeria",
       "North Macedonia",
       "Norway",
       "Oman",
@@ -96,12 +107,14 @@
       "Qatar",
       "Romania",
       "Russia",
+      "Rwanda",
       "Réunion",
       "Saudi Arabia",
       "Serbia",
       "Singapore",
       "Slovakia",
       "Slovenia",
+      "South Africa",
       "South Korea",
       "Spain",
       "Sri Lanka",
@@ -110,7 +123,9 @@
       "Switzerland",
       "Syria",
       "Taiwan",
+      "Tanzania",
       "Thailand",
+      "Tunisia",
       "Turkey",
       "Turkmenistan",
       "Ukraine",
@@ -123,62 +138,79 @@
       "Vietnam",
       "Yemen"
     ],
-    "distinctTopics": 43,
+    "distinctTopics": 40,
     "regions": {
-      "Europe": 385,
-      "North America": 341,
-      "South America": 285,
-      "Southern Asia": 265,
-      "Eastern Asia": 191,
-      "South-eastern Asia": 142,
+      "Europe": 383,
+      "North America": 340,
+      "Eastern Asia": 291,
+      "South America": 284,
+      "Southern Asia": 266,
+      "South-eastern Asia": 144,
       "Western Asia": 90,
-      "Oceania": 44,
-      "Central America": 21,
+      "Oceania": 41,
+      "Northern Africa": 41,
+      "Central America": 29,
       "Central Asia": 15,
-      "Caribbean": 5,
-      "Eastern Africa": 3
+      "Eastern Africa": 10,
+      "Caribbean": 6,
+      "Western Africa": 6,
+      "Southern Africa": 2
     }
   },
   "sourcesOfRecord": {
     "note": "Primary per-record sources are the institution homepage (`website`) and the programme pages (`programLinks`). No third-party aggregator is treated as authoritative.",
-    "basemap": "© OpenStreetMap contributors"
+    "basemap": "© OpenStreetMap contributors",
+    "accreditationChina": "China accreditation (MOHURD programme evaluation, joint with CEEAA for the civil-engineering class; NBAA for architecture) is taken from MOHURD's 2025 notice and its seven attached lists (status as of May 2025). The official sites were unreachable, so the lists were read from a third-party copy verified against the published per-list totals and an institution's own announcement. Only entries valid on the record's lastChecked date are recorded."
   },
   "methodology": {
     "coordinates": {
       "method": "Geocoded with OpenStreetMap Nominatim, then a precision-audit pass that re-queried city-centroid fallbacks with a 25 km distance gate, plus manual verification of unresolved cases. Per-record method recorded in `geoSource`.",
       "derived": "2026-07-20",
       "geoSourceLegend": {
-        "manual:campus": 464,
-        "nominatim:name+city": 383,
-        "manual:city": 217,
-        "nominatim:city": 188,
+        "manual:campus": 469,
+        "nominatim:name": 448,
+        "nominatim:name+city": 392,
+        "manual:city": 306,
+        "nominatim:city": 202,
         "nominatim:name (audited)": 85,
-        "nominatim:name": 23,
-        "manual:campus (audited)": 5
+        "nominatim:locality": 17,
+        "nominatim:road": 6,
+        "nominatim:street": 6,
+        "manual:campus (audited)": 5,
+        "nominatim:landmark": 3,
+        "nominatim:district": 3,
+        "nominatim:address": 2,
+        "nominatim:postcode": 1,
+        "nominatim:mandal": 1,
+        "institution:official": 1,
+        "nominatim": 1
       },
       "geoSourceCounts": {
-        "manual:campus": 464,
-        "nominatim:name+city": 383,
-        "manual:city": 217,
-        "nominatim:city": 188,
+        "manual:campus": 469,
+        "nominatim:name+city": 392,
+        "manual:city": 306,
+        "nominatim:city": 202,
         "nominatim:name (audited)": 85,
-        "nominatim:name": 23,
+        "nominatim:name": 448,
         "manual:campus (audited)": 5
       },
       "campusLevel": 577,
-      "cityCentroidOnly": 788
+      "cityCentroidOnly": 900
     },
     "graduatesPerYear": {
       "nature": "Values are annual-graduate estimates, expressed as ranges. They are indicative, not official institutional statistics.",
       "imputation": "Records originally lacking a figure were imputed from the median of peer institutions in this dataset (same country and institution type where n>=3, widening to type, then to all). Imputed records carry `graduatesEstimated: true`.",
-      "imputedCount": 296,
-      "notPublishedCount": 1471
+      "imputedCount": 295,
+      "notPublishedCount": 1633
     },
     "cost": {
       "unit": "indicative tuition in each record's costCurrency (local currency; per year unless the record states otherwise in its sources).",
-      "note": "Ranges run from the lowest to the highest published yearly fee (e.g. home to international, or across the record's programmes), taken from the institution's own pages or, where the institution publishes none, an official national source (e.g. Türkiye's ÖSYM programme guide, Oman's Ministry of Higher Education guide). Per-credit or whole-programme fees are converted to a yearly figure (standard full-time load, or total divided by stated duration). '0' = no tuition charged (e.g. state-university places for citizens, funded places). '-' = fee not published.",
-      "numericRecords": 1734,
-      "notPublishedRecords": 53
+      "note": "Ranges run from the lowest to the highest published yearly fee (e.g. home to international, or across the record's programmes), taken from the institution's own pages or, where the institution publishes none, an official national source (e.g. Türkiye's ÖSYM programme guide, Oman's Ministry of Higher Education guide). Per-credit or whole-programme fees are converted to a yearly figure (standard full-time load, or total divided by stated duration). '0' = no tuition charged (e.g. state-university places for citizens, funded places). '-' = fee not published. Values are written as plain integers without thousands separators, as a single figure or 'min - max'.",
+      "numericRecords": 1899,
+      "notPublishedRecords": 49,
+      "notes": [
+        "A cost of 0 records confirmed free places (e.g. publicly funded or regimental-gratuity places) and is a lower bound; fee-paying places may also exist."
+      ]
     },
     "verificationLevel": {
       "legend": {
@@ -187,8 +219,8 @@
         "3": "confirmed directly by the institution"
       },
       "counts": {
-        "1": 31,
-        "2": 1333,
+        "1": 32,
+        "2": 1915,
         "3": 1
       }
     },
@@ -199,13 +231,26 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1365,
-      "recordsWithDomain": 1334,
+      "recordsWithComputingTopic": 1948,
+      "recordsWithDomain": 1936,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",
         "interpretation": "Tags are confirmed curriculum presence (a floor), not an exhaustive measure; absence = not confirmed from public sources. Documentation bias is a stated limitation."
       }
+    },
+    "language": {
+      "source": "Language of instruction as stated by the institution for the listed programmes (programme page, catalogue, prospectus, admissions or FAQ page), or by an official national source; reviewed December 2026 for records outside English-speaking countries.",
+      "format": "Single language, or several separated by ' / '. The national (official) language comes first; other languages follow in their original order. Where two languages are both official (e.g. Canada, Kazakhstan) or neither is national, the original order is kept.",
+      "orderMeaning": "Order does not indicate which language dominates.",
+      "default": "Where no statement could be found, the language of instruction set by national policy is used: usually the national language, but not where national policy sets another medium (e.g. English in Bhutan). For Egyptian credit-hours and postgraduate engineering programmes without a statement, 'Arabic / English'. A national language is never added to a record if it is not used for instruction."
+    },
+    "links": {
+      "checked": "2026-12-06",
+      "method": "Every website and programme link was requested; failures were re-checked with a rendering browser where a page loads its content by script. Broken links were replaced only with pages on the institution's own site, verified live.",
+      "programmeLinks": "Each programme links to a live web page on the institution's own site, not to a PDF or Word file. Where an institution publishes no page for a programme, the link is the department or faculty page that names it, or the page that hosts its official document.",
+      "removals": "Programmes no longer listed in the institution's own programme lists were removed; records left with no programme were deleted. Merged or renamed institutions were renamed or merged (e.g. Adelaide University).",
+      "unchecked": "A small number of sites could not be reached from the checking environment (e.g. University of Niš faculty site, Hubei Polytechnic University); their links were left as found."
     }
   },
   "provenanceFields": {
@@ -215,18 +260,19 @@
     "lastChecked": "ISO date a record's programme/fee data was last verified against source; null = not yet verified in this provenance system"
   },
   "knownLimitations": [
-    "788 institutions are pinned to a location other than an audited campus point (geoSource 'nominatim:name+city', 'nominatim:city', 'manual:city'); 399 of these are city or regional-capital centroids rather than the campus.",
-    "1049 graduatesPerYear values are 'Not published'; all graduate figures are indicative, not official statistics.",
-    "60 cost values are '-' because the institution does not publish the fee (enquiry-gated, apprenticeship-funded, calculator-only, or price on request).",
+    "900 institutions are pinned to a location other than an audited campus point (geoSource 'nominatim:name+city', 'nominatim:city', 'manual:city'); many of these are city or regional-capital centroids rather than the campus.",
+    "1633 graduatesPerYear values are 'Not published'; all graduate figures are indicative, not official statistics.",
+    "49 cost values are '-' because the institution does not publish the fee (enquiry-gated, apprenticeship-funded, calculator-only, or price on request).",
     "'0' cost conflates fully free tuition with tuition-free programmes that still charge semester/administrative contributions.",
     "Cost figures are current-year rates and will drift; re-verify against source before citing.",
-    "Coverage gaps: Africa, East Asia (except Mongolia), South-East Asia, Bangladesh, Sri Lanka and Iran have not yet been swept; Central America and the Caribbean are partial. Azerbaijan, Lebanon, Israel and Kuwait were re-swept only partially. In Türkiye, Yemen, Kazakhstan, Uzbekistan, Kyrgyzstan, Tajikistan, Russia, Pakistan and Nepal, institutions whose curricula were unreachable or unpublished are not yet confirmed either way. India: Maharashtra fully swept; Jammu & Kashmir, Ladakh, Himachal Pradesh, Punjab, Chandigarh, Haryana, Delhi, Uttarakhand and Uttar Pradesh swept and re-swept; Rajasthan, Gujarat, Madhya Pradesh and Chhattisgarh first-passed only (re-sweep pending); eastern, north-eastern and southern states pending.",
-    "Russia: many university sites block automated access; 5 Russian records (FEFU, IVGPU, PNIPU, USPTU, SPbTI) are kept at verificationLevel 1 on programme-name or course-name evidence only, and may carry a single computing tag.",
+    "Coverage: Africa has been swept country by country (records exist where an institution's own pages evidence a qualifying course; many sites could not be read); Central America (including Mexico) and the Caribbean have been swept on the same basis; Iran and North Korea are not covered because institutional websites could not be reached or have no verifiable public web presence.",
+    "Institutions whose sites could not be reached, or whose curricula are unpublished, are treated as unverified rather than excluded, and are not recorded until own-site evidence is found. Programme content published only on social media (e.g. WeChat) is not accepted as evidence.",
+    "Where a site blocks automated access but a programme name or course name is confirmed on the institution's own pages, the record is kept at verificationLevel 1 and may carry a single computing tag (applies to some Russian records).",
     "Pakistan: BS/B.E. Civil Engineering Technology programmes follow a national model scheme; only institutions whose own published scheme names the 'Computer Aided Drawing and Building Information Modelling' course (or equivalent BIM content) are included. Schemes using the older 'Computer Aided Building Modeling and Design' course without BIM content are excluded.",
     "Generic AI courses (e.g. 'Basics of AI', 'Artificial Intelligence' taught by computing departments) are tagged AI & Machine Learning; where they are a record's only computing evidence the record is held at verificationLevel 1.",
     "India (Maharashtra): affiliated colleges are tagged from their affiliating university's common syllabus where it is compulsory for all colleges (Savitribai Phule Pune University 2024 pattern; University of Mumbai NEP second year and M.E. Construction Engineering & Management R-2022). Electives in a common university syllabus count only where the college is known to run them; Dr. Babasaheb Ambedkar Technological University (DBATU) colleges are excluded because BIM appears only in an open-elective module. Autonomous colleges are tagged from their own published syllabi; colleges that publish no syllabus, or whose site is unreachable, are not included. Programme-structure documents that list course titles without syllabus content are not treated as evidence.",
-    "India: 105 of 151 Indian records use city-level geocodes (geoSource 'nominatim:city').",
-    "India (northern re-sweep, Uttarakhand and Uttar Pradesh): affiliated-university common syllabi count only where the course is compulsory and the college confirms delivery; AKTU (Uttar Pradesh) affiliated colleges are excluded because BIM appears only as a drafting-tool option in labs. Course titles in an official course structure are accepted as evidence where the title is unambiguous (e.g. 'Building Information Modeling', 'AI Application in Architecture'); ambiguous titles (e.g. 'Computer Applications', 'Emerging Technologies') require a syllabus or outline. Credit-bearing courses delivered by industry partners (e.g. L&T EduTech) inside the institution's own syllabus count; non-credit value-added courses do not."
+    "India (northern re-sweep, Uttarakhand and Uttar Pradesh): affiliated-university common syllabi count only where the course is compulsory and the college confirms delivery; AKTU (Uttar Pradesh) affiliated colleges are excluded because BIM appears only as a drafting-tool option in labs. Course titles in an official course structure are accepted as evidence where the title is unambiguous (e.g. 'Building Information Modeling', 'AI Application in Architecture'); ambiguous titles (e.g. 'Computer Applications', 'Emerging Technologies') require a syllabus or outline. Credit-bearing courses delivered by industry partners (e.g. L&T EduTech) inside the institution's own syllabus count; non-credit value-added courses do not.",
+    "Some programme links are year-specific because the institution publishes only per-intake pages (e.g. University of Huddersfield, University of Malta); they will need updating each year."
   ],
   "validation": {
     "method": "Stratified random sample (seed=42, region-stratified), each institution checked against its own programme pages under tagging-rubric.md.",
@@ -238,7 +284,7 @@
     "overTagged": 0,
     "underTaggedRate": "52% of verified (100% of single-tag records)",
     "mostCommonlyOmitted": "AI & Machine Learning",
-    "recordsVerifiedToDate": 1787,
+    "recordsVerifiedToDate": 1948,
     "censusStatus": "In progress (38/309 verified). Sample rate (>50% under-tagged) warrants full verification; CESI campuses corrected via shared national-programme evidence. Priority: <=2-tag population. Records verified under the rubric carry lastChecked."
   }
 }
