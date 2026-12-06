@@ -1,15 +1,15 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1949 institutions in 126 countries: Europe (383), North America (340), Eastern Asia (291), South America (284), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (30), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
-  "version": "1.7.0",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1957 institutions in 126 countries: Europe (388), North America (340), Eastern Asia (291), South America (287), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (30), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
+  "version": "1.6.0",
   "generated": "2026-12-06",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "citation": "Construction-Computing Education Map (v1.7.0). CC BY 4.0. <add author / DOI on deposit>.",
-  "maintainerContact": "<add maintainer email or ORCID>",
+  "citation": "Martinez Rodriguez, P. (2026). Construction-Computing Education Map (Version 1.6.0) [Data set]. CC BY 4.0. https://github.com/PabloMarRod/europe-construction-computing-map. Related publication: Martinez, P., Baldwin, M., Bartels, N., Blay, K., Esser, S., & Maile, T. (2026). Macro analysis of computing in construction education in Europe. 2026 European Conference on Computing in Construction (EC3), Corfu, Greece. https://doi.org/10.35490/EC3.2026.288",
+  "maintainerContact": "Dr Pablo Martinez Rodriguez, Northumbria University — pablo.rodriguez@northumbria.ac.uk",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1949,
+    "institutions": 1957,
     "countries": 126,
     "countryList": [
       "Afghanistan",
@@ -141,10 +141,10 @@
     ],
     "distinctTopics": 40,
     "regions": {
-      "Europe": 383,
+      "Europe": 388,
       "North America": 340,
       "Eastern Asia": 291,
-      "South America": 284,
+      "South America": 287,
       "Southern Asia": 266,
       "South-eastern Asia": 144,
       "Western Asia": 90,
@@ -168,11 +168,11 @@
       "method": "Geocoded with OpenStreetMap Nominatim, then a precision-audit pass that re-queried city-centroid fallbacks with a 25 km distance gate, plus manual verification of unresolved cases. Per-record method recorded in `geoSource`.",
       "derived": "2026-07-20",
       "geoSourceLegend": {
-        "manual:campus": 469,
+        "manual:campus": 472,
         "nominatim:name": 449,
-        "nominatim:name+city": 392,
-        "manual:city": 306,
-        "nominatim:city": 202,
+        "nominatim:name+city": 399,
+        "manual:city": 305,
+        "nominatim:city": 201,
         "nominatim:name (audited)": 85,
         "nominatim:locality": 17,
         "nominatim:road": 6,
@@ -187,11 +187,11 @@
         "nominatim": 1
       },
       "geoSourceCounts": {
-        "manual:campus": 469,
+        "manual:campus": 472,
         "nominatim:name": 449,
-        "nominatim:name+city": 392,
-        "manual:city": 306,
-        "nominatim:city": 202,
+        "nominatim:name+city": 399,
+        "manual:city": 305,
+        "nominatim:city": 201,
         "nominatim:name (audited)": 85,
         "nominatim:locality": 17,
         "nominatim:road": 6,
@@ -205,26 +205,26 @@
         "institution:official": 1,
         "nominatim": 1
       },
-      "campusLevel": 1008,
-      "cityCentroidOnly": 900,
+      "campusLevel": 1011,
+      "cityCentroidOnly": 905,
       "countDefinitions": {
         "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited)",
         "cityCentroidOnly": "geoSource nominatim:name+city, nominatim:city, manual:city (not an audited campus point)",
         "cityLevelByMethod": "geoSource nominatim:city, manual:city (city centroid by method)"
       },
-      "cityLevelByMethod": 508
+      "cityLevelByMethod": 506
     },
     "graduatesPerYear": {
       "nature": "Values are annual-graduate estimates, expressed as ranges. They are indicative, not official institutional statistics.",
       "imputation": "Records originally lacking a figure were imputed from the median of peer institutions in this dataset (same country and institution type where n>=3, widening to type, then to all). Imputed records carry `graduatesEstimated: true`.",
       "imputedCount": 295,
-      "notPublishedCount": 1634
+      "notPublishedCount": 1642
     },
     "cost": {
       "unit": "indicative tuition in each record's costCurrency (local currency; per year unless the record states otherwise in its sources).",
-      "note": "Ranges run from the lowest to the highest published yearly fee (e.g. home to international, or across the record's programmes), taken from the institution's own pages or, where the institution publishes none, an official national source (e.g. Türkiye's ÖSYM programme guide, Oman's Ministry of Higher Education guide). Per-credit or whole-programme fees are converted to a yearly figure (standard full-time load, or total divided by stated duration). '0' = no tuition charged (e.g. state-university places for citizens, funded places). '-' = fee not published. Values are written as plain integers without thousands separators, as a single figure or 'min - max'.",
-      "numericRecords": 1900,
-      "notPublishedRecords": 49,
+      "note": "Ranges run from the lowest to the highest published yearly fee (e.g. home to international, or across the record's programmes), taken from the institution's own pages or, where the institution publishes none, an official national source (e.g. Türkiye's ÖSYM programme guide, Oman's Ministry of Higher Education guide). Per-credit or whole-programme fees are converted to a yearly figure (standard full-time load, or total divided by stated duration). '0' = no tuition charged (e.g. state-university places for citizens, funded places). A cost is always to be given; records still showing '-' are pending a fee check from an official source. Values are written as plain integers without thousands separators, as a single figure or 'min - max'.",
+      "numericRecords": 1907,
+      "notPublishedRecords": 50,
       "notes": [
         "A cost of 0 records confirmed free places (e.g. publicly funded or regimental-gratuity places) and is a lower bound; fee-paying places may also exist."
       ]
@@ -237,7 +237,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1916,
+        "2": 1924,
         "3": 1
       }
     },
@@ -248,8 +248,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1949,
-      "recordsWithDomain": 1949,
+      "recordsWithComputingTopic": 1957,
+      "recordsWithDomain": 1956,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",

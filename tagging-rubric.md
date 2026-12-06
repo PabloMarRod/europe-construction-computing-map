@@ -36,9 +36,10 @@ Apply this identical threshold to every institution.
 - Generic AI courses (not applied to construction) are tagged AI & Machine Learning alongside other qualifying evidence, but do not qualify a programme on their own: a programme whose only computing evidence is generic AI is removed.
 - Each record must carry at least two computing tags supported by its evidence.
 - `verificationLevel` reflects confidence in the record's data (whether it was checked against the institution's own sources), not the amount or strength of computing evidence; content strength decides inclusion, never the level.
-- Doctoral programmes may qualify through the institution's own doctoral research (e.g. a dissertation defence or PhD project on BIM); staff research alone does not qualify a programme.
+- Doctoral programmes qualify through the institution's own doctoral research (e.g. a dissertation defence or PhD project on BIM), or where the institution runs the PhD and has staff who publish regularly on computing in construction (a recurring line of roughly one publication a year over the last 3-4 years, shown by their publication record).
 - Where state-funded or grant places exist alongside paid places, the fee range starts at 0 (`0 - X`).
-- Searches use the formats `<INSTITUTION> bim or computing in construction programs` (programmes) and `<INSTITUTION> tuition per year for <PROGRAMME>` (fees), one search per institution, followed by the institution's own fee or admissions pages and a local-language search before a fee is left as `-`.
+- Searches start with the formats `<INSTITUTION> bim or computing in construction programs` (programmes) and `<INSTITUTION> <PROGRAMME> course fees` (fees). One search per institution is not enough: leads are followed on the institution's own site (programme, department, syllabus, admissions and fee pages), with a curriculum search and a local-language search where needed, before anything is declared not found.
+- Cost is never left as `-`: it always runs from the lowest to the highest fee across the record's listed programmes.
 
 ## Sources of record
 

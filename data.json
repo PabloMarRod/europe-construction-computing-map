@@ -65,7 +65,7 @@
     "country": "Iceland",
     "city": "Reykjavík",
     "programs": [
-      "BSc Architectural Technology and Construction Management (BIM integrated throughout)"
+      "BSc Architectural Technology and Construction Management"
     ],
     "programLinks": [
       "https://www.ru.is/en/departments/dae/byggingafraedi-bsc"
@@ -274,14 +274,14 @@
     "programs": [
       "FdEng Civil Engineering",
       "FdEng Architectural Technology",
-      "OCN NI Level 3 Award in Digital Construction with BIM",
-      "OCN NI Level 4 qualifications in Digital Construction"
+      "OCN NI Level 3 Award in Building Information Modelling (BIM)",
+      "OCN NI Level 3 Certificate in Building Information Modelling (BIM)"
     ],
     "programLinks": [
       "https://www.belfastmet.ac.uk/course/p00197-ac/hla-foundation-degree-civil-engineering",
       "https://www.belfastmet.ac.uk/course/p00196-aa/foundation-degree-architectural-technology-validated-by-uu",
-      "https://www.ocnni.org.uk/qualifications/ocn-ni-level-3-award-in-digital-construction-with-building-information-modelling-bim",
-      "https://www.ocnni.org.uk/qualifications/ocn-ni-level-4-award-in-collaboration-in-building-information-modelling"
+      "https://www.belfastmet.ac.uk/course/p00608-aa/level-3-award-in-building-information-modelling-bim",
+      "https://www.belfastmet.ac.uk/course/p00609-ac/ocn-level-3-certificate-in-building-information-modelling"
     ],
     "accreditation": [
       "JBM (for FdEng Civil)",
@@ -289,8 +289,8 @@
     ],
     "language": "English",
     "mode": "Full-time / Part-time",
-    "delivery": "Presential",
-    "cost": "3000 - 4500",
+    "delivery": "Presential / Online",
+    "cost": "0 - 4500",
     "graduatesPerYear": "50-80",
     "topics": [
       "BIM",
@@ -429,7 +429,7 @@
     "programs": [
       "BSc Architecture",
       "BSc Civil Engineering",
-      "ME Civil, Structural & Environmental Engineering (5-year)",
+      "ME Civil, Structural & Environmental Engineering",
       "Masters in Civil Engineering (UCD-Columbia dual)",
       "MSc Sustainable Energy & Green Technologies"
     ],
@@ -1064,7 +1064,7 @@
     "city": "Cardiff",
     "programs": [
       "MSc Building and Infrastructure Information Modelling (BIM) for Smart Engineering",
-      "MPhil/PhD in Engineering (BIM specialization)"
+      "MPhil/PhD in Engineering"
     ],
     "programLinks": [
       "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/msc-building-and-infrastructure-information-modelling-bim-for-smart-engineering",
@@ -1174,17 +1174,13 @@
   {
     "name": "NTNU (Norwegian University of Science and Technology)",
     "country": "Norway",
-    "city": "Trondheim/Gjøvik",
+    "city": "Trondheim",
     "programs": [
       "MSc Civil and Environmental Engineering (Digital Building Processes specialization)",
-      "Bachelor i ingeniørfag, Byggkonstruksjoner (Gjøvik)",
-      "Bachelor i ingeniørfag, Byggkonstruksjoner (nettbasert)",
       "PhD Civil and Environmental Engineering"
     ],
     "programLinks": [
       "https://www.ntnu.no/studier/mibygg",
-      "https://www.ntnu.no/studier/bibyggk",
-      "https://www.ntnu.no/studier/bibygf",
       "https://www.ntnu.edu/ibm/phd"
     ],
     "accreditation": [
@@ -1192,7 +1188,7 @@
     ],
     "language": "Norwegian / English",
     "mode": "Full-time",
-    "delivery": "Presential / Online",
+    "delivery": "Presential",
     "cost": "0 - 174000",
     "graduatesPerYear": "30-40",
     "topics": [
@@ -1227,10 +1223,10 @@
     ],
     "verificationLevel": 2,
     "website": "https://www.ntnu.edu/studies/mibygg",
-    "lat": 60.78786,
-    "lon": 10.68034,
-    "geoSource": "nominatim:city",
-    "lastChecked": "2026-10-12",
+    "lat": 63.41478,
+    "lon": 10.40695,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "NOK",
     "graduatesEstimated": true
@@ -1530,12 +1526,10 @@
     "country": "Norway",
     "city": "Grimstad",
     "programs": [
-      "Fagskolegrad BIM konstruksjon",
-      "Fagskolegrad BIM konstruksjon (deltid/nettutdanning)"
+      "Fagskolegrad BIM konstruksjon"
     ],
     "programLinks": [
-      "https://studiekatalog.edutorium.no/agder/nb/program/FTI02H/2026-host",
-      "https://utdanning.no/utdanning/fagskoleniagder/bim_konstruksjon_deltidnettutdanning"
+      "https://studiekatalog.edutorium.no/agder/nb/program/FTI02H/2026-host"
     ],
     "accreditation": [
       "NOKUT"
@@ -1630,7 +1624,7 @@
     "country": "Norway",
     "city": "Bergen",
     "programs": [
-      "Bachelor i ingeniørfag, Bygg (Byggingeniør, Bergen)"
+      "Bachelor i ingeniørfag, Bygg"
     ],
     "programLinks": [
       "https://www.hvl.no/studier/studieprogram/byggingenior-bergen/"
@@ -1780,11 +1774,11 @@
     "city": "Jönköping",
     "programs": [
       "MSc Sustainable Building Information Management",
-      "PhD (BIM / Digital Built Environment research)"
+      "PhD in Built Environment"
     ],
     "programLinks": [
       "https://ju.se/utbildning/valj-utbildning/program/program-pa-avancerad-niva/sustainable-building-information-management-master-tasb2",
-      "https://ju.se/en/research"
+      "https://ju.se/en/about-us/school-of-engineering/research/doctoral-programmes-at-the-school-of-engineering"
     ],
     "accreditation": [
       "CDIO Initiative"
@@ -1987,7 +1981,7 @@
     "country": "Denmark",
     "city": "Odense/Sønderborg",
     "programs": [
-      "MSc Civil and Architectural Engineering (CREATE specialization)",
+      "MSc Civil and Architectural Engineering",
       "BSc Civil Engineering",
       "PhD Civil and Architectural Engineering"
     ],
@@ -2957,12 +2951,10 @@
     "country": "Finland",
     "city": "Pori",
     "programs": [
-      "Insinööri (AMK), rakennus- ja yhdyskuntatekniikka",
-      "Insinööri (AMK), rakennus- ja yhdyskuntatekniikka (monimuotototeutus)"
+      "Insinööri (AMK), rakennus- ja yhdyskuntatekniikka"
     ],
     "programLinks": [
-      "https://www.samk.fi/tutkinto/rakennus-ja-yhdyskuntatekniikka-amk-paivatoteutus-pori/",
-      "https://www.samk.fi/tutkinto/rakennus-ja-yhdyskuntatekniikka-amk-monimuotototeutus-pori/"
+      "https://www.samk.fi/tutkinto/rakennus-ja-yhdyskuntatekniikka-amk-paivatoteutus-pori/"
     ],
     "accreditation": [
       "-"
@@ -3246,12 +3238,10 @@
     "country": "Estonia",
     "city": "Tartu",
     "programs": [
-      "MSc Civil Engineering (Rural Building)",
-      "BSc Civil Engineering"
+      "MSc Civil Engineering (Rural Building)"
     ],
     "programLinks": [
-      "https://ois.emu.ee/pls/ois/tere.tulemast?viit=1008691",
-      "https://www.emu.ee/en/"
+      "https://ois.emu.ee/pls/ois/tere.tulemast?viit=1008691"
     ],
     "accreditation": [
       "HAKA Estonia"
@@ -3290,12 +3280,10 @@
     "country": "Estonia",
     "city": "Tallinn",
     "programs": [
-      "MA Architecture and Urban Design",
-      "MA Interior Architecture"
+      "MA Architecture and Urban Design"
     ],
     "programLinks": [
-      "https://artun.ee/en/specialties/architecture-and-urban-planning/",
-      "https://artun.ee/en/"
+      "https://artun.ee/en/specialties/architecture-and-urban-planning/"
     ],
     "accreditation": [
       "HAKA Estonia"
@@ -3687,14 +3675,12 @@
     "programs": [
       "BSc Civil Engineering",
       "MSc Civil Engineering",
-      "PhD Civil Engineering",
-      "First-level Professional Higher Education Būvniecība (Rēzekne Academy)"
+      "PhD Civil Engineering"
     ],
     "programLinks": [
       "https://www.rtu.lv/en/studies/all-study-programmes/open/civil-engineering?id=188",
       "https://www.rtu.lv/en/studies/all-study-programmes/open/civil-engineering?id=17",
-      "https://www.rtu.lv/en/studies/all-study-programmes/open/civil-engineering?id=134",
-      "https://www.rtu.lv/lv/studijas/visas-studiju-programmas/atvert/BKB?department=0R000&type=P"
+      "https://www.rtu.lv/en/studies/all-study-programmes/open/civil-engineering?id=134"
     ],
     "accreditation": [
       "-"
@@ -3976,14 +3962,14 @@
     "programs": [
       "BSc Civil Engineering",
       "MSc Civil Engineering (BIM Specialization)",
-      "Postgraduate BIM Coordinator",
+      "Postgraduate BIM – Technologie cyfrowe w projektowaniu architektoniczno-budowlanym",
       "Postgraduate Cost Estimation & Planning with BIM",
       "PhD Built Environment"
     ],
     "programLinks": [
       "https://iro.pk.edu.pl/information-for-candidates/first-cycle-bachelor-studies/bsc-civil-engineering/",
       "https://iro.pk.edu.pl/information-for-candidates/second-cycle-master-studies/msc-civil-engineering/",
-      "https://sylabusy.agh.edu.pl/en/1/2/21/1/6/0/311#nav-tab-info",
+      "https://bim.pk.edu.pl/",
       "https://l7.pk.edu.pl/studia-podyplomowe/kosztorysowanie-i-planowanie-robot-budowlanych-z-wykorzystaniem-bim/",
       "https://szkoladoktorska.pk.edu.pl/en/"
     ],
@@ -3995,7 +3981,7 @@
     "language": "Polish / English",
     "mode": "Full-time / Part-time",
     "delivery": "Presential",
-    "cost": "6400 - 17000",
+    "cost": "5800 - 17000",
     "graduatesPerYear": "50-70",
     "topics": [
       "BIM Software",
@@ -4022,7 +4008,7 @@
     "lat": 50.06576,
     "lon": 19.91922,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "PLN",
     "graduatesEstimated": true
@@ -4148,7 +4134,7 @@
     "programLinks": [
       "https://wilis.pg.edu.pl/en",
       "https://pg.edu.pl/en/admission/master-studies/study-programs-english/master-science-environmental-engineering",
-      "https://pg.edu.pl/en"
+      "https://pg.edu.pl/en/admission/master-studies/study-programs-english/architecture"
     ],
     "accreditation": [
       "PKA Poland"
@@ -4261,10 +4247,10 @@
       "MSc Environmental Engineering in Construction"
     ],
     "programLinks": [
-      "https://p.lodz.pl/en/education/educational-offer",
-      "https://www.bais.p.lodz.pl/en/",
-      "https://www.p.lodz.pl/en/faculty-civil-engineering-architecture-and-environmental-engineering",
-      "https://p.lodz.pl/en/"
+      "https://apply.p.lodz.pl/en/kierunek/second-cycle-bim-modelling-and-coordination",
+      "https://apply.p.lodz.pl/en/kierunek/second-cycle-civil-engineering",
+      "https://apply.p.lodz.pl/en/kierunek/second-cycle-architecture-english",
+      "https://apply.p.lodz.pl/en/kierunek/second-cycle-environmental-engineering-construction"
     ],
     "accreditation": [
       "PKA Poland"
@@ -4582,7 +4568,7 @@
     "country": "Netherlands",
     "city": "Rotterdam",
     "programs": [
-      "BSc Bouwkunde (voltijd)",
+      "BSc Bouwkunde",
       "AD Built Environment",
       "BSc Civiele Techniek"
     ],
@@ -4642,13 +4628,11 @@
     "country": "Netherlands",
     "city": "Utrecht",
     "programs": [
-      "BSc Built Environment (voltijd)",
-      "BSc Built Environment (deeltijd)",
+      "BSc Built Environment",
       "AD Bouwmanagement"
     ],
     "programLinks": [
       "https://www.hu.nl/voltijd-opleidingen/Built-Environment",
-      "https://www.hu.nl/deeltijd-opleidingen/built-environment",
       "https://www.hu.nl/deeltijd-opleidingen/ad-bouwmanagement/de-opleiding"
     ],
     "accreditation": [
@@ -4694,7 +4678,7 @@
     "country": "Netherlands",
     "city": "Breda",
     "programs": [
-      "BSc Bouwkunde voltijd",
+      "BSc Bouwkunde",
       "BSc Bouwkunde duaal"
     ],
     "programLinks": [
@@ -4800,8 +4784,8 @@
     "country": "Netherlands",
     "city": "Arnhem",
     "programs": [
-      "BSc Bouwkunde voltijd",
-      "BSc Civiele Techniek voltijd"
+      "BSc Bouwkunde",
+      "BSc Civiele Techniek"
     ],
     "programLinks": [
       "https://www.han.nl/opleidingen/hbo/bouwkunde/voltijd/",
@@ -4852,7 +4836,7 @@
     "country": "Netherlands",
     "city": "Groningen",
     "programs": [
-      "BSc Built Environment (voltijd)"
+      "BSc Built Environment"
     ],
     "programLinks": [
       "https://www.hanze.nl/nl/opleidingen/voltijd/bachelor/built-environment"
@@ -4906,14 +4890,10 @@
     "country": "Netherlands",
     "city": "Zwolle",
     "programs": [
-      "BSc Bouwkunde voltijd Zwolle",
-      "BSc Bouwkunde voltijd Almere",
-      "BSc Bouwkunde duaal Almere"
+      "BSc Bouwkunde"
     ],
     "programLinks": [
-      "https://www.windesheim.nl/opleidingen/voltijd/bachelor/bouwkunde-zwolle",
-      "https://www.windesheim.nl/opleidingen/voltijd/bachelor/bouwkunde-almere",
-      "https://www.windesheim.nl/opleidingen/duaal/bachelor/bouwkunde"
+      "https://www.windesheim.nl/opleidingen/voltijd/bachelor/bouwkunde-zwolle"
     ],
     "accreditation": [
       "NVAO"
@@ -4948,7 +4928,7 @@
     "lat": 52.50898,
     "lon": 6.09438,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -5463,7 +5443,7 @@
     "city": "Luxembourg City",
     "programs": [
       "Master in Civil Engineering Sciences – Megastructure Engineering with Sustainable Resources",
-      "BEng European Construction Management (tri-national)",
+      "BEng European Construction Management",
       "BEng Civil Engineering",
       "PhD in Civil Engineering Sciences"
     ],
@@ -5523,7 +5503,7 @@
     "city": "London",
     "programs": [
       "MSc Geospatial Sciences (Building Information Modelling and Surveying)",
-      "MPhil/PhD in Sustainable Construction (BIM specialization)"
+      "MPhil/PhD in Sustainable Construction"
     ],
     "programLinks": [
       "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/geospatial-sciences-building-information-modelling-and-surveying-msc",
@@ -5630,12 +5610,10 @@
     "country": "United Kingdom",
     "city": "Manchester",
     "programs": [
-      "MSc Construction Project Management",
-      "MSc International Construction Management and Engineering"
+      "MSc Construction Project Management"
     ],
     "programLinks": [
-      "https://www.manchester.ac.uk/study/masters/courses/list/04218/msc-construction-project-management/",
-      "https://courses.leeds.ac.uk/8810/international-construction-management-and-engineering-msc-eng-"
+      "https://www.manchester.ac.uk/study/masters/courses/list/04218/msc-construction-project-management/"
     ],
     "accreditation": [
       "RICS",
@@ -5645,34 +5623,34 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "16500 - 36800",
+    "cost": "18300 - 36800",
     "graduatesPerYear": "40-60",
     "topics": [
-      "BIM",
       "Construction Management",
-      "Digital Construction",
-      "Digital Twins",
       "Project Management",
-      "Data Management",
-      "Smart Cities & Buildings"
+      "Smart Cities & Buildings",
+      "Digital Twins",
+      "IoT",
+      "Robotics & Automation",
+      "AI & Machine Learning"
     ],
     "computingTopics": [
-      "BIM",
-      "Digital Construction",
+      "Smart Cities & Buildings",
       "Digital Twins",
-      "Data Management",
-      "Smart Cities & Buildings"
+      "IoT",
+      "Robotics & Automation",
+      "AI & Machine Learning"
     ],
     "domains": [
       "Construction Management",
       "Project Management"
     ],
     "verificationLevel": 2,
-    "website": "https://www.manchester.ac.uk/study/masters/courses/list/04218/msc-construction-project-management/",
+    "website": "https://www.manchester.ac.uk/",
     "lat": 53.46602,
     "lon": -2.23309,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "GBP",
     "graduatesEstimated": true
@@ -5784,7 +5762,7 @@
     "programs": [
       "MSc Building Information Modelling Management and Sustainable Digital Delivery",
       "MSc Building Information Modelling & Construction Technologies",
-      "MPhil/PhD in Design Engineering and Mathematics (BIM specialization)"
+      "MPhil/PhD in Design Engineering and Mathematics"
     ],
     "programLinks": [
       "https://www.mdx.ac.uk/courses/postgraduate/building-information-modelling-management-and-sustainable-digital-delivery-msc/",
@@ -6186,7 +6164,7 @@
     "city": "Cambridge",
     "programs": [
       "MSt Construction Engineering",
-      "PhD in Engineering (Civil Engineering Division)"
+      "PhD in Engineering"
     ],
     "programLinks": [
       "https://www.eng.cam.ac.uk/postgraduates/postgraduate-courses",
@@ -6421,7 +6399,7 @@
     "city": "Stoke-on-Trent",
     "programs": [
       "BEng Civil Engineering",
-      "MEng Civil Engineering with Integrated Master's"
+      "MEng Civil Engineering"
     ],
     "programLinks": [
       "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/civilengineering/",
@@ -8503,14 +8481,12 @@
     "programs": [
       "MSc Architecture",
       "BSc Architecture",
-      "BSc Civil Engineering",
-      "MSc Smart City"
+      "BSc Civil Engineering"
     ],
     "programLinks": [
       "https://ybl.uni-obuda.hu/en/full-degree-studies-in-english/",
       "https://ybl.uni-obuda.hu/en/institute-of-architecture/",
-      "https://ybl.uni-obuda.hu/en/",
-      "https://uni-obuda.hu/en/"
+      "https://ybl.uni-obuda.hu/kepzeseink/kepzeseink-alapkepzes/epitomernoki-bsc/"
     ],
     "accreditation": [
       "MAB Hungary"
@@ -8769,7 +8745,7 @@
     "city": "Basel",
     "programs": [
       "MSc Virtual Design and Construction (VDC)",
-      "MAS Digitales Bauen (Continuing Education)"
+      "MAS Digitales Bauen"
     ],
     "programLinks": [
       "https://www.fhnw.ch/de/studium/architektur-bau-geomatik/master-studiengang-msc-fhnw-virtual-design-and-construction",
@@ -9080,7 +9056,7 @@
     "country": "Austria",
     "city": "Spittal an der Drau",
     "programs": [
-      "Master Digital Construction Management (Joint Degree with HS Bochum)",
+      "Master Digital Construction Management",
       "Master Bauingenieurwesen",
       "Bachelor Bauingenieurwesen"
     ],
@@ -9403,7 +9379,7 @@
       "BSc Architecture",
       "BSc Civil Engineering",
       "BSc Landscape Architecture",
-      "BIM Basic Education (Continuing Education)"
+      "BIM Basic Education"
     ],
     "programLinks": [
       "https://www.ost.ch/en/degree-programs/architecture-civil-engineering-landscape-architecture-and-spatial-planning/bachelor-architecture",
@@ -9647,7 +9623,7 @@
     ],
     "programLinks": [
       "https://www.heia-fr.ch/en/education/bachelor/civil-engineering",
-      "https://www.heia-fr.ch/fr/"
+      "https://www.heia-fr.ch/en/education/master/"
     ],
     "accreditation": [
       "AAQ Switzerland"
@@ -10465,7 +10441,7 @@
     "programs": [
       "BSc Bauingenieurwesen",
       "MSc Bauingenieurwesen",
-      "MSc Digital Construction Management (Joint Degree with CU Hochschule Kärnten)"
+      "MSc Digital Construction Management"
     ],
     "programLinks": [
       "https://www.hochschule-bochum.de/en/studies/study-programmes/bachelors-degree/civil-engineering/",
@@ -11385,7 +11361,7 @@
     "programs": [
       "BEng Nachhaltiges Bauingenieurwesen (Sustainable Civil Engineering)",
       "BEng Architektur",
-      "BEng Architecture (English and German)"
+      "BEng Architecture"
     ],
     "programLinks": [
       "https://www.thi.de/en/faculties/sustainable-infrastructure/degree-programmes/nachhaltiges-bauingenieurwesen-beng/",
@@ -11785,8 +11761,8 @@
     "country": "Portugal",
     "city": "Porto",
     "programs": [
-      "MBUILD - Erasmus Mundus Master in Sustainable Design, Construction and Management of Built Environments (joint with U. Cantabria, THM Germany)",
-      "MSc Integrated Building Design and Construction (MPRINCE - IPD-focused, BIM integration)",
+      "MBUILD - Erasmus Mundus Master in Sustainable Design, Construction and Management of Built Environments",
+      "MSc Integrated Building Design and Construction (MPRINCE)",
       "MSc Civil Engineering",
       "PhD Civil Engineering"
     ],
@@ -11846,7 +11822,7 @@
     "country": "Portugal",
     "city": "Braga/Guimarães",
     "programs": [
-      "BIM A+ European Master in Building Information Modelling (joint with University of Ljubljana)",
+      "BIM A+ European Master in Building Information Modelling",
       "MSc Civil Engineering",
       "PhD Civil Engineering"
     ],
@@ -12045,53 +12021,44 @@
     "country": "Portugal",
     "city": "Covilhã",
     "programs": [
-      "Mestrado Integrado em Engenharia Civil",
-      "Mestrado Integrado em Arquitetura",
-      "Mestrado em Sistemas de Informação Geográfica"
+      "Mestrado Integrado em Arquitetura"
     ],
     "programLinks": [
-      "https://www.ubi.pt/en/",
-      "https://www.engenhariacivil.com/curso/universidade-beira-interior-faculdade-engenharia-departamento-engenharia-civil-arquitetura",
-      "https://www.ubi.pt/Cursos/Lista_Cursos"
+      "https://www.ubi.pt/Curso/72"
     ],
     "accreditation": [
-      "A3ES Portugal",
-      "Ordem dos Engenheiros"
+      "A3ES Portugal"
     ],
-    "language": "Portuguese / English",
-    "mode": "Full-time / Part-time",
-    "delivery": "Presential / Hybrid",
-    "cost": "700 - 2000",
+    "language": "Portuguese",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "697 - 5000",
     "graduatesPerYear": "30-95",
     "graduatesEstimated": true,
     "topics": [
       "BIM",
-      "Civil Engineering",
+      "Parametric & Generative Design",
+      "Collaborative Workflows",
       "GIS & BIM Integration",
-      "Sustainability",
-      "Smart Cities & Buildings",
-      "AI & Machine Learning",
-      "Data Management",
-      "IoT"
+      "3D Modeling & Scanning",
+      "Architecture"
     ],
     "computingTopics": [
       "BIM",
+      "Parametric & Generative Design",
+      "Collaborative Workflows",
       "GIS & BIM Integration",
-      "Smart Cities & Buildings",
-      "AI & Machine Learning",
-      "Data Management",
-      "IoT"
+      "3D Modeling & Scanning"
     ],
     "domains": [
-      "Civil Engineering",
-      "Sustainability"
+      "Architecture"
     ],
     "verificationLevel": 2,
-    "website": "https://www.engenhariacivil.com/curso/universidade-beira-interior-faculdade-engenharia-departamento-engenharia-civil-arquitetura",
+    "website": "https://www.ubi.pt/",
     "lat": 40.26773,
     "lon": -7.49444,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -12314,7 +12281,7 @@
     "city": "Barcelona",
     "programs": [
       "Professional Master (P.MSc) BIM Management - Digital Transformation and New Business Models",
-      "MSc Building Construction Management (Geographic Information Systems Applied to Urbanism and Building Construction - GIS and BIM)",
+      "MSc Building Construction Management (Geographic Information Systems Applied to Urbanism and Building Construction)",
       "PhD Construction Engineering"
     ],
     "programLinks": [
@@ -12558,7 +12525,7 @@
     "city": "Cartagena",
     "programs": [
       "Máster Universitario en Metodología BIM para el Desarrollo de Proyectos de Infraestructuras",
-      "PhD Arquitectura, Edificación, Patrimonio y Ciudad (joint with Universitat Politècnica de València)"
+      "PhD Arquitectura, Edificación, Patrimonio y Ciudad"
     ],
     "programLinks": [
       "https://estudios.upct.es/master/2511/inicio",
@@ -13422,8 +13389,8 @@
     ],
     "programLinks": [
       "https://editeca.com/master-bim-online-editeca/",
-      "https://www.e-zigurat.com/en/courses/bim-management/?utm_campaign=GBIMEstatica&utm_medium=Search&utm_source=GoogleAds&utm_content=GBIM_AA_AME_EU",
-      "https://www.e-zigurat.com/en/courses/bim-management/?utm_campaign=GBIMEstatica&utm_medium=Search&utm_source=GoogleAds&utm_content=GBIM_AA_AME_EU",
+      "https://editeca.com/master-bim-online-editeca/",
+      "https://editeca.com/master-bim-online-editeca/",
       "https://editeca.com/master-bim-internacional/"
     ],
     "accreditation": [],
@@ -13473,9 +13440,9 @@
     "country": "Spain",
     "city": "Granada",
     "programs": [
-      "Máster en Modelado, Colaboración, Interoperabilidad y Gestión de Proyectos y Patrimonio en el Ciclo de Vida mediante Metodología BIM (Perfil BIM Manager)",
-      "Diploma de Especialización en Modelado, Colaboración e Interoperabilidad mediante Metodología BIM (Perfil BIM Specialist)",
-      "MSc Ingeniería de Caminos, Canales y Puertos (con módulo BIM)"
+      "Máster en Modelado, Colaboración, Interoperabilidad y Gestión de Proyectos y Patrimonio en el Ciclo de Vida mediante Metodología BIM",
+      "Diploma de Especialización en Modelado, Colaboración e Interoperabilidad mediante Metodología BIM",
+      "MSc Ingeniería de Caminos, Canales y Puertos"
     ],
     "programLinks": [
       "https://blogs.ugr.es/smlab/master-bim_ugr/",
@@ -13961,14 +13928,28 @@
     "costCurrency": "EUR"
   },
   {
-    "name": "Universidad Tecnológica Atlántico-Mediterráneo (UTAMED)",
+    "name": "The Factory School",
     "country": "Spain",
-    "city": "Málaga",
+    "city": "Madrid",
     "programs": [
-      "Máster BIM Manager + IA"
+      "Máster BIM Manager + IA",
+      "Máster BIM Experto + IA",
+      "Curso Gestión de Proyectos BIM + IA",
+      "Curso Modelador BIM Arquitectura + IA",
+      "Curso Revit",
+      "Curso Revit Estructuras + IA",
+      "Curso Revit Instalaciones MEP + IA",
+      "Curso Inteligencia Artificial para BIM"
     ],
     "programLinks": [
-      "https://thefactoryschool.com/cursos-master/master-bim-manager/"
+      "https://thefactoryschool.com/cursos-master/master-bim-manager/",
+      "https://thefactoryschool.com/cursos-master/master-bim-online/",
+      "https://thefactoryschool.com/cursos-master/curso-gestion-de-proyectos-bim/",
+      "https://thefactoryschool.com/cursos-master/curso-modelador-bim-arquitectura/",
+      "https://thefactoryschool.com/cursos-master/curso-online-revit-arquitectura/",
+      "https://thefactoryschool.com/cursos-master/curso-revit-estructuras/",
+      "https://thefactoryschool.com/cursos-master/curso-revit-instalaciones-mep/",
+      "https://thefactoryschool.com/cursos-master/curso-ia-para-bim/"
     ],
     "accreditation": [
       "buildingSMART"
@@ -13976,7 +13957,7 @@
     "language": "Spanish",
     "mode": "Part-time",
     "delivery": "Online",
-    "cost": "5500",
+    "cost": "700 - 5500",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -13988,6 +13969,7 @@
       "AI & Machine Learning",
       "nD BIM",
       "Energy Performance",
+      "Architecture",
       "Facility & Asset Management"
     ],
     "computingTopics": [
@@ -14002,14 +13984,15 @@
       "Energy Performance"
     ],
     "domains": [
+      "Architecture",
       "Facility & Asset Management"
     ],
     "verificationLevel": 2,
-    "website": "https://utamed.es",
-    "lat": 36.73753,
-    "lon": -4.55701,
+    "website": "https://thefactoryschool.com/",
+    "lat": 40.40422,
+    "lon": -3.68996,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -14077,16 +14060,14 @@
     "country": "France",
     "city": "Cachan (Paris)",
     "programs": [
-      "Mastère Spécialisé BIM (joint with École des Ponts ParisTech)",
+      "Mastère Spécialisé BIM",
       "Diplôme d'Ingénieur",
-      "Diplôme d'Ingénieur (Civil Engineering)",
-      "PhD (via Constructibility Research Institute)"
+      "Diplôme d'Ingénieur (Civil Engineering)"
     ],
     "programLinks": [
       "https://www.estp.fr/en/bim-integrated-design-and-life-cycle-buildings-and-infrastructures",
       "https://www.estp.fr/en/formations/graduate-school-of-engineering-programme/",
-      "https://www.estp.fr/en/formations/civil-engineering-2/",
-      "https://www.estp.fr/en/research"
+      "https://www.estp.fr/en/formations/civil-engineering-2/"
     ],
     "accreditation": [
       "CTI"
@@ -14125,7 +14106,7 @@
     "lat": 48.79427,
     "lon": 2.3285,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -14136,13 +14117,11 @@
     "city": "Nanterre/Paris Region",
     "programs": [
       "Diplôme d'Ingénieur BTP",
-      "Bachelor Génie Civil et Systèmes Numériques (BIM)",
-      "Bachelor BIM Designer (with ENSAPLV)"
+      "Bachelor Génie Civil et Systèmes Numériques (BIM)"
     ],
     "programLinks": [
       "https://www.cesi.fr/formation/ingenieur-e-btp-cursus-en-3-ans-par-lapprentissage-2513467/",
-      "https://www.cesi.fr/formation/bachelor-grade-de-licence-maquette-numerique-pour-le-btp-par-lapprentissage-2519036/",
-      "https://paris-lavillette.archi.fr/en/training/apprenticeships/building-information-modeling-bim-designer-in-science-and-technology-for-architecture/"
+      "https://www.cesi.fr/formation/bachelor-grade-de-licence-maquette-numerique-pour-le-btp-par-lapprentissage-2519036/"
     ],
     "accreditation": [
       "CTI"
@@ -14181,6 +14160,49 @@
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
+  },
+  {
+    "name": "ENSA Paris-La Villette (ENSAPLV)",
+    "country": "France",
+    "city": "Paris",
+    "programs": [
+      "Concepteur en modélisation des informations du bâtiment en sciences et techniques pour l'architecture (BIM)"
+    ],
+    "programLinks": [
+      "https://paris-lavillette.archi.fr/formations/formations-en-apprentissage/bim/"
+    ],
+    "accreditation": [
+      "-"
+    ],
+    "language": "French",
+    "mode": "Apprenticeship",
+    "delivery": "Presential",
+    "cost": "0",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows",
+      "Data Management",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows",
+      "Data Management"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://paris-lavillette.archi.fr/",
+    "lat": 48.89362,
+    "lon": 2.38097,
+    "geoSource": "manual:campus",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "EUR"
   },
   {
     "name": "CESI Nantes",
@@ -14904,7 +14926,7 @@
     "city": "Rennes",
     "programs": [
       "Diplôme d'Ingénieur Génie Civil et Urbain",
-      "Double Degree Architecture-Engineering (with ENSAB)",
+      "Double Degree Architecture-Engineering",
       "PhD Engineering"
     ],
     "programLinks": [
@@ -14951,7 +14973,7 @@
     "city": "Rouen (Saint-Étienne-du-Rouvray)",
     "programs": [
       "Diplôme d'Ingénieur Génie Civil et Constructions Durables",
-      "Diplôme d'Ingénieur Performance Énergétique - apprenticeship",
+      "Diplôme d'Ingénieur Performance Énergétique",
       "Master Génie Civil - Génie Portuaire et Côtier",
       "PhD Engineering"
     ],
@@ -15157,7 +15179,7 @@
     "country": "France",
     "city": "Lille",
     "programs": [
-      "Lean Modular Construction 4.0 (institutional diploma - BIM, digitalization, robotics, AI)",
+      "Lean Modular Construction 4.0",
       "Diplôme d'Ingénieur - Civil Engineering option",
       "PhD Engineering Sciences"
     ],
@@ -15738,7 +15760,7 @@
     "programLinks": [
       "https://www.ct.upt.ro/en/index.htm",
       "https://www.ct.upt.ro/en/students/master.htm",
-      "https://www.upt.ro/en/"
+      "https://www.upt.ro/en/educatie/licenta/facultati-si-domenii/faculty-of-civil-engineering"
     ],
     "accreditation": [
       "ARACIS Romania"
@@ -15782,9 +15804,9 @@
     "city": "Cluj-Napoca",
     "programs": [
       "MSc AI in Civil Engineering and Construction Management",
-      "BSc Civil, Industrial and Agricultural Constructions (RO/EN)",
-      "MSc Green Buildings (Romanian)",
-      "MSc Sustainable Concrete Constructions (Romanian)"
+      "BSc Civil, Industrial and Agricultural Constructions",
+      "MSc Green Buildings",
+      "MSc Sustainable Concrete Constructions"
     ],
     "programLinks": [
       "https://admitereonline.utcluj.ro/facultatea-de-constructii-master/",
@@ -16072,7 +16094,7 @@
     "country": "Greece",
     "city": "Athens",
     "programs": [
-      "Diploma in Civil Engineering (5-year integrated master's)",
+      "Diploma in Civil Engineering",
       "MSc Analysis and Design of Earthquake Resistant Structures",
       "PhD Civil Engineering"
     ],
@@ -16128,7 +16150,7 @@
     "country": "Greece",
     "city": "Chania (Crete)",
     "programs": [
-      "Diploma in Architecture Engineering (5-year)",
+      "Diploma in Architecture Engineering",
       "PhD Architecture"
     ],
     "programLinks": [
@@ -16176,7 +16198,7 @@
     "country": "Greece",
     "city": "Thessaloniki",
     "programs": [
-      "Diploma in Civil Engineering (5-year integrated master's)",
+      "Diploma in Civil Engineering",
       "MSc Construction Project Management",
       "PhD Civil Engineering"
     ],
@@ -16294,7 +16316,7 @@
       "https://lpnu.ua/en/icei",
       "https://directory-new.lpnu.ua/majors/subject/iard/6.191.00.00/8/2024/ua/full/4/18224",
       "https://vstup.lpnu.ua/bakalavr-denna",
-      "https://vstup.osvita.ua/y2025/r14/97/1532360/"
+      "https://lpnu.ua/bkm/osvitnia-diialnist-kafedry"
     ],
     "accreditation": [
       "Ministry of Education and Science of Ukraine (state accreditation)"
@@ -16345,11 +16367,13 @@
     "city": "Odesa",
     "programs": [
       "BSc/MSc Construction & Civil Engineering",
-      "BSc/MSc Architecture & Urban Planning"
+      "BSc/MSc Architecture & Urban Planning",
+      "MSc BIM Engineering"
     ],
     "programLinks": [
-      "https://registry.edbo.gov.ua/university/172/study-programs",
-      "https://vstup.osvita.ua/r16/172/"
+      "https://odaba.edu.ua/education/educ-programs/g19-btaci-b",
+      "https://odaba.edu.ua/education/educ-programs/g17-atam-b",
+      "https://odaba.edu.ua/education/educ-programs/g19-viming-nm"
     ],
     "accreditation": [
       "Ministry of Education and Science of Ukraine (state accreditation)"
@@ -16366,25 +16390,31 @@
       "CAD/CAM",
       "Energy Performance",
       "Construction Management",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "nD BIM",
+      "Collaborative Workflows",
+      "Facility & Asset Management"
     ],
     "computingTopics": [
       "BIM",
       "BIM Software",
       "CAD/CAM",
-      "Energy Performance"
+      "Energy Performance",
+      "nD BIM",
+      "Collaborative Workflows"
     ],
     "domains": [
       "Architecture",
       "Construction Management",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Facility & Asset Management"
     ],
     "verificationLevel": 2,
-    "website": "http://www.ogasa.org.ua/",
+    "website": "https://odaba.edu.ua/",
     "lat": 46.4843,
     "lon": 30.73229,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "UAH"
   },
@@ -16616,7 +16646,7 @@
     "country": "Greece",
     "city": "Patras",
     "programs": [
-      "Diploma in Civil Engineering (5-year integrated)",
+      "Diploma in Civil Engineering",
       "MSc Design of Resilient, Sustainable and Smart Infrastructures",
       "PhD Civil Engineering"
     ],
@@ -16679,7 +16709,7 @@
     ],
     "programLinks": [
       "https://grad.civ.uth.gr/el/",
-      "https://www.uth.gr/en",
+      "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-engineering/department-architecture",
       "https://www.uth.gr/en/spoydes/proptychiakes/schools-departments/school-engineering/department-civil-engineering",
       "https://www.uth.gr/en/studies/post-graduate/doctoral-studies-phd"
     ],
@@ -16727,7 +16757,7 @@
     ],
     "programLinks": [
       "https://duth.gr/en/schools/civil-en/",
-      "https://duth.gr/en",
+      "https://pmemaster.env.duth.gr/english",
       "https://civil.duth.gr/en/applied-mathematics/",
       "https://duth.gr/en/schools/civil-en/"
     ],
@@ -16934,7 +16964,7 @@
     "city": "Niš",
     "programs": [
       "MSc Civil Engineering",
-      "MArch Architecture (integrated 5-year, IAS Arhitektura)",
+      "MArch Architecture",
       "BSc Civil Engineering"
     ],
     "programLinks": [
@@ -17038,10 +17068,10 @@
       "BSc Civil Engineering"
     ],
     "programLinks": [
-      "https://www.fgpa.um.si/en/",
-      "https://www.fgpa.um.si/en/studij-eng/civil-engineering/",
-      "https://www.um.si/en/",
-      "https://www.fgpa.um.si/en/studij-eng/civil-engineering/"
+      "https://www.fgpa.um.si/gradbenistvo/",
+      "https://www.fgpa.um.si/arhitektura/",
+      "https://www.fgpa.um.si/prometno-inzenirstvo/",
+      "https://www.fgpa.um.si/gradbenistvo/"
     ],
     "accreditation": [
       "NAKVIS Slovenia"
@@ -17383,10 +17413,10 @@
       "BSc Geodesy"
     ],
     "programLinks": [
-      "https://gradst.unist.hr/eng",
-      "https://gradst.unist.hr/eng",
-      "https://www.unist.hr/en",
-      "https://gradst.unist.hr/eng"
+      "https://gradst.unist.hr/eng/studies/architecture-and-urban-planning/university-graduate-study",
+      "https://gradst.unist.hr/eng/studies/civil-engineering/university-graduate-study",
+      "https://gradst.unist.hr/eng/studies/civil-engineering/university-undergraduate-study",
+      "https://gradst.unist.hr/eng/studies/geodesy-and-geoinformatics/university-undergraduate-study"
     ],
     "accreditation": [
       "AZVO Croatia"
@@ -17430,8 +17460,8 @@
       "PhD Civil Engineering"
     ],
     "programLinks": [
-      "https://gradri.uniri.hr/en/",
-      "https://www.uniri.hr/en/",
+      "https://gradri.uniri.hr/en/studies/university-graduate-study-of-civil-engineering/",
+      "https://gradri.uniri.hr/en/studies/university-undergraduate-study-of-civil-engineering/",
       "https://doktorska.uniri.hr/en/programs/faculty-of-civil-engineering-doctoral-program-in-civil-engineering/"
     ],
     "accreditation": [
@@ -17877,7 +17907,7 @@
     "country": "Italy",
     "city": "Catania",
     "programs": [
-      "MSc Construction Management and Safety (LM-26) - English",
+      "MSc Construction Management and Safety",
       "PhD Evaluation and Mitigation of Urban and Territorial Risks"
     ],
     "programLinks": [
@@ -17928,7 +17958,7 @@
     "city": "Naples",
     "programs": [
       "BSc Tecnologie Digitali per le Costruzioni (Digital Technologies for Construction)",
-      "MSc Ingegneria Edile-Architettura (Building Engineering-Architecture) - 5-year Single Cycle",
+      "MSc Ingegneria Edile-Architettura",
       "PhD Ingegneria dei Sistemi Civili (Civil Systems Engineering)"
     ],
     "programLinks": [
@@ -18049,14 +18079,14 @@
     "programs": [
       "BSc Civil, Environmental and Building Engineering",
       "MSc Building Engineering-Architecture (Single Cycle)",
-      "Master BIM Specialist Coordinator Manager - Level II Professional Master",
-      "PhD International Doctorate in Civil and Environmental Engineering (with Florence)"
+      "Level II Master in Building Information Modelling (BIM): BIM and CDE Manager, BIM Coordinator and BIM Specialist",
+      "PhD International Doctorate in Civil and Environmental Engineering"
     ],
     "programLinks": [
       "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/ingegneria-civile-ambientale-e-edile-icer-l/",
       "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/ingegneria-edile-architettura-iear-lm5/",
-      "https://www.unibim.it/it/",
-      "https://www.indicee.unifi.it/"
+      "https://www.unipi.it/en/education/courses/postgraduate-degree/building-information-modelling-bim-bim-and-cde-manager-bim-coordinator-and-bim-specialist-7495-en",
+      "https://www.unipi.it/didattica/corsi/dottorati/scienze-ingegneristiche-ed-informatiche/civil-and-environmental-engineering"
     ],
     "accreditation": [
       "Bologna Process"
@@ -21075,7 +21105,7 @@
       "https://educacioncontinua.uc.cl/programas/diplomado-en-gestion-de-proyectos-bim-para-la-construccion/",
       "https://educacioncontinua.uc.cl/programas/diplomado-en-bim-arquitectura/",
       "https://educacionprofesional.ing.uc.cl/?diplomado=diplomado-en-vdc-bim-en-la-gestion-de-organizaciones-y-proyectos",
-      "https://gepuc.cl/investigacion/"
+      "https://www.ing.uc.cl/en/programas-de-estudio/postgrado/doctorado-ciencias-la-ingenieria/areas-especializacion-doctorado/"
     ],
     "accreditation": [
       "CNA-Chile"
@@ -23053,7 +23083,7 @@
     "country": "Canada",
     "city": "Thunder Bay",
     "programs": [
-      "BEng in Civil Engineering (with embedded Diploma in Civil Engineering Technology)",
+      "BEng in Civil Engineering",
       "PhD in Civil Engineering"
     ],
     "programLinks": [
@@ -24389,7 +24419,7 @@
     "country": "Canada",
     "city": "Quebec City",
     "programs": [
-      "Certification Collégiale en Génie Civil (Formation Continue)",
+      "Certification Collégiale en Génie Civil",
       "Technologie du BIM (Perfectionnement)"
     ],
     "programLinks": [
@@ -25321,7 +25351,7 @@
     "country": "Canada",
     "city": "Edmundston",
     "programs": [
-      "Diplôme en Technologie du Génie Civil — Général (Coop)"
+      "Diplôme en Technologie du Génie Civil — Général"
     ],
     "programLinks": [
       "https://ccnb.ca/programmes/technologie-du-genie-civil-general-coop/"
@@ -25769,7 +25799,7 @@
     "country": "Peru",
     "city": "Piura",
     "programs": [
-      "Ingeniería Civil (Facultad de Ingeniería)",
+      "Ingeniería Civil",
       "Curso BIM para Proyectos de Edificación"
     ],
     "programLinks": [
@@ -26532,7 +26562,7 @@
     "country": "Colombia",
     "city": "Bogotá",
     "programs": [
-      "Curso Modelación Integral BIM (Módulo 1)"
+      "Curso Modelación Integral BIM"
     ],
     "programLinks": [
       "https://www.ucatolica.edu.co/portal/Educacion_Continuada/modelacion-integral-bim/"
@@ -26664,7 +26694,7 @@
     "city": "Bogotá",
     "programs": [
       "Ingeniería Civil",
-      "Maestría en Ingeniería Civil (Curso BIM – Estructural)"
+      "Maestría en Ingeniería Civil"
     ],
     "programLinks": [
       "https://www.escuelaing.edu.co/es/programas/maestria-en-ingenieria-civil/",
@@ -26825,7 +26855,7 @@
     "country": "Colombia",
     "city": "Bucaramanga",
     "programs": [
-      "Especialización en Gerencia de Proyectos de Construcción (énfasis BIM)",
+      "Especialización en Gerencia de Proyectos de Construcción",
       "Ingeniería Civil"
     ],
     "programLinks": [
@@ -27817,8 +27847,8 @@
     "country": "Argentina",
     "city": "La Plata",
     "programs": [
-      "Introducción a la modelización de maquetas arquitectónicas con información – BIM (postgraduate course)",
-      "Diseño Estructural Paramétrico (postgraduate course)"
+      "Introducción a la modelización de maquetas arquitectónicas con información – BIM",
+      "Diseño Estructural Paramétrico"
     ],
     "programLinks": [
       "https://www.fau.unlp.edu.ar/posgrado/curso-introduccion-a-la-modelizacion-de-maquetas-arquitectonicas-con-informacion-bim/",
@@ -28067,7 +28097,7 @@
     "country": "Argentina",
     "city": "Resistencia",
     "programs": [
-      "Introducción a la Metodología BIM (course)"
+      "Introducción a la Metodología BIM"
     ],
     "programLinks": [
       "https://www.ing.unne.edu.ar/introduccion-a-la-metodologia-bim/"
@@ -28318,7 +28348,7 @@
       "Ingeniería Civil"
     ],
     "programLinks": [
-      "https://unaf-prueba.com/carreras/ingenieria-civil/"
+      "https://frn.unf.edu.ar/ingenieria-civil/"
     ],
     "accreditation": [
       "CONEAU"
@@ -28354,7 +28384,7 @@
     "country": "Canada",
     "city": "Victoria",
     "programs": [
-      "PhD Civil Engineering — construction management information & computing technologies research (research-basis inclusion)"
+      "PhD Civil Engineering"
     ],
     "programLinks": [
       "https://www.uvic.ca/ecs/civil/graduate-students/index.php"
@@ -43527,12 +43557,10 @@
     "country": "Brazil",
     "city": "Itajaí",
     "programs": [
-      "Engenharia Civil",
-      "Arquitetura e Urbanismo (Balneário Camboriú)"
+      "Engenharia Civil"
     ],
     "programLinks": [
-      "https://portal.univali.br/graduacao/engenharia-civil-poli-itajai-bacharelado-dupla-titulacao",
-      "https://portal.univali.br/graduacao/arquitetura-e-urbanismo-poli-balneario-camboriu-bacharelado"
+      "https://portal.univali.br/graduacao/engenharia-civil-poli-itajai-bacharelado-dupla-titulacao"
     ],
     "accreditation": [
       "MEC",
@@ -43549,7 +43577,6 @@
       "BIM",
       "CAD/CAM",
       "Civil Engineering",
-      "Architecture",
       "Infrastructure Engineering"
     ],
     "computingTopics": [
@@ -43558,7 +43585,6 @@
     ],
     "domains": [
       "Civil Engineering",
-      "Architecture",
       "Infrastructure Engineering"
     ],
     "verificationLevel": 2,
@@ -44622,14 +44648,10 @@
     "country": "Brazil",
     "city": "Vitória",
     "programs": [
-      "Engenharia Civil (Vitória)",
-      "Engenharia Civil (Nova Venécia)",
-      "Arquitetura e Urbanismo (Colatina)"
+      "Engenharia Civil"
     ],
     "programLinks": [
-      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82406",
-      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82362",
-      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82096"
+      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82406"
     ],
     "accreditation": [
       "MEC",
@@ -44646,8 +44668,7 @@
       "BIM Software",
       "CAD/CAM",
       "Programming",
-      "Civil Engineering",
-      "Architecture"
+      "Civil Engineering"
     ],
     "computingTopics": [
       "BIM",
@@ -44656,15 +44677,14 @@
       "Programming"
     ],
     "domains": [
-      "Civil Engineering",
-      "Architecture"
+      "Civil Engineering"
     ],
     "verificationLevel": 2,
     "website": "https://www.ifes.edu.br/",
     "lat": -20.32,
     "lon": -40.34,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-29",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "BRL"
   },
@@ -46989,7 +47009,7 @@
     "country": "Brazil",
     "city": "São Paulo",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://sp.senai.br/curso/tecnico-em-edificacoes/107734"
@@ -47034,7 +47054,7 @@
     "country": "Brazil",
     "city": "Porto Alegre",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://www.senairs.org.br/cursos/tecnico-em-edificacoes"
@@ -47079,7 +47099,7 @@
     "country": "Brazil",
     "city": "Curitiba",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://www.sistemafiep.org.br/educacao/cursos-senai/curso-tecnico-em-edificacoes-18-33876-373882.shtml"
@@ -47124,7 +47144,7 @@
     "country": "Brazil",
     "city": "Salvador",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://www.senaibahia.com.br/curso/tecnico-em-edificacoes/"
@@ -47169,7 +47189,7 @@
     "country": "Brazil",
     "city": "Maceió",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://al.senai.br/curso/tecnico-em-edificacoes/"
@@ -47214,7 +47234,7 @@
     "country": "Brazil",
     "city": "Vitória",
     "programs": [
-      "Técnico em Edificações (BIM / construção enxuta)"
+      "Técnico em Edificações"
     ],
     "programLinks": [
       "https://senaies.com.br/tecnico-em-edificacoes/"
@@ -48122,12 +48142,12 @@
       "Técnico en Topografía"
     ],
     "programLinks": [
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/",
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/",
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/",
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/",
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/",
-      "https://oferta.senasofiaplus.edu.co/sofia-oferta/"
+      "https://betowa.sena.edu.co/oferta",
+      "https://betowa.sena.edu.co/oferta",
+      "https://betowa.sena.edu.co/oferta",
+      "https://betowa.sena.edu.co/oferta",
+      "https://betowa.sena.edu.co/oferta",
+      "https://betowa.sena.edu.co/oferta"
     ],
     "accreditation": [
       "MEN",
@@ -48725,10 +48745,10 @@
   },
   {
     "language": "Spanish",
-    "mode": "Full-time",
-    "delivery": "Presential",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential / Online",
     "graduatesPerYear": "Not published",
-    "lastChecked": "2026-07-28",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "BOB",
     "name": "Universidad Autónoma Tomás Frías (UATF)",
@@ -48737,17 +48757,17 @@
     "programs": [
       "Ingeniería Civil",
       "Ingeniería en Geodesia y Topografía",
-      "Técnico Superior en Construcciones Civiles"
+      "Diplomado en Gestión, Modelado y Coordinación BIM"
     ],
     "programLinks": [
       "https://www.uatf.edu.bo/",
       "https://www.uatf.edu.bo/",
-      "https://www.uatf.edu.bo/"
+      "https://www.uatfpostgrado.edu.bo/diplomados/162"
     ],
     "accreditation": [
       "CNACU"
     ],
-    "cost": "0",
+    "cost": "0 - 4500",
     "topics": [
       "CAD/CAM",
       "Civil Engineering",
@@ -48755,12 +48775,18 @@
       "Infrastructure Engineering",
       "3D Modeling & Scanning",
       "GIS & BIM Integration",
-      "Construction Engineering"
+      "Construction Engineering",
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows"
     ],
     "computingTopics": [
       "CAD/CAM",
       "3D Modeling & Scanning",
-      "GIS & BIM Integration"
+      "GIS & BIM Integration",
+      "BIM",
+      "BIM Software",
+      "Collaborative Workflows"
     ],
     "domains": [
       "Civil Engineering",
@@ -49182,8 +49208,8 @@
       "Arquitectura y Urbanismo"
     ],
     "programLinks": [
-      "https://www.univalle.edu/",
-      "https://www.univalle.edu/"
+      "https://www.univalle.edu/?page_id=20331/#ICI",
+      "https://www.univalle.edu/?page_id=20322/#ARQ"
     ],
     "accreditation": [
       "CNACU",
@@ -49274,17 +49300,17 @@
     "mode": "Full-time",
     "delivery": "Presential",
     "graduatesPerYear": "Not published",
-    "lastChecked": "2026-07-28",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "BOB",
     "name": "Universidad de Aquino Bolivia (UDABOL)",
     "country": "Bolivia",
-    "city": "La Paz",
+    "city": "Santa Cruz de la Sierra",
     "programs": [
       "Arquitectura"
     ],
     "programLinks": [
-      "https://www.udabol.edu.bo/"
+      "https://www.udabol.edu.bo/estudia-en-udabol/ofertas-academicas/arquitectura-sc"
     ],
     "accreditation": [
       "CNACU"
@@ -49306,9 +49332,9 @@
     ],
     "verificationLevel": 1,
     "website": "https://www.udabol.edu.bo/",
-    "lat": -16.5,
-    "lon": -68.1193,
-    "geoSource": "manual:city"
+    "lat": -17.76842,
+    "lon": -63.2017,
+    "geoSource": "nominatim:name+city"
   },
   {
     "language": "Dutch",
@@ -50388,8 +50414,8 @@
     ],
     "programLinks": [
       "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-applied-science-construction-management--b-conm/",
-      "https://study.curtin.edu.au/",
-      "https://study.curtin.edu.au/",
+      "https://www.curtin.edu.au/study/offering/course-ug-civil-and-construction-engineering-major-beng-hons--mjrh-cceng/",
+      "https://www.curtin.edu.au/study/offering/course-pg-master-of-architecture--mc-arch/",
       "https://www.curtin.edu.au/study/offering/course-research-doctor-of-philosophy---civil-engineering--dr-cvengrv1/"
     ],
     "accreditation": [
@@ -50685,12 +50711,10 @@
     "city": "Wollongong",
     "programs": [
       "Bachelor of Engineering (Honours) (Civil Engineering)",
-      "Bachelor of Engineering (Honours) (Architectural Engineering)",
       "Doctor of Philosophy (Civil Engineering)"
     ],
     "programLinks": [
       "https://coursefinder.uow.edu.au/information/index.html?course=bachelor-engineering-honours-civil",
-      "https://coursefinder.uow.edu.au/",
       "https://www.uow.edu.au/study/courses/doctor-of-philosophy/"
     ],
     "accreditation": [
@@ -55348,7 +55372,7 @@
     "country": "Bahrain",
     "city": "Riffa",
     "programs": [
-      "MSc Building Information Modelling and Digital Transformation (with University of Liverpool)"
+      "MSc Building Information Modelling and Digital Transformation"
     ],
     "programLinks": [
       "https://www.liverpool.ac.uk/postgraduate-taught/bahrain-partnership/building-information-modelling-and-digital-transformation-msc"
@@ -55484,7 +55508,7 @@
     "country": "Iraq",
     "city": "Erbil",
     "programs": [
-      "BSc Civil Engineering (Erbil Technical Engineering College)"
+      "BSc Civil Engineering"
     ],
     "programLinks": [
       "https://etec.epu.edu.iq/en/departments"
@@ -55607,7 +55631,7 @@
       "BArch Mimarlık"
     ],
     "programLinks": [
-      "https://akts.bau.edu.tr/"
+      "https://bau.edu.tr/content/3895-architecture"
     ],
     "accreditation": [
       "MİAK"
@@ -55728,7 +55752,7 @@
       "BArch Mimarlık"
     ],
     "programLinks": [
-      "https://bilgipaketi.uludag.edu.tr/"
+      "https://bilgipaketi.uludag.edu.tr/Programlar/Index/33#Program_252"
     ],
     "accreditation": [
       "-"
@@ -56472,7 +56496,7 @@
     "country": "Turkmenistan",
     "city": "Ashgabat",
     "programs": [
-      "Specialist programme Architecture (Binagärlik), fee-paying"
+      "Specialist programme Architecture (Binagärlik)"
     ],
     "programLinks": [
       "https://tdbgi.edu.tm/en/main-section"
@@ -57265,7 +57289,7 @@
       "Master Construction: BIM Design Technology"
     ],
     "programLinks": [
-      "https://www.dvfu.ru"
+      "https://www.dvfu.ru/schools/engineering/"
     ],
     "accreditation": [
       "-"
@@ -57301,10 +57325,10 @@
     "country": "Russia",
     "city": "Perm",
     "programs": [
-      "Master Construction"
+      "Master Construction: Underground and Urban Construction"
     ],
     "programLinks": [
-      "https://pstu.ru"
+      "https://pstu.ru/enrollee/speciality/magistracy/podzemnoe-i-gorodskoe-stroitelstvo/"
     ],
     "accreditation": [
       "-"
@@ -57463,7 +57487,7 @@
     "country": "Pakistan",
     "city": "Islamabad",
     "programs": [
-      "BE Civil Engineering (Fall 2025 onward)",
+      "BE Civil Engineering",
       "MS Construction Engineering and Management",
       "PhD Construction Engineering and Management"
     ],
@@ -57783,7 +57807,7 @@
       "BS Civil Engineering Technology"
     ],
     "programLinks": [
-      "https://uos.edu.pk"
+      "https://uos.edu.pk/course/bs_civil_engg"
     ],
     "accreditation": [
       "-"
@@ -58160,10 +58184,10 @@
     "country": "Nepal",
     "city": "Lalitpur",
     "programs": [
-      "MSc in Construction Engineering and Management (Course Structure 2024)"
+      "MSc in Construction Engineering and Management"
     ],
     "programLinks": [
-      "https://pcampus.edu.np"
+      "https://ioe.tu.edu.np/pages/graduate-msc-125"
     ],
     "accreditation": [
       "-"
@@ -64690,7 +64714,7 @@
       "B.Tech Civil Engineering"
     ],
     "programLinks": [
-      "https://kkuniversity.ac.in"
+      "https://kkuniversity.ac.in/school-engineering"
     ],
     "accreditation": [
       "-"
@@ -64826,7 +64850,7 @@
     "country": "India",
     "city": "Roorkee",
     "programs": [
-      "B.Tech Civil Engineering (in collaboration with L&T)"
+      "B.Tech Civil Engineering"
     ],
     "programLinks": [
       "https://quantumuniversity.edu.in/engineering/civil-engineering"
@@ -65223,7 +65247,7 @@
     "country": "India",
     "city": "Jaipur",
     "programs": [
-      "B.Tech Civil Engineering (in collaboration with L&T EduTech)"
+      "B.Tech Civil Engineering"
     ],
     "programLinks": [
       "https://jecrcuniversity.edu.in/admission/b-tech-civil-engineering-lt-edutech/"
@@ -67163,7 +67187,7 @@
     "city": "Hyderabad",
     "programs": [
       "BBA Infrastructure Management",
-      "M.Tech Construction Project Management (weekend, working professionals)"
+      "M.Tech Construction Project Management"
     ],
     "programLinks": [
       "https://www.mahindrauniversity.edu.in/programs/bba-infrastructure-management/",
@@ -69602,7 +69626,7 @@
     "name": "King Mongkut's University of Technology North Bangkok (KMUTNB)",
     "city": "Bangkok",
     "programs": [
-      "B.Eng Civil Engineering and Technology (College of Industrial Technology)"
+      "B.Eng Civil Engineering and Technology"
     ],
     "programLinks": [
       "http://civil.cit.kmutnb.ac.th/"
@@ -69682,7 +69706,7 @@
     "name": "Rajamangala University of Technology Thanyaburi (RMUTT)",
     "city": "Pathum Thani",
     "programs": [
-      "Bachelor of Architecture (Architecture, 5 years)"
+      "Bachelor of Architecture"
     ],
     "programLinks": [
       "https://www.eng.rmutt.ac.th/program-in-interior-architecture/"
@@ -69728,7 +69752,7 @@
     ],
     "programLinks": [
       "https://itc.edu.kh/department-of-architectural-engineering/",
-      "https://itc.edu.kh/"
+      "https://gci.itc.edu.kh/"
     ],
     "cost": "1022500 - 3272000",
     "topics": [
@@ -70171,10 +70195,10 @@
     "name": "Vietnamese-German University (VGU)",
     "city": "Ben Cat",
     "programs": [
-      "BEng Civil Engineering and Construction Management (with Biberach University of Applied Sciences)"
+      "BEng Civil Engineering and Construction Management"
     ],
     "programLinks": [
-      "https://vgu.edu.vn/"
+      "https://vgu.edu.vn/study-programs/bachelor/ce"
     ],
     "cost": "87400000 - 131100000",
     "topics": [
@@ -70964,7 +70988,7 @@
       "BIM Management Training Programme"
     ],
     "programLinks": [
-      "https://kinhtexaydung.gov.vn/wp-content/uploads/2026/02/Thong-bao-chuong-trinh-dao-tao-BIM-AGC-1.pdf"
+      "https://kinhtexaydung.gov.vn/vien-kinh-te-xay-dung-phoi-hop-voi-hiep-hoi-nha-thau-hoa-ky-agc-mo-khoa-dao-tao-quan-ly-bim-tieu-chuan-quoc-te/"
     ],
     "cost": "10000000",
     "topics": [
@@ -71852,7 +71876,7 @@
     "programs": [
       "Diploma in Architectural Technology & Building Services (T29)",
       "Diploma in Integrated Facility Management",
-      "Specialist Diploma in BIM Construction & Asset Management (Work-Study Post-Diploma, with BCA Academy)"
+      "Specialist Diploma in BIM Construction & Asset Management"
     ],
     "programLinks": [
       "https://www.tp.edu.sg/t29",
@@ -71984,7 +72008,7 @@
     "name": "ITE College East",
     "programs": [
       "Work-Study Diploma in Architectural BIM & Design",
-      "Higher Nitec in Civil & Structural Engineering Design (3 years)"
+      "Higher Nitec in Civil & Structural Engineering Design"
     ],
     "programLinks": [
       "https://www.ite.edu.sg/course-finder/work-study-diploma-in-architectural-bim-design/",
@@ -72520,7 +72544,7 @@
     "name": "BSI Philippines",
     "city": "Manila",
     "programs": [
-      "BIM Awareness (on demand)",
+      "BIM Awareness",
       "BIM Implementation Training Course",
       "BIM ISO 19650 Part 2 Project Delivery Training Course"
     ],
@@ -75138,8 +75162,8 @@
       "Pemodelan BIM Konstruksi Jalan"
     ],
     "programLinks": [
-      "https://www.powerindo-training.com/",
-      "https://www.powerindo-training.com/"
+      "https://www.powerindo-training.com/#/program/building-information-modeling-bim",
+      "https://www.powerindo-training.com/#/program/pemodelan-bim-konstruksi-jalan"
     ],
     "cost": "350000 - 500000",
     "topics": [
@@ -75217,8 +75241,8 @@
     "city": "Saint-Pierre",
     "programs": [
       "BUT Génie Civil – Construction Durable",
-      "Certificat Universitaire de Qualification Professionnelle « Concept et pratique de la maquette numérique » (formation continue)",
-      "Génie climatique avec REVIT (formation continue)"
+      "Certificat Universitaire de Qualification Professionnelle « Concept et pratique de la maquette numérique »",
+      "Génie climatique avec REVIT"
     ],
     "programLinks": [
       "https://www.univ-reunion.fr/fiche-formation/but-genie-civil-construction-durable-bureaux-detudes-conception/",
@@ -76176,7 +76200,7 @@
     ],
     "programLinks": [
       "https://recurrent.shibuya-pxu.tcu.ac.jp/pages/course_list",
-      "https://www.tcu.ac.jp/"
+      "https://www.tcu.ac.jp/academics/graduate/scienceandengineering/"
     ],
     "topics": [
       "BIM",
@@ -76554,7 +76578,7 @@
       "PhD Project Design"
     ],
     "programLinks": [
-      "https://www.myu.ac.jp/"
+      "https://www.myu.ac.jp/academics/graduate/plan/"
     ],
     "cost": "535800",
     "topics": [
@@ -76640,7 +76664,7 @@
       "PhD Architecture"
     ],
     "programLinks": [
-      "https://www.dendai.ac.jp/"
+      "https://www.dendai.ac.jp/about/graduate/sentan_kagaku_gijyutu/index.html"
     ],
     "cost": "1016000 - 1269620",
     "topics": [
@@ -76683,7 +76707,7 @@
       "PhD Architecture"
     ],
     "programLinks": [
-      "https://www.kumamoto-u.ac.jp/"
+      "https://www.fast.kumamoto-u.ac.jp/gsst-en/"
     ],
     "cost": "535800",
     "topics": [
@@ -76859,7 +76883,7 @@
     ],
     "programLinks": [
       "https://site.hanyang.ac.kr/web/icee/-13",
-      "https://hy-ciclab.github.io/cem/advisor.html"
+      "https://civil.hanyang.ac.kr/EN/en4_2_c.php"
     ],
     "topics": [
       "BIM",
@@ -77276,7 +77300,7 @@
     ],
     "programLinks": [
       "https://architecture.snu.ac.kr/academics/%ea%b1%b4%ec%b6%95%ec%a0%84%ec%82%b0",
-      "https://snu.elsevierpure.com/en/organisations/department-of-architecture-and-architectural-engineering"
+      "https://architecture.snu.ac.kr/academics/graduate-program"
     ],
     "topics": [
       "AI & Machine Learning",
@@ -77326,8 +77350,8 @@
       "PhD Civil Engineering"
     ],
     "programLinks": [
-      "https://enc.skku.edu/eng_enc/faculty_arch.do?mode=view&perId=LZStrLYCw5gEgnAXgggFQG4GYBWAPKBFAngWQFcBhQgVQCEB3AXhqA+&jojik1Cd=3163&jojik2Cd=316307",
-      "https://sites.google.com/view/skkuscit/people/professor"
+      "https://gradschool.skku.edu/grad/major/major_general_61.htm",
+      "https://enc.skku.edu/eng_enc/civil_intro.do"
     ],
     "topics": [
       "BIM",
@@ -77376,7 +77400,7 @@
       "PhD Architecture and Urban Design"
     ],
     "programLinks": [
-      "https://www.inu.ac.kr/"
+      "http://archi.inu.ac.kr"
     ],
     "cost": "8406000",
     "topics": [
@@ -82520,58 +82544,47 @@
     "verificationLevel": 2,
     "region": "Eastern Asia",
     "costCurrency": "CNY",
-    "cost": "15000 - 25000",
+    "cost": "22800",
     "name": "Wuchang University of Technology",
     "city": "Wuhan",
     "programs": [
       "Bachelor of Engineering in Intelligent Construction",
-      "Bachelor of Architecture",
-      "Diploma in Building Engineering Technology"
+      "Bachelor of Engineering Cost"
     ],
     "programLinks": [
       "https://city.wut.edu.cn/info/1871/41481.htm",
-      "https://znonline.wut.edu.cn/info/1006/1147941.htm",
-      "https://znonline.net/info/1006/1147061.htm"
+      "https://city.wut.edu.cn/info/1291/34741.htm"
     ],
     "website": "https://city.wut.edu.cn",
     "lat": 30.4194638,
     "lon": 114.3612083,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-12-02",
+    "lastChecked": "2026-12-06",
     "topics": [
       "BIM",
       "BIM Software",
-      "nD BIM",
-      "AI & Machine Learning",
       "Programming",
-      "Data Management",
       "IoT",
-      "Robotics & Automation",
-      "Parametric & Generative Design",
-      "VR/AR",
-      "Digital Construction",
-      "Architecture",
       "Digital Fabrication",
-      "Digital Design"
+      "Digital Design",
+      "Digital Construction",
+      "AI & Machine Learning",
+      "Data Management",
+      "Robotics & Automation"
     ],
     "computingTopics": [
       "BIM",
       "BIM Software",
-      "nD BIM",
-      "AI & Machine Learning",
       "Programming",
-      "Data Management",
       "IoT",
-      "Robotics & Automation",
-      "Parametric & Generative Design",
-      "VR/AR",
-      "Digital Construction",
       "Digital Fabrication",
-      "Digital Design"
+      "Digital Design",
+      "Digital Construction",
+      "AI & Machine Learning",
+      "Data Management",
+      "Robotics & Automation"
     ],
-    "domains": [
-      "Architecture"
-    ]
+    "domains": []
   },
   {
     "country": "China",
@@ -84465,7 +84478,7 @@
     ],
     "programLinks": [
       "https://iscit.swjtu.edu.cn/zt/b_s_bqgzs.htm",
-      "https://www.swjtu.edu.cn"
+      "https://iscit.swjtu.edu.cn/zt/b_s_bqgzs.htm"
     ],
     "website": "https://www.swjtu.edu.cn",
     "lat": 30.7660599,
@@ -91833,7 +91846,7 @@
     "name": "Universidad Autónoma de Nuevo León (UANL)",
     "city": "San Nicolás de los Garza",
     "programs": [
-      "Curso a distancia: Metodología BIM (Facultad de Ingeniería Civil)"
+      "Curso Metodología BIM"
     ],
     "programLinks": [
       "https://www.uanl.mx/programas-de-formacion-permanente/"
@@ -91958,7 +91971,7 @@
     "name": "Tecnológico Nacional de México — Instituto Tecnológico de Apizaco",
     "city": "Apizaco",
     "programs": [
-      "Ingeniería Civil (módulo de especialidad)"
+      "Ingeniería Civil"
     ],
     "programLinks": [
       "https://www.apizaco.tecnm.mx/ing-civil/"
@@ -92204,5 +92217,313 @@
     "region": "Central America",
     "costCurrency": "CRC",
     "graduatesEstimated": false
+  },
+  {
+    "name": "NTNU (Norwegian University of Science and Technology) — Campus Gjøvik",
+    "country": "Norway",
+    "city": "Gjøvik",
+    "programs": [
+      "Bachelor i ingeniørfag, Byggkonstruksjoner"
+    ],
+    "programLinks": [
+      "https://www.ntnu.no/studier/bibyggk"
+    ],
+    "accreditation": [
+      "EUR-ACE"
+    ],
+    "language": "Norwegian",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential / Online",
+    "cost": "0 - 174000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "Programming",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Programming",
+      "GIS & BIM Integration",
+      "3D Modeling & Scanning"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.ntnu.no/studier/bibyggk",
+    "lat": 60.78912,
+    "lon": 10.68015,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "NOK"
+  },
+  {
+    "name": "Riga Technical University (RTU) — Rēzekne Academy",
+    "country": "Latvia",
+    "city": "Rēzekne",
+    "programs": [
+      "First-level Professional Higher Education Būvniecība"
+    ],
+    "programLinks": [
+      "https://www.rtu.lv/lv/studijas/visas-studiju-programmas/atvert/BKB?department=0R000&type=P"
+    ],
+    "accreditation": [
+      "-"
+    ],
+    "language": "Latvian",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "3300 - 4120",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "Data Management",
+      "Collaborative Workflows",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "Data Management",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.rtu.lv/",
+    "lat": 56.51208,
+    "lon": 27.33145,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "EUR"
+  },
+  {
+    "name": "Universidade do Vale do Itajaí (UNIVALI) — Campus Balneário Camboriú",
+    "country": "Brazil",
+    "city": "Balneário Camboriú",
+    "programs": [
+      "Arquitetura e Urbanismo"
+    ],
+    "programLinks": [
+      "https://portal.univali.br/graduacao/arquitetura-e-urbanismo-poli-balneario-camboriu-bacharelado"
+    ],
+    "accreditation": [
+      "MEC",
+      "SINAES",
+      "CONFEA/CREA",
+      "CAU/BR"
+    ],
+    "language": "Portuguese",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "-",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "Parametric & Generative Design",
+      "CAD/CAM",
+      "GIS & BIM Integration",
+      "AI & Machine Learning",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Parametric & Generative Design",
+      "CAD/CAM",
+      "GIS & BIM Integration",
+      "AI & Machine Learning"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://portal.univali.br/",
+    "lat": -27.00666,
+    "lon": -48.6352,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
+    "region": "South America",
+    "costCurrency": "BRL"
+  },
+  {
+    "name": "Instituto Federal do Espírito Santo (IFES) — Campus Nova Venécia",
+    "country": "Brazil",
+    "city": "Nova Venécia",
+    "programs": [
+      "Engenharia Civil"
+    ],
+    "programLinks": [
+      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82362"
+    ],
+    "accreditation": [
+      "MEC",
+      "SINAES",
+      "CONFEA/CREA"
+    ],
+    "language": "Portuguese",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "Programming",
+      "GIS & BIM Integration",
+      "Civil Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Programming",
+      "GIS & BIM Integration"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ],
+    "verificationLevel": 2,
+    "website": "https://novavenecia.ifes.edu.br/",
+    "lat": -18.71446,
+    "lon": -40.37738,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
+    "region": "South America",
+    "costCurrency": "BRL"
+  },
+  {
+    "name": "Instituto Federal do Espírito Santo (IFES) — Campus Colatina",
+    "country": "Brazil",
+    "city": "Colatina",
+    "programs": [
+      "Arquitetura e Urbanismo"
+    ],
+    "programLinks": [
+      "https://sigaa.ifes.edu.br/sigaa/public/curso/portal.jsf?id=82096"
+    ],
+    "accreditation": [
+      "MEC",
+      "SINAES",
+      "CONFEA/CREA"
+    ],
+    "language": "Portuguese",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "CAD/CAM",
+      "GIS & BIM Integration",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "CAD/CAM",
+      "GIS & BIM Integration"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://colatina.ifes.edu.br/",
+    "lat": -19.52692,
+    "lon": -40.61525,
+    "geoSource": "manual:campus",
+    "lastChecked": "2026-12-06",
+    "region": "South America",
+    "costCurrency": "BRL"
+  },
+  {
+    "name": "Windesheim University of Applied Sciences — Campus Almere",
+    "country": "Netherlands",
+    "city": "Almere",
+    "programs": [
+      "BSc Bouwkunde"
+    ],
+    "programLinks": [
+      "https://www.windesheim.nl/opleidingen/voltijd/bachelor/bouwkunde-almere"
+    ],
+    "accreditation": [
+      "NVAO"
+    ],
+    "language": "Dutch",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "2530 - 9500",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "CAD/CAM",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Construction Management"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.windesheim.nl/opleidingen/voltijd/bachelor/bouwkunde-almere",
+    "lat": 52.37152,
+    "lon": 5.21904,
+    "geoSource": "nominatim:name+city",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "EUR"
+  },
+  {
+    "name": "Institut Polytechnique de Paris — Campus Champs-sur-Marne (École des Ponts)",
+    "country": "France",
+    "city": "Champs-sur-Marne",
+    "programs": [
+      "PhD in Engineering, Mechanics and Energy"
+    ],
+    "programLinks": [
+      "https://www.ip-paris.fr/en/education/phd-programs/contact/phd-engineering-mechanics-and-energy"
+    ],
+    "accreditation": [
+      "-"
+    ],
+    "language": "French / English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "Parametric & Generative Design",
+      "Structural Engineering"
+    ],
+    "computingTopics": [
+      "Digital Fabrication",
+      "Robotics & Automation",
+      "Parametric & Generative Design"
+    ],
+    "domains": [
+      "Structural Engineering"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.ip-paris.fr/",
+    "lat": 48.84109,
+    "lon": 2.58827,
+    "geoSource": "manual:campus",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "EUR"
   }
 ]
