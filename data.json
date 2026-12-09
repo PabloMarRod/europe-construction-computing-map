@@ -8798,7 +8798,7 @@
     "graduatesEstimated": true
   },
   {
-    "name": "Hochschule Campus Wien (formerly FH Campus Wien)",
+    "name": "Hochschule Campus Wien",
     "country": "Austria",
     "city": "Vienna",
     "programs": [
@@ -8841,7 +8841,10 @@
     "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR",
-    "graduatesEstimated": true
+    "graduatesEstimated": true,
+    "aliases": [
+      "FH Campus Wien"
+    ]
   },
   {
     "name": "FH Joanneum",
@@ -9052,7 +9055,7 @@
     "costCurrency": "EUR"
   },
   {
-    "name": "CU Hochschule Kärnten (formerly FH Kärnten / Carinthia University of Applied Sciences)",
+    "name": "CU Hochschule Kärnten",
     "country": "Austria",
     "city": "Spittal an der Drau",
     "programs": [
@@ -9107,7 +9110,11 @@
     "geoSource": "nominatim:name (audited)",
     "lastChecked": "2026-12-06",
     "region": "Europe",
-    "costCurrency": "EUR"
+    "costCurrency": "EUR",
+    "aliases": [
+      "Carinthia University of Applied Sciences",
+      "FH Kärnten"
+    ]
   },
   {
     "name": "MCI — The Entrepreneurial School",
@@ -12636,7 +12643,7 @@
     "graduatesEstimated": true
   },
   {
-    "name": "Universidad de Barcelona (IL3-Econova)",
+    "name": "Universitat de Barcelona",
     "country": "Spain",
     "city": "Barcelona",
     "programs": [
@@ -12697,7 +12704,11 @@
     "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR",
-    "graduatesEstimated": true
+    "graduatesEstimated": true,
+    "aliases": [
+      "IL3-UB",
+      "Universidad de Barcelona"
+    ]
   },
   {
     "name": "Universidad Nebrija",
@@ -13248,7 +13259,7 @@
     "graduatesEstimated": true
   },
   {
-    "name": "Universidad de Cantabria (MBUILD Erasmus Mundus)",
+    "name": "Universidad de Cantabria",
     "country": "Spain",
     "city": "Santander",
     "programs": [
@@ -13289,7 +13300,7 @@
     "lat": 43.4715,
     "lon": -3.80188,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -14117,7 +14128,7 @@
     "city": "Nanterre/Paris Region",
     "programs": [
       "Diplôme d'Ingénieur BTP",
-      "Bachelor Génie Civil et Systèmes Numériques (BIM)"
+      "Bachelor en sciences et ingénierie en génie civil et BIM"
     ],
     "programLinks": [
       "https://www.cesi.fr/formation/ingenieur-e-btp-cursus-en-3-ans-par-lapprentissage-2513467/",
@@ -14156,7 +14167,7 @@
     "lat": 48.90326,
     "lon": 2.1927,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-07",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -14209,12 +14220,10 @@
     "country": "France",
     "city": "Nantes",
     "programs": [
-      "Mastère Spécialisé® Management de Projets de Construction - option BIM",
-      "Bachelor BTP BIM - Maquette numérique"
+      "Mastère Spécialisé® Management de Projets de Construction - option BIM"
     ],
     "programLinks": [
-      "https://nantes.cesi.fr/formation-alternance-btp-genie-civil/",
-      "https://www.cesi.fr/formation/bachelor-grade-de-licence-maquette-numerique-pour-le-btp-par-lapprentissage-2519036/"
+      "https://nantes.cesi.fr/formation-alternance-btp-genie-civil/"
     ],
     "accreditation": [
       "CTI",
@@ -14250,7 +14259,7 @@
     "lat": 47.28035,
     "lon": -1.51666,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-07",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -15070,21 +15079,17 @@
     "graduatesEstimated": true
   },
   {
-    "name": "Université Gustave Eiffel (includes EIVP, ESIEE Paris, ENSG, ENSA Paris-Est)",
+    "name": "Université Gustave Eiffel",
     "country": "France",
     "city": "Marne-la-Vallée (Paris-Est)",
     "programs": [
       "Licence Professionnelle Projeteur.euse BIM - Corps d'État Techniques",
-      "EIVP - Diplôme d'Ingénieur Génie Urbain",
-      "Mastère Spécialisé URBANTIC (BIM and ICT in urban management)",
       "Master Génie Urbain - IMOAU",
       "Master Ingénierie de Projet en Génie Civil (IPGC)",
       "PhD in Civil Engineering / Geomatics / Urban Engineering"
     ],
     "programLinks": [
       "https://formations.univ-gustave-eiffel.fr/licence-professionnelle/detail/projeteurteuse-bim-corps-detat-techniques-40",
-      "https://www.eivp-paris.fr/formations/ingenieur-e-en-genie-urbain",
-      "https://www.eivp-paris.fr/formations/masteres-specialises/urbantic",
       "https://genie-urbain.univ-gustave-eiffel.fr/formations/master-2-ingenierie-de-la-maitrise-doeuvre-architecturale-et-urbaine",
       "https://formations.univ-gustave-eiffel.fr/master/detail/genie-civil-gc-295",
       "https://www.univ-gustave-eiffel.fr/en/research/phds-and-hdr-accreditation-to-direct-research"
@@ -15099,21 +15104,23 @@
     "graduatesPerYear": "200-300",
     "topics": [
       "BIM",
+      "BIM Software",
       "Digital Construction",
+      "Collaborative Workflows",
+      "GIS & BIM Integration",
       "Infrastructure Engineering",
-      "Smart Cities & Buildings",
-      "Data Management",
-      "GIS & BIM Integration"
+      "Civil Engineering"
     ],
     "computingTopics": [
       "BIM",
+      "BIM Software",
       "Digital Construction",
-      "Smart Cities & Buildings",
-      "Data Management",
+      "Collaborative Workflows",
       "GIS & BIM Integration"
     ],
     "domains": [
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Civil Engineering"
     ],
     "verificationLevel": 2,
     "website": "https://www.univ-gustave-eiffel.fr/",
@@ -15126,18 +15133,14 @@
     "graduatesEstimated": true
   },
   {
-    "name": "École Centrale de Lyon (includes ENISE Saint-Étienne)",
+    "name": "École Centrale de Lyon — Campus Saint-Étienne (ENISE)",
     "country": "France",
-    "city": "Lyon (Écully) & Saint-Étienne",
+    "city": "Saint-Étienne",
     "programs": [
-      "Diplôme d'Ingénieur Génie Civil",
-      "M2 Civil Engineering - Materials and Structures for Sustainable Construction",
-      "PhD Engineering Sciences"
+      "Diplôme d'Ingénieur Génie Civil"
     ],
     "programLinks": [
-      "https://www.enise.fr/formations/formations-ingenieurs/ingenieur-genie-civil",
-      "https://www.ec-lyon.fr/en/academics/master-2-civil-engineering",
-      "https://www.ec-lyon.fr/en/academics/undergraduate-doctorate/doctorate"
+      "https://www.enise.fr/formations/formations-ingenieurs/ingenieur-genie-civil"
     ],
     "accreditation": [
       "CTI",
@@ -15150,29 +15153,33 @@
     "graduatesPerYear": "100-150",
     "topics": [
       "BIM",
-      "Digital Construction",
+      "BIM Software",
       "Sustainability",
       "Timber Construction",
-      "VR/AR"
+      "Civil Engineering"
     ],
     "computingTopics": [
       "BIM",
-      "Digital Construction",
-      "VR/AR"
+      "BIM Software"
     ],
     "domains": [
       "Sustainability",
-      "Timber Construction"
+      "Timber Construction",
+      "Civil Engineering"
     ],
     "verificationLevel": 2,
-    "website": "https://www.ec-lyon.fr/",
-    "lat": 45.78336,
-    "lon": 4.76877,
-    "geoSource": "manual:campus",
+    "website": "https://www.enise.fr/",
+    "lat": 45.4301732,
+    "lon": 4.4210978,
+    "geoSource": "nominatim:address",
     "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR",
-    "graduatesEstimated": true
+    "graduatesEstimated": true,
+    "aliases": [
+      "Centrale Lyon ENISE",
+      "ENISE"
+    ]
   },
   {
     "name": "École Centrale de Lille",
@@ -17154,44 +17161,6 @@
     "region": "Europe",
     "costCurrency": "BAM",
     "graduatesEstimated": true
-  },
-  {
-    "name": "University of Banja Luka (AGGF)",
-    "country": "Bosnia and Herzegovina",
-    "city": "Banja Luka",
-    "programs": [
-      "MSc Architecture and Urbanism"
-    ],
-    "programLinks": [
-      "https://aggf.unibl.org/en/studies/master-studies/architecture-and-urbanism"
-    ],
-    "accreditation": [
-      "HEA-AVO Bosnia"
-    ],
-    "language": "Serbian / English",
-    "mode": "Full-time / Part-time",
-    "delivery": "Presential / Hybrid",
-    "cost": "3900 - 5900",
-    "graduatesPerYear": "30-90",
-    "graduatesEstimated": true,
-    "topics": [
-      "Parametric & Generative Design",
-      "Architecture"
-    ],
-    "computingTopics": [
-      "Parametric & Generative Design"
-    ],
-    "domains": [
-      "Architecture"
-    ],
-    "verificationLevel": 2,
-    "website": "https://aggf.unibl.org/en",
-    "lat": 44.77208,
-    "lon": 17.19177,
-    "geoSource": "nominatim:city",
-    "lastChecked": "2026-10-30",
-    "region": "Europe",
-    "costCurrency": "BAM"
   },
   {
     "name": "University of Mostar (FGAG)",
@@ -19196,7 +19165,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "0 - 2400",
+    "cost": "0 - 122381",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -19227,9 +19196,9 @@
     "lat": 39.89734,
     "lon": 32.78172,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "TRY"
   },
   {
     "name": "TED University (TEDU)",
@@ -19247,7 +19216,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "4000 - 5333",
+    "cost": "203968 - 271941",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -19266,9 +19235,9 @@
     "lat": 39.92434,
     "lon": 32.86122,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "TRY"
   },
   {
     "name": "Özyeğin University",
@@ -19949,7 +19918,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "0 - 68574",
+    "cost": "0 - 251838",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -19976,9 +19945,9 @@
     "lat": 24.52379,
     "lon": 54.43476,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "AED"
   },
   {
     "name": "Technion – Israel Institute of Technology",
@@ -20198,7 +20167,7 @@
     "language": "Azerbaijani / English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "2000",
+    "cost": "3401",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM Software",
@@ -20221,9 +20190,9 @@
     "lat": 40.47391,
     "lon": 49.72743,
     "geoSource": "manual:campus",
-    "lastChecked": "2026-10-17",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "AZN"
   },
   {
     "name": "Syrian Virtual University (SVU)",
@@ -24616,11 +24585,13 @@
       "Civil Engineering",
       "Construction Management",
       "Infrastructure Engineering",
-      "Structural Engineering"
+      "Structural Engineering",
+      "BIM Software"
     ],
     "computingTopics": [
       "CAD/CAM",
-      "3D Modeling & Scanning"
+      "3D Modeling & Scanning",
+      "BIM Software"
     ],
     "domains": [
       "Civil Engineering",
@@ -24633,7 +24604,7 @@
     "lat": 46.02643,
     "lon": -73.43647,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-23",
+    "lastChecked": "2026-12-06",
     "region": "North America",
     "costCurrency": "CAD"
   },
@@ -25921,12 +25892,14 @@
       "Civil Engineering",
       "Structural Engineering",
       "Construction Management",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "BIM"
     ],
     "computingTopics": [
       "CAD/CAM",
       "GIS & BIM Integration",
-      "3D Modeling & Scanning"
+      "3D Modeling & Scanning",
+      "BIM"
     ],
     "domains": [
       "Civil Engineering",
@@ -25939,7 +25912,7 @@
     "lat": -8.12798,
     "lon": -79.03234,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-24",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "PEN"
   },
@@ -25970,11 +25943,15 @@
       "Civil Engineering",
       "Structural Engineering",
       "Construction Management",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "BIM",
+      "Programming"
     ],
     "computingTopics": [
       "CAD/CAM",
-      "3D Modeling & Scanning"
+      "3D Modeling & Scanning",
+      "BIM",
+      "Programming"
     ],
     "domains": [
       "Civil Engineering",
@@ -25987,7 +25964,7 @@
     "lat": -12.13228,
     "lon": -76.9801,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-24",
+    "lastChecked": "2026-12-07",
     "region": "South America",
     "costCurrency": "PEN"
   },
@@ -28156,10 +28133,12 @@
     "topics": [
       "CAD/CAM",
       "Civil Engineering",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Programming"
     ],
     "computingTopics": [
-      "CAD/CAM"
+      "CAD/CAM",
+      "Programming"
     ],
     "domains": [
       "Civil Engineering",
@@ -28170,7 +28149,7 @@
     "lat": -34.6011,
     "lon": -58.3682,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-29",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "ARS"
   },
@@ -28198,10 +28177,12 @@
       "CAD/CAM",
       "Civil Engineering",
       "Infrastructure Engineering",
-      "Architecture"
+      "Architecture",
+      "Programming"
     ],
     "computingTopics": [
-      "CAD/CAM"
+      "CAD/CAM",
+      "Programming"
     ],
     "domains": [
       "Civil Engineering",
@@ -28213,7 +28194,7 @@
     "lat": -34.6534,
     "lon": -58.6198,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-29",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "ARS"
   },
@@ -28283,10 +28264,12 @@
     "topics": [
       "CAD/CAM",
       "Civil Engineering",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Programming"
     ],
     "computingTopics": [
-      "CAD/CAM"
+      "CAD/CAM",
+      "Programming"
     ],
     "domains": [
       "Civil Engineering",
@@ -28297,7 +28280,7 @@
     "lat": -24.7859,
     "lon": -65.4117,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-29",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "ARS"
   },
@@ -28322,10 +28305,12 @@
     "topics": [
       "CAD/CAM",
       "Civil Engineering",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Programming"
     ],
     "computingTopics": [
-      "CAD/CAM"
+      "CAD/CAM",
+      "Programming"
     ],
     "domains": [
       "Civil Engineering",
@@ -28336,7 +28321,7 @@
     "lat": -45.8641,
     "lon": -67.4966,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-29",
+    "lastChecked": "2026-12-06",
     "region": "South America",
     "costCurrency": "ARS"
   },
@@ -48375,7 +48360,7 @@
     "language": "Spanish",
     "mode": "Part-time",
     "delivery": "Presential",
-    "cost": "1099",
+    "cost": "6989304",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -48396,9 +48381,9 @@
     "lat": -25.3419,
     "lon": -57.5089,
     "geoSource": "manual:city",
-    "lastChecked": "2026-07-27",
+    "lastChecked": "2026-12-07",
     "region": "South America",
-    "costCurrency": "USD"
+    "costCurrency": "PYG"
   },
   {
     "language": "Spanish",
@@ -49442,54 +49427,6 @@
     ]
   },
   {
-    "language": "French",
-    "mode": "Full-time",
-    "delivery": "Presential",
-    "graduatesPerYear": "Not published",
-    "verificationLevel": 2,
-    "lastChecked": "2026-07-28",
-    "region": "South America",
-    "costCurrency": "EUR",
-    "name": "Université de Guyane — Kourou",
-    "country": "French Guiana",
-    "city": "Kourou",
-    "programs": [
-      "BUT Génie Civil et Construction Durable"
-    ],
-    "programLinks": [
-      "https://www.univ-guyane.fr/en/choisir-sa-formation/iut/but-genie-civil-et-construction-durable/"
-    ],
-    "accreditation": [
-      "HCÉRES"
-    ],
-    "cost": "0",
-    "topics": [
-      "CAD/CAM",
-      "Civil Engineering",
-      "Structural Engineering",
-      "Infrastructure Engineering",
-      "Construction Engineering",
-      "Sustainability"
-    ],
-    "computingTopics": [
-      "CAD/CAM"
-    ],
-    "domains": [
-      "Civil Engineering",
-      "Structural Engineering",
-      "Infrastructure Engineering",
-      "Construction Engineering",
-      "Sustainability"
-    ],
-    "website": "https://www.univ-guyane.fr/",
-    "lat": 5.1553,
-    "lon": -52.6497,
-    "geoSource": "manual:campus",
-    "aliases": [
-      "Université de Guyane — IUT de Kourou"
-    ]
-  },
-  {
     "language": "Spanish",
     "mode": "Full-time",
     "delivery": "Presential",
@@ -49541,9 +49478,9 @@
     "mode": "Full-time",
     "delivery": "Presential",
     "graduatesPerYear": "Not published",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-07",
     "region": "South America",
-    "costCurrency": "USD",
+    "costCurrency": "VES",
     "name": "Universidad Católica Andrés Bello (UCAB)",
     "country": "Venezuela",
     "city": "Caracas",
@@ -49558,7 +49495,7 @@
     "accreditation": [
       "CNU"
     ],
-    "cost": "5700 - 7800",
+    "cost": "5337205 - 7303544",
     "verificationLevel": 2,
     "topics": [
       "CAD/CAM",
@@ -49733,13 +49670,13 @@
     "mode": "Full-time",
     "delivery": "Presential",
     "graduatesPerYear": "Not published",
-    "cost": "3500 - 5000",
+    "cost": "3277231 - 4681759",
     "accreditation": [
       "CNU"
     ],
-    "lastChecked": "2026-10-30",
+    "lastChecked": "2026-12-07",
     "region": "South America",
-    "costCurrency": "USD",
+    "costCurrency": "VES",
     "name": "Universidad Metropolitana (UNIMET)",
     "country": "Venezuela",
     "city": "Caracas",
@@ -49780,13 +49717,13 @@
     "mode": "Full-time",
     "delivery": "Presential",
     "graduatesPerYear": "Not published",
-    "cost": "1000 - 2500",
+    "cost": "936352 - 2340880",
     "accreditation": [
       "CNU"
     ],
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-07",
     "region": "South America",
-    "costCurrency": "USD",
+    "costCurrency": "VES",
     "name": "Universidad José María Vargas (UJMV)",
     "country": "Venezuela",
     "city": "Caracas",
@@ -52161,7 +52098,7 @@
     "language": "Spanish",
     "mode": "Part-time",
     "delivery": "Online",
-    "cost": "5250",
+    "cost": "103770",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -52190,9 +52127,9 @@
     "lat": 19.84368,
     "lon": -90.53675,
     "geoSource": "manual:city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-07",
     "region": "Central America",
-    "costCurrency": "USD"
+    "costCurrency": "MXN"
   },
   {
     "name": "Universidad Anáhuac México",
@@ -53981,7 +53918,7 @@
     "language": "Azerbaijani / English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "5000",
+    "cost": "8503",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -54002,9 +53939,9 @@
     "lat": 40.4082,
     "lon": 49.9372,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-10-30",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "AZN"
   },
   {
     "name": "Notre Dame University–Louaize (NDU)",
@@ -54849,7 +54786,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "0 - 6025",
+    "cost": "0 - 22594",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -54882,9 +54819,9 @@
     "lat": 26.3057,
     "lon": 50.1513,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "USD"
+    "costCurrency": "SAR"
   },
   {
     "name": "Imam Abdulrahman Bin Faisal University (IAU)",
@@ -55383,7 +55320,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "13000 - 31000",
+    "cost": "6346 - 15133",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -55414,9 +55351,9 @@
     "lat": 26.1021,
     "lon": 50.551,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-11-02",
+    "lastChecked": "2026-12-07",
     "region": "Western Asia",
-    "costCurrency": "GBP"
+    "costCurrency": "BHD"
   },
   {
     "name": "American University of the Middle East (AUM)",
@@ -55886,7 +55823,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "3500 - 4750",
+    "cost": "178472 - 242212",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -55907,9 +55844,9 @@
     "lat": 40.9938,
     "lon": 28.7,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-11-03",
+    "lastChecked": "2026-12-07",
     "region": "Europe",
-    "costCurrency": "USD"
+    "costCurrency": "TRY"
   },
   {
     "name": "Nazarbayev University (NU)",
@@ -55927,7 +55864,7 @@
     "language": "English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "0 - 27000",
+    "cost": "0 - 12363659",
     "graduatesPerYear": "Not published",
     "topics": [
       "BIM",
@@ -55948,9 +55885,9 @@
     "lat": 51.0921,
     "lon": 71.3976,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-07",
     "region": "Central Asia",
-    "costCurrency": "USD"
+    "costCurrency": "KZT"
   },
   {
     "name": "Satbayev University (KazNRTU)",
@@ -56427,12 +56364,14 @@
       "AI & Machine Learning",
       "3D Modeling & Scanning",
       "CAD/CAM",
-      "Civil Engineering"
+      "Civil Engineering",
+      "BIM"
     ],
     "computingTopics": [
       "AI & Machine Learning",
       "3D Modeling & Scanning",
-      "CAD/CAM"
+      "CAD/CAM",
+      "BIM"
     ],
     "domains": [
       "Civil Engineering"
@@ -56442,7 +56381,7 @@
     "lat": 50.0549,
     "lon": 72.9646,
     "geoSource": "manual:city",
-    "lastChecked": "2026-11-03",
+    "lastChecked": "2026-12-06",
     "region": "Central Asia",
     "costCurrency": "KZT"
   },
@@ -62630,7 +62569,7 @@
     "programs": [
       "MBA in Advanced Construction Management",
       "M.Tech in Infrastructure Project Management",
-      "PhD"
+      "Ph.D. in Construction Management"
     ],
     "programLinks": [
       "https://www.nicmar.ac.in/pune/program-acm",
@@ -62676,7 +62615,7 @@
     "lat": 18.5741,
     "lon": 73.767,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-11-06",
+    "lastChecked": "2026-12-07",
     "region": "Southern Asia",
     "costCurrency": "INR",
     "aliases": [
@@ -67205,9 +67144,9 @@
       "Project Management"
     ],
     "website": "https://www.mahindrauniversity.edu.in",
-    "lat": 17.5608865,
-    "lon": 78.436151,
-    "geoSource": "nominatim:postcode",
+    "lat": 17.5684696,
+    "lon": 78.4362807,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-13",
     "computingTopics": [
       "BIM",
@@ -67249,9 +67188,9 @@
       "Architecture"
     ],
     "website": "https://www.ifheindia.org",
-    "lat": 17.4406443,
-    "lon": 78.1438559,
-    "geoSource": "nominatim:mandal",
+    "lat": 17.4222091,
+    "lon": 78.2182195,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-13",
     "computingTopics": [
       "BIM",
@@ -67330,9 +67269,9 @@
       "Architecture"
     ],
     "website": "https://christuniversity.in",
-    "lat": 12.9176571,
-    "lon": 77.4837568,
-    "geoSource": "nominatim:locality",
+    "lat": 12.8607431,
+    "lon": 77.4392089,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-13",
     "computingTopics": [
       "BIM",
@@ -67371,9 +67310,9 @@
       "Construction Management"
     ],
     "website": "https://nitte.edu.in",
-    "lat": 13.185024,
-    "lon": 74.943668,
-    "geoSource": "nominatim:locality",
+    "lat": 13.1825118,
+    "lon": 74.9343239,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-13",
     "computingTopics": [
       "BIM",
@@ -67410,9 +67349,9 @@
       "Construction Management"
     ],
     "website": "https://presidencyuniversity.in",
-    "lat": 13.1691299,
-    "lon": 77.5599986,
-    "geoSource": "nominatim:locality",
+    "lat": 13.1693192,
+    "lon": 77.5347979,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-13",
     "computingTopics": [
       "BIM",
@@ -67853,9 +67792,9 @@
       "Architecture"
     ],
     "website": "https://mohali.amity.edu",
-    "lat": 30.6659824,
-    "lon": 76.7396095,
-    "geoSource": "nominatim:locality",
+    "lat": 30.6444106,
+    "lon": 76.7420768,
+    "geoSource": "photon:locality",
     "lastChecked": "2026-11-14",
     "computingTopics": [
       "BIM",
@@ -68277,9 +68216,9 @@
       "Procurement & Contracts"
     ],
     "website": "https://kdu.ac.lk",
-    "lat": 6.3676125,
-    "lon": 80.9732806,
-    "geoSource": "nominatim:locality",
+    "lat": 6.3553114,
+    "lon": 81.0050796,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -68667,9 +68606,9 @@
       "Project Management"
     ],
     "website": "https://cst.edu.bt",
-    "lat": 26.8504529,
-    "lon": 89.3889819,
-    "geoSource": "nominatim:locality",
+    "lat": 26.8507334,
+    "lon": 89.3938581,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -68946,9 +68885,9 @@
       "Civil Engineering"
     ],
     "website": "https://gvpce.ac.in",
-    "lat": 17.8102465,
-    "lon": 83.3540167,
-    "geoSource": "nominatim:locality",
+    "lat": 17.8202385,
+    "lon": 83.3438749,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -68981,15 +68920,19 @@
     "cost": "105000",
     "topics": [
       "BIM",
-      "Civil Engineering"
+      "Civil Engineering",
+      "Programming",
+      "GIS & BIM Integration"
     ],
     "website": "https://www.vaagdevi.edu.in",
     "lat": 17.9820644,
     "lon": 79.5970954,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-11-16",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "Programming",
+      "GIS & BIM Integration"
     ],
     "domains": [
       "Civil Engineering"
@@ -69057,15 +69000,17 @@
     "cost": "9000 - 14000",
     "topics": [
       "BIM",
-      "Civil Engineering"
+      "Civil Engineering",
+      "CAD/CAM"
     ],
     "website": "https://www.gcesalem.edu.in",
-    "lat": 11.7200276,
-    "lon": 78.092039,
-    "geoSource": "nominatim:locality",
-    "lastChecked": "2026-11-16",
+    "lat": 11.7128537,
+    "lon": 78.0877084,
+    "geoSource": "photon:name",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "CAD/CAM"
     ],
     "domains": [
       "Civil Engineering"
@@ -69094,15 +69039,21 @@
     "cost": "215976 - 309200",
     "topics": [
       "BIM",
-      "Architecture"
+      "Architecture",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "CAD/CAM"
     ],
     "website": "https://www.dituniversity.edu.in",
     "lat": 30.3983396,
     "lon": 78.0753455,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-11-16",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "CAD/CAM"
     ],
     "domains": [
       "Architecture"
@@ -69209,15 +69160,19 @@
     "cost": "20610 - 350000",
     "topics": [
       "BIM",
-      "Civil Engineering"
+      "Civil Engineering",
+      "CAD/CAM",
+      "GIS & BIM Integration"
     ],
     "website": "https://www.mcehassan.ac.in",
     "lat": 13.0238143,
     "lon": 76.1037125,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-11-16",
+    "lastChecked": "2026-12-06",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "CAD/CAM",
+      "GIS & BIM Integration"
     ],
     "domains": [
       "Civil Engineering"
@@ -69289,9 +69244,9 @@
       "Architecture"
     ],
     "website": "https://www.duet.ac.bd",
-    "lat": 24.0184821,
-    "lon": 90.4172731,
-    "geoSource": "nominatim:landmark",
+    "lat": 24.0176242,
+    "lon": 90.4186385,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -69596,9 +69551,9 @@
       "Architecture"
     ],
     "website": "https://www.bu.ac.th",
-    "lat": 14.0383459,
-    "lon": 100.6204276,
-    "geoSource": "nominatim:locality",
+    "lat": 14.0391852,
+    "lon": 100.6058193,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -69804,9 +69759,9 @@
       "Architecture"
     ],
     "website": "https://camtech.edu.kh",
-    "lat": 11.5554975,
-    "lon": 104.8866484,
-    "geoSource": "nominatim:district",
+    "lat": 11.6115804,
+    "lon": 104.9250239,
+    "geoSource": "photon:locality",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -69845,9 +69800,9 @@
       "Architecture"
     ],
     "website": "https://www.paragoniu.edu.kh",
-    "lat": 11.5844,
-    "lon": 104.90385,
-    "geoSource": "nominatim:district",
+    "lat": 11.5829142,
+    "lon": 104.898051,
+    "geoSource": "photon:street",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -69885,9 +69840,9 @@
       "Architecture"
     ],
     "website": "https://www.kit.edu.kh",
-    "lat": 11.3068542,
-    "lon": 104.0527431,
-    "geoSource": "nominatim:landmark",
+    "lat": 11.314714,
+    "lon": 104.0644753,
+    "geoSource": "photon:locality",
     "lastChecked": "2026-11-16",
     "computingTopics": [
       "BIM",
@@ -70545,9 +70500,9 @@
       "Architecture"
     ],
     "website": "https://www.tarc.edu.my",
-    "lat": 3.214887,
-    "lon": 101.7285854,
-    "geoSource": "nominatim:landmark",
+    "lat": 3.215865,
+    "lon": 101.7304889,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "computingTopics": [
       "BIM",
@@ -71354,9 +71309,9 @@
       "https://ips.umpsa.edu.my/index.php/en/ips-offer/admission-information/doctor-of-philosophy"
     ],
     "website": "https://www.umpsa.edu.my",
-    "lat": 3.7072428,
-    "lon": 103.0965017,
-    "geoSource": "nominatim:locality",
+    "lat": 3.7223585,
+    "lon": 103.122908,
+    "geoSource": "photon:name",
     "cost": "4867 - 11192",
     "lastChecked": "2026-11-17",
     "topics": [
@@ -71444,15 +71399,17 @@
       "BIM",
       "Prefabrication & Modular Construction",
       "Construction Management",
-      "Project Management"
+      "Project Management",
+      "CAD/CAM"
     ],
     "website": "https://www.usm.my",
     "lat": 5.3574323,
     "lon": 100.3035504,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-07",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "CAD/CAM"
     ],
     "domains": [
       "Prefabrication & Modular Construction",
@@ -73492,9 +73449,9 @@
     ],
     "cost": "0 - 210000",
     "website": "https://www.bulsu.edu.ph",
-    "lat": 14.8549576,
-    "lon": 120.8134269,
-    "geoSource": "nominatim:locality",
+    "lat": 14.8581299,
+    "lon": 120.8142423,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "topics": [
       "BIM",
@@ -73921,9 +73878,9 @@
     ],
     "cost": "0 - 210000",
     "website": "https://www.ssu.edu.ph",
-    "lat": 11.7753356,
-    "lon": 124.8831147,
-    "geoSource": "nominatim:locality",
+    "lat": 11.7711395,
+    "lon": 124.8858503,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "topics": [
       "BIM",
@@ -74077,9 +74034,9 @@
     ],
     "cost": "158712",
     "website": "https://smu.edu.ph",
-    "lat": 16.4829252,
-    "lon": 121.1505219,
-    "geoSource": "nominatim:locality",
+    "lat": 16.4830701,
+    "lon": 121.1551801,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "topics": [
       "BIM",
@@ -75210,15 +75167,17 @@
     "topics": [
       "BIM",
       "Construction Management",
-      "Civil Engineering"
+      "Civil Engineering",
+      "GIS & BIM Integration"
     ],
     "website": "https://www.itn.ac.id",
     "lat": -7.9583801,
     "lon": 112.6123297,
     "geoSource": "nominatim:name",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-07",
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "GIS & BIM Integration"
     ],
     "domains": [
       "Construction Management",
@@ -76087,9 +76046,9 @@
       "Architecture"
     ],
     "website": "https://www.neec.ac.jp",
-    "lat": 35.5657823,
-    "lon": 139.7152604,
-    "geoSource": "nominatim:locality",
+    "lat": 35.5645308,
+    "lon": 139.7154622,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "computingTopics": [
       "BIM",
@@ -77588,9 +77547,9 @@
       "Architecture"
     ],
     "website": "https://www.unibe.edu.do",
-    "lat": 18.4684193,
-    "lon": -69.9055901,
-    "geoSource": "nominatim:locality",
+    "lat": 18.4748752,
+    "lon": -69.9095175,
+    "geoSource": "photon:name",
     "lastChecked": "2026-12-06",
     "computingTopics": [
       "BIM",
@@ -78945,9 +78904,9 @@
       "Construction Management"
     ],
     "website": "https://www.cqcst.edu.cn",
-    "lat": 29.29285,
-    "lon": 105.870081,
-    "geoSource": "nominatim:district",
+    "lat": 29.3960365,
+    "lon": 105.8844049,
+    "geoSource": "photon:name",
     "computingTopics": [
       "BIM",
       "BIM Software",
@@ -80449,9 +80408,9 @@
       "Civil Engineering"
     ],
     "website": "https://www.zuwe.edu.cn",
-    "lat": 30.3131979,
-    "lon": 120.3664731,
-    "geoSource": "nominatim",
+    "lat": 30.3152293,
+    "lon": 120.3681968,
+    "geoSource": "photon:name",
     "lastChecked": "2026-11-17",
     "computingTopics": [
       "BIM",
@@ -89401,8 +89360,8 @@
     "graduatesPerYear": "Not published",
     "verificationLevel": 2,
     "region": "Northern Africa",
-    "costCurrency": "USD",
-    "cost": "11320 - 22050",
+    "costCurrency": "EGP",
+    "cost": "610402 - 1188991",
     "name": "The American University in Cairo (AUC)",
     "city": "New Cairo",
     "programs": [
@@ -89421,7 +89380,7 @@
     "lat": 30.0199,
     "lon": 31.4998,
     "geoSource": "manual:city",
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-07",
     "topics": [
       "BIM",
       "BIM Software",
@@ -89662,10 +89621,12 @@
     "topics": [
       "BIM",
       "Construction Management",
-      "Civil Engineering"
+      "Civil Engineering",
+      "AI & Machine Learning"
     ],
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "AI & Machine Learning"
     ],
     "domains": [
       "Construction Management",
@@ -91484,13 +91445,15 @@
     "lat": 6.673,
     "lon": -1.565,
     "geoSource": "manual:city",
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-07",
     "topics": [
       "BIM",
-      "Construction Management"
+      "Construction Management",
+      "Digital Construction"
     ],
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "Digital Construction"
     ],
     "domains": [
       "Construction Management"
@@ -91551,7 +91514,7 @@
     "name": "Conservatoire national des arts et métiers (Cnam) — Côte d'Ivoire",
     "city": "Abidjan",
     "programs": [
-      "Diplôme d'ingénieur Spécialité Bâtiment et travaux publics (cours du soir, en partenariat avec l'INP-HB)"
+      "Diplôme d'ingénieur Spécialité Bâtiment et travaux publics"
     ],
     "programLinks": [
       "https://btp.cnam.fr/btp/maquette-cyc8301a-ingenieur-btp-2019-1078502.kjsp"
@@ -91626,7 +91589,10 @@
   {
     "country": "South Africa",
     "accreditation": [
-      "-"
+      "SACPCMP",
+      "RICS",
+      "SACQSP",
+      "PMI"
     ],
     "language": "English",
     "mode": "Full-time",
@@ -91670,37 +91636,45 @@
       "-"
     ],
     "language": "English",
-    "mode": "Part-time",
+    "mode": "Full-time / Part-time",
     "delivery": "Presential",
     "graduatesPerYear": "Not published",
     "verificationLevel": 2,
     "region": "Eastern Africa",
     "costCurrency": "MUR",
-    "cost": "25000",
+    "cost": "0 - 281460",
     "name": "University of Mauritius (UoM)",
     "city": "Réduit",
     "programs": [
+      "BEng (Hons) Civil Engineering",
       "MQA Approved Short Course: Revit Architecture"
     ],
     "programLinks": [
+      "https://www.uom.ac.mu/FOe/index.php/departments/department-of-civil-engineering",
       "https://www.uom.ac.mu/index.php/news/53-short-courses/645-short-course-revit-architecturemay26"
     ],
     "website": "https://www.uom.ac.mu",
-    "lat": -20.235,
-    "lon": 57.497,
-    "geoSource": "manual:city",
-    "lastChecked": "2026-12-06",
+    "lat": -20.2345142,
+    "lon": 57.4976573,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-08",
     "topics": [
       "BIM",
       "BIM Software",
-      "Architecture"
+      "Programming",
+      "Digital Design",
+      "Architecture",
+      "Civil Engineering"
     ],
     "computingTopics": [
       "BIM",
-      "BIM Software"
+      "BIM Software",
+      "Programming",
+      "Digital Design"
     ],
     "domains": [
-      "Architecture"
+      "Architecture",
+      "Civil Engineering"
     ]
   },
   {
@@ -91846,23 +91820,27 @@
     "name": "Universidad Autónoma de Nuevo León (UANL)",
     "city": "San Nicolás de los Garza",
     "programs": [
-      "Curso Metodología BIM"
+      "Curso Metodología BIM",
+      "Curso Autodesk Civil 3D Básico-Intermedio"
     ],
     "programLinks": [
+      "https://www.uanl.mx/programas-de-formacion-permanente/",
       "https://www.uanl.mx/programas-de-formacion-permanente/"
     ],
     "website": "https://www.uanl.mx",
     "lat": 25.726,
     "lon": -100.312,
     "geoSource": "manual:city",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-07",
     "topics": [
       "BIM",
       "Construction Management",
-      "Civil Engineering"
+      "Civil Engineering",
+      "CAD/CAM"
     ],
     "computingTopics": [
-      "BIM"
+      "BIM",
+      "CAD/CAM"
     ],
     "domains": [
       "Construction Management",
@@ -92120,7 +92098,7 @@
     "lastChecked": "2026-12-06",
     "region": "Oceania",
     "costCurrency": "AUD",
-    "name": "Adelaide University (formerly the University of Adelaide and the University of South Australia)",
+    "name": "Adelaide University",
     "city": "Adelaide",
     "programs": [
       "Bachelor of Engineering (Honours) (Civil)",
@@ -92176,7 +92154,11 @@
     "lat": -34.921,
     "lon": 138.6042,
     "geoSource": "manual:campus",
-    "website": "https://adelaide.edu.au/"
+    "website": "https://adelaide.edu.au/",
+    "aliases": [
+      "The University of Adelaide",
+      "University of South Australia"
+    ]
   },
   {
     "name": "Universidad de Costa Rica (UCR)",
@@ -92525,5 +92507,908 @@
     "lastChecked": "2026-12-06",
     "region": "Europe",
     "costCurrency": "EUR"
+  },
+  {
+    "name": "École des Ingénieurs de la Ville de Paris (EIVP)",
+    "country": "France",
+    "city": "Paris",
+    "programs": [
+      "Diplôme d'Ingénieur en Génie Urbain",
+      "Mastère Spécialisé URBANTIC"
+    ],
+    "programLinks": [
+      "https://www.eivp-paris.fr/formations/ingenieur-e-en-genie-urbain",
+      "https://www.eivp-paris.fr/formations/masteres-specialises/urbantic"
+    ],
+    "accreditation": [
+      "CTI",
+      "EUR-ACE"
+    ],
+    "language": "French",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "2265 - 9950",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "Data Management",
+      "Smart Cities & Buildings",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Data Management",
+      "Smart Cities & Buildings"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.eivp-paris.fr/",
+    "lat": 48.874012,
+    "lon": 2.3821058,
+    "geoSource": "nominatim:address",
+    "lastChecked": "2026-12-06",
+    "region": "Europe",
+    "costCurrency": "EUR"
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "lastChecked": "2026-12-07",
+    "name": "University of Cape Town (UCT)",
+    "city": "Cape Town",
+    "lat": -33.9567558,
+    "lon": 18.4675777,
+    "geoSource": "nominatim:name",
+    "website": "https://www.uct.ac.za",
+    "programs": [
+      "Bachelor of Architectural Studies",
+      "PhD in Construction Economics and Management",
+      "Master of Structural Engineering and Materials",
+      "Master of Science in Engineering specialising in Structural Engineering"
+    ],
+    "programLinks": [
+      "https://ebe.uct.ac.za/school-apg/undergraduate-admission",
+      "https://ebe.uct.ac.za/department-cons/postgraduate/research-based-degrees",
+      "https://ebe.uct.ac.za/department-civil-engineering/structural-engineering-and-materials-msem",
+      "https://ebe.uct.ac.za/department-civil-engineering/structural-engineering-and-materials-msem"
+    ],
+    "cost": "28480 - 101730",
+    "topics": [
+      "CAD/CAM",
+      "3D Modeling & Scanning",
+      "Energy Performance",
+      "BIM",
+      "Digital Construction",
+      "Digital Twins",
+      "Architecture",
+      "Construction Management",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "computingTopics": [
+      "CAD/CAM",
+      "3D Modeling & Scanning",
+      "Energy Performance",
+      "BIM",
+      "Digital Construction",
+      "Digital Twins"
+    ],
+    "domains": [
+      "Architecture",
+      "Construction Management",
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English / Afrikaans",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "lastChecked": "2026-12-07",
+    "name": "Stellenbosch University (SU)",
+    "city": "Stellenbosch",
+    "lat": -33.9326212,
+    "lon": 18.8650551,
+    "geoSource": "nominatim:name",
+    "website": "https://www.su.ac.za",
+    "programs": [
+      "Master of Engineering in Civil Engineering: Focal Area in Structural Engineering",
+      "Doctor of Philosophy in Engineering (Civil Engineering)"
+    ],
+    "programLinks": [
+      "https://www.su.ac.za/en/programme/node/25804",
+      "https://www.su.ac.za/en/faculties/engineering/departments/civil-engineering/postgraduate/prospective-postgraduates"
+    ],
+    "cost": "35085 - 38362",
+    "topics": [
+      "Digital Fabrication",
+      "Digital Construction",
+      "Digital Twins",
+      "Programming",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "computingTopics": [
+      "Digital Fabrication",
+      "Digital Construction",
+      "Digital Twins",
+      "Programming"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "SACPCMP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "lastChecked": "2026-12-07",
+    "name": "Durban University of Technology (DUT)",
+    "city": "Durban",
+    "lat": -29.8610191,
+    "lon": 31.0106359,
+    "geoSource": "nominatim:name",
+    "website": "https://www.dut.ac.za",
+    "programs": [
+      "Bachelor of the Built Environment Honours in Construction Management",
+      "Master of the Built Environment",
+      "Doctor of Philosophy in the Built Environment"
+    ],
+    "programLinks": [
+      "https://faculty.dut.ac.za/engineering-and-the-built-environment/department-of-construction-management-and-quantity-surveying/bachelor-of-the-built-environment-honours-in-construction-management",
+      "https://faculty.dut.ac.za/engineering-and-the-built-environment/department-of-construction-management-and-quantity-surveying/master-of-the-built-environment-2",
+      "https://faculty.dut.ac.za/engineering-and-the-built-environment/department-of-construction-management-and-quantity-surveying/doctor-of-philosophy-in-the-built-enviornment"
+    ],
+    "cost": "21260 - 66450",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "ECSA",
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "cost": "26475 - 92000",
+    "name": "University of Pretoria (UP)",
+    "city": "Pretoria",
+    "programs": [
+      "BEng in Civil Engineering",
+      "BSc in Architecture",
+      "PhD specialising in Quantity Surveying"
+    ],
+    "programLinks": [
+      "https://www.up.ac.za/programmes/undergraduate/beng-civil-engineering-4-year-programme/2026",
+      "https://www.up.ac.za/yearbooks/2026/EBIT-faculty/UD-programmes/view/12132031",
+      "https://www.up.ac.za/programmes/postgraduate/phd-specialising-quantity-surveying/2027"
+    ],
+    "website": "https://www.up.ac.za",
+    "lat": -25.7543354,
+    "lon": 28.2308578,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-07",
+    "topics": [
+      "Programming",
+      "CAD/CAM",
+      "IoT",
+      "Data Management",
+      "3D Modeling & Scanning",
+      "BIM",
+      "AI & Machine Learning",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "Programming",
+      "CAD/CAM",
+      "IoT",
+      "Data Management",
+      "3D Modeling & Scanning",
+      "BIM",
+      "AI & Machine Learning"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering",
+      "Architecture"
+    ]
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "cost": "26000 - 35000",
+    "name": "Nelson Mandela University",
+    "city": "Gqeberha",
+    "programs": [
+      "Doctor of Architecture in Construction Management"
+    ],
+    "programLinks": [
+      "https://construction.mandela.ac.za/Qualifications-offered"
+    ],
+    "website": "https://www.mandela.ac.za",
+    "lat": -34.0015865,
+    "lon": 25.6725405,
+    "geoSource": "nominatim:name",
+    "lastChecked": "2026-12-07",
+    "topics": [
+      "BIM",
+      "Collaborative Workflows",
+      "Construction Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "country": "South Africa",
+    "accreditation": [
+      "SACAP",
+      "Canberra Accord"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "region": "Southern Africa",
+    "costCurrency": "ZAR",
+    "cost": "8500 - 32500",
+    "name": "Tshwane University of Technology (TUT)",
+    "city": "Pretoria",
+    "programs": [
+      "Bachelor of Architecture",
+      "Master of Architecture",
+      "Master of Architecture in Architectural Technology"
+    ],
+    "programLinks": [
+      "https://www.tut.ac.za/engineering/architecture-and-industrial-design/",
+      "https://www.tut.ac.za/engineering/architecture-and-industrial-design/",
+      "https://www.tut.ac.za/engineering/architecture-and-industrial-design/"
+    ],
+    "website": "https://www.tut.ac.za",
+    "lat": -25.7385533,
+    "lon": 28.1626574,
+    "geoSource": "nominatim:road",
+    "lastChecked": "2026-12-07",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "VR/AR",
+      "Energy Performance",
+      "Parametric & Generative Design",
+      "AI & Machine Learning",
+      "Digital Fabrication",
+      "Smart Cities & Buildings",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "VR/AR",
+      "Energy Performance",
+      "Parametric & Generative Design",
+      "AI & Machine Learning",
+      "Digital Fabrication",
+      "Smart Cities & Buildings"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "name": "Trident Engineering Institute",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "programs": [
+      "Professional Diploma in Advanced BIM Strategies and Facility Management",
+      "Professional Diploma in BIM Management and Facility Systems Engineering",
+      "Professional Diploma in BIM Architecture and Facility Management"
+    ],
+    "programLinks": [
+      "https://www.trident.education/shop/advanced-bim-strategies-facility-management-1300",
+      "https://www.trident.education/shop/bim-management-facility-systems-engineering-1301",
+      "https://www.trident.education/shop/bim-architecture-facility-management-1302"
+    ],
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "mode": "Part-time",
+    "delivery": "Online",
+    "cost": "95000 - 123500",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Digital Fabrication",
+      "Data Management",
+      "Facility & Asset Management"
+    ],
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Digital Fabrication",
+      "Data Management"
+    ],
+    "domains": [
+      "Facility & Asset Management"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.trident.education",
+    "lat": -33.9070168,
+    "lon": 18.4186999,
+    "geoSource": "nominatim:road",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "name": "Inscape Education Group — Pretoria",
+    "country": "South Africa",
+    "city": "Pretoria",
+    "programs": [
+      "Higher Certificate in Architectural Technology",
+      "Higher Certificate in Architectural Technology (Distance)"
+    ],
+    "programLinks": [
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology/",
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology-distance/"
+    ],
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential / Online",
+    "cost": "48500 - 65000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM Software",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM Software",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.inscape.ac",
+    "lat": -25.7914299,
+    "lon": 28.277253,
+    "geoSource": "institution:official",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "name": "Inscape Education Group — Midrand",
+    "country": "South Africa",
+    "city": "Midrand",
+    "programs": [
+      "Higher Certificate in Architectural Technology"
+    ],
+    "programLinks": [
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology/"
+    ],
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "65000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM Software",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM Software",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.inscape.ac",
+    "lat": -25.992218,
+    "lon": 28.119422,
+    "geoSource": "institution:official",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "name": "Inscape Education Group — Stellenbosch",
+    "country": "South Africa",
+    "city": "Stellenbosch",
+    "programs": [
+      "Higher Certificate in Architectural Technology"
+    ],
+    "programLinks": [
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology/"
+    ],
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "65000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM Software",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM Software",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.inscape.ac",
+    "lat": -33.940471,
+    "lon": 18.847011,
+    "geoSource": "institution:official",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "name": "Inscape Education Group — Cape Town",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "programs": [
+      "Higher Certificate in Architectural Technology"
+    ],
+    "programLinks": [
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology/"
+    ],
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "65000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM Software",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM Software",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.inscape.ac",
+    "lat": -33.9161933,
+    "lon": 18.4181918,
+    "geoSource": "nominatim:address",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "name": "Inscape Education Group — Umhlanga",
+    "country": "South Africa",
+    "city": "Umhlanga",
+    "programs": [
+      "Higher Certificate in Architectural Technology"
+    ],
+    "programLinks": [
+      "https://www.inscape.ac/courses/higher-certificate-in-architectural-technology/"
+    ],
+    "accreditation": [
+      "SACAP"
+    ],
+    "language": "English",
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "65000",
+    "graduatesPerYear": "Not published",
+    "topics": [
+      "BIM Software",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "computingTopics": [
+      "BIM Software",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ],
+    "verificationLevel": 2,
+    "website": "https://www.inscape.ac",
+    "lat": -29.7221406,
+    "lon": 31.0694915,
+    "geoSource": "nominatim:road",
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "costCurrency": "ZAR"
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "name": "New Era College of Arts, Science and Technology",
+    "country": "Botswana",
+    "city": "Gaborone",
+    "programs": [
+      "Bachelor of Engineering (Construction)"
+    ],
+    "programLinks": [
+      "https://www.neweracollege.ac.bw/programmes/bachelor-of-engineering-construction"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "20000 - 60000",
+    "costCurrency": "BWP",
+    "topics": [
+      "Energy Performance",
+      "CAD/CAM",
+      "Construction Engineering"
+    ],
+    "website": "https://www.neweracollege.ac.bw",
+    "lat": -24.6044303,
+    "lon": 25.9212491,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "Energy Performance",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Construction Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "ECN"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Southern Africa",
+    "name": "University of Namibia (UNAM)",
+    "country": "Namibia",
+    "city": "Ongwediva",
+    "programs": [
+      "Bachelor of Science in Civil Engineering (Honours)"
+    ],
+    "programLinks": [
+      "https://www.unam.edu.na/?p=3296"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0 - 40700",
+    "costCurrency": "NAD",
+    "topics": [
+      "Programming",
+      "CAD/CAM",
+      "Digital Design",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "website": "https://www.unam.edu.na",
+    "lat": -17.7634534,
+    "lon": 15.7668022,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "Programming",
+      "CAD/CAM",
+      "Digital Design"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "Engineers Australia"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Oceania",
+    "country": "Australia",
+    "costCurrency": "AUD",
+    "website": "https://www.eit.edu.au",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "CAD/CAM",
+      "AI & Machine Learning",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Prefabrication & Modular Construction"
+    ],
+    "name": "Engineering Institute of Technology (EIT) — Perth",
+    "city": "Perth",
+    "programs": [
+      "Bachelor of Science (Civil and Structural Engineering)",
+      "Professional Certificate of Competency in Building Information Modelling (BIM)"
+    ],
+    "programLinks": [
+      "https://www.eit.edu.au/courses/on-campus-bachelor-of-science-civil-and-structural-engineering/",
+      "https://eit.edu.au/courses/certificate-building-information-modelling"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential / Online",
+    "cost": "9000 - 28440",
+    "lat": -31.947435,
+    "lon": 115.844294,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "CAD/CAM",
+      "AI & Machine Learning"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering",
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Oceania",
+    "country": "Australia",
+    "costCurrency": "AUD",
+    "website": "https://www.eit.edu.au",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "CAD/CAM",
+      "AI & Machine Learning",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Prefabrication & Modular Construction"
+    ],
+    "name": "Engineering Institute of Technology (EIT) — Melbourne",
+    "city": "Melbourne",
+    "programs": [
+      "Bachelor of Science (Civil and Structural Engineering)"
+    ],
+    "programLinks": [
+      "https://www.eit.edu.au/courses/on-campus-bachelor-of-science-civil-and-structural-engineering/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "9000 - 28440",
+    "lat": -37.8175554,
+    "lon": 144.9640194,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Programming",
+      "CAD/CAM",
+      "AI & Machine Learning"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering",
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Eastern Africa",
+    "name": "Malawi University of Business and Applied Sciences (MUBAS)",
+    "country": "Malawi",
+    "city": "Blantyre",
+    "programs": [
+      "Doctor of Philosophy in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://civil-engineering.mubas.ac.mw/programmes/doctor-of-philosophy-in-civil-engineering"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "5782338",
+    "costCurrency": "MWK",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Civil Engineering",
+      "Construction Management"
+    ],
+    "website": "https://www.mubas.ac.mw",
+    "lat": -15.803043,
+    "lon": 35.026764,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "Digital Construction"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Construction Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Eastern Africa",
+    "name": "Université des Mascareignes (UdM)",
+    "country": "Mauritius",
+    "city": "Beau Bassin-Rose Hill",
+    "programs": [
+      "BEng (Hons) Civil Engineering",
+      "BSc (Hons) Civil Engineering Technology"
+    ],
+    "programLinks": [
+      "https://udm.ac.mu/?p=394",
+      "https://udm.ac.mu/?p=399"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "9000 - 84000",
+    "costCurrency": "MUR",
+    "topics": [
+      "CAD/CAM",
+      "Digital Design",
+      "Civil Engineering"
+    ],
+    "website": "https://udm.ac.mu",
+    "lat": -20.2447954,
+    "lon": 57.453676,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "CAD/CAM",
+      "Digital Design"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "French",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Eastern Africa",
+    "name": "Institut Supérieur de Technologie d'Antananarivo (IST-T)",
+    "country": "Madagascar",
+    "city": "Antananarivo",
+    "programs": [
+      "Master Génie Civil parcours Espaces Bâtis, Énergie et Environnement (EBENE), joint degree with Université de La Réunion"
+    ],
+    "programLinks": [
+      "https://www.univ-reunion.fr/en/fiche-formation/master-genie-civil-ebene/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential / Online",
+    "cost": "800000 - 5000000",
+    "costCurrency": "MGA",
+    "topics": [
+      "BIM",
+      "Energy Performance",
+      "Civil Engineering",
+      "Sustainability"
+    ],
+    "website": "-",
+    "lat": -18.8957014,
+    "lon": 47.545794,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "Energy Performance"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Sustainability"
+    ]
   }
 ]

@@ -1,16 +1,16 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1957 institutions in 126 countries: Europe (388), North America (340), Eastern Asia (291), South America (287), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (41), Northern Africa (41), Central America (30), Central Asia (15), Eastern Africa (10), Caribbean (6), Western Africa (6), Southern Africa (2).",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1975 institutions in 129 countries: Europe (388), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
   "version": "1.6.0",
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "citation": "Martinez Rodriguez, P. (2026). Construction-Computing Education Map (Version 1.6.0) [Data set]. CC BY 4.0. https://github.com/PabloMarRod/europe-construction-computing-map. Related publication: Martinez, P., Baldwin, M., Bartels, N., Blay, K., Esser, S., & Maile, T. (2026). Macro analysis of computing in construction education in Europe. 2026 European Conference on Computing in Construction (EC3), Corfu, Greece. https://doi.org/10.35490/EC3.2026.288",
   "maintainerContact": "Dr Pablo Martinez Rodriguez, Northumbria University — pablo.rodriguez@northumbria.ac.uk",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1957,
-    "countries": 126,
+    "institutions": 1975,
+    "countries": 129,
     "countryList": [
       "Afghanistan",
       "Albania",
@@ -144,18 +144,18 @@
       "Europe": 388,
       "North America": 340,
       "Eastern Asia": 291,
-      "South America": 287,
+      "South America": 286,
       "Southern Asia": 266,
       "South-eastern Asia": 144,
       "Western Asia": 90,
-      "Oceania": 41,
+      "Oceania": 43,
       "Northern Africa": 41,
       "Central America": 30,
+      "Southern Africa": 16,
       "Central Asia": 15,
-      "Eastern Africa": 10,
+      "Eastern Africa": 13,
       "Caribbean": 6,
-      "Western Africa": 6,
-      "Southern Africa": 2
+      "Western Africa": 6
     }
   },
   "sourcesOfRecord": {
@@ -165,54 +165,54 @@
   },
   "methodology": {
     "coordinates": {
-      "method": "Geocoded with OpenStreetMap Nominatim, then a precision-audit pass that re-queried city-centroid fallbacks with a 25 km distance gate, plus manual verification of unresolved cases. Per-record method recorded in `geoSource`.",
-      "derived": "2026-07-20",
+      "method": "Geocoded with OpenStreetMap Nominatim, then a precision-audit pass that re-queried city-centroid fallbacks with a 25 km distance gate, plus manual verification of unresolved cases. Per-record method recorded in `geoSource`. Records Nominatim could only place at area level were re-geocoded with Photon (komoot), which searches the same OpenStreetMap data; these carry geoSource photon:*.",
+      "derived": "2026-12-09",
       "geoSourceLegend": {
-        "manual:campus": 472,
-        "nominatim:name": 449,
+        "manual:campus": 470,
+        "nominatim:name": 460,
         "nominatim:name+city": 399,
-        "manual:city": 305,
-        "nominatim:city": 201,
+        "manual:city": 304,
+        "nominatim:city": 200,
         "nominatim:name (audited)": 85,
         "nominatim:locality": 17,
-        "nominatim:road": 6,
+        "nominatim:road": 9,
+        "nominatim:address": 7,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
+        "institution:official": 4,
         "nominatim:landmark": 3,
         "nominatim:district": 3,
-        "nominatim:address": 2,
         "nominatim:postcode": 1,
         "nominatim:mandal": 1,
-        "institution:official": 1,
         "nominatim": 1
       },
       "geoSourceCounts": {
-        "manual:campus": 472,
-        "nominatim:name": 449,
+        "manual:campus": 470,
+        "nominatim:name": 460,
         "nominatim:name+city": 399,
-        "manual:city": 305,
-        "nominatim:city": 201,
+        "manual:city": 304,
+        "nominatim:city": 200,
         "nominatim:name (audited)": 85,
         "nominatim:locality": 17,
-        "nominatim:road": 6,
+        "nominatim:road": 9,
+        "nominatim:address": 7,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
+        "institution:official": 4,
         "nominatim:landmark": 3,
         "nominatim:district": 3,
-        "nominatim:address": 2,
         "nominatim:postcode": 1,
         "nominatim:mandal": 1,
-        "institution:official": 1,
         "nominatim": 1
       },
-      "campusLevel": 1011,
-      "cityCentroidOnly": 905,
+      "campusLevel": 1067,
+      "cityCentroidOnly": 903,
       "countDefinitions": {
-        "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited)",
+        "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited), nominatim:address, nominatim:road, nominatim:street, institution:official, photon:name, photon:street",
         "cityCentroidOnly": "geoSource nominatim:name+city, nominatim:city, manual:city (not an audited campus point)",
         "cityLevelByMethod": "geoSource nominatim:city, manual:city (city centroid by method)"
       },
-      "cityLevelByMethod": 506
+      "cityLevelByMethod": 504
     },
     "graduatesPerYear": {
       "nature": "Values are annual-graduate estimates, expressed as ranges. They are indicative, not official institutional statistics.",
@@ -237,7 +237,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1924,
+        "2": 1942,
         "3": 1
       }
     },
@@ -248,8 +248,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1957,
-      "recordsWithDomain": 1956,
+      "recordsWithComputingTopic": 1975,
+      "recordsWithDomain": 1974,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",
