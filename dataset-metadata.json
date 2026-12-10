@@ -1,6 +1,6 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1989 institutions in 129 countries: Europe (402), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 2000 institutions in 129 countries: Europe (413), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
   "version": "1.6.0",
   "generated": "2026-12-07",
   "license": "CC BY 4.0",
@@ -9,7 +9,7 @@
   "maintainerContact": "Dr Pablo Martinez Rodriguez, Northumbria University — pablo.rodriguez@northumbria.ac.uk",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1989,
+    "institutions": 2000,
     "countries": 129,
     "countryList": [
       "Afghanistan",
@@ -141,7 +141,7 @@
     ],
     "distinctTopics": 40,
     "regions": {
-      "Europe": 402,
+      "Europe": 413,
       "North America": 340,
       "Eastern Asia": 291,
       "South America": 286,
@@ -169,13 +169,13 @@
       "derived": "2026-12-09",
       "geoSourceLegend": {
         "manual:campus": 470,
-        "nominatim:name": 460,
+        "nominatim:name": 469,
         "nominatim:name+city": 399,
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "photon:name": 23,
-        "nominatim:address": 17,
+        "photon:name": 24,
+        "nominatim:address": 18,
         "nominatim:road": 9,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
@@ -186,13 +186,13 @@
       },
       "geoSourceCounts": {
         "manual:campus": 470,
-        "nominatim:name": 460,
+        "nominatim:name": 469,
         "nominatim:name+city": 399,
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "photon:name": 23,
-        "nominatim:address": 17,
+        "photon:name": 24,
+        "nominatim:address": 18,
         "nominatim:road": 9,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
@@ -201,7 +201,7 @@
         "nominatim:locality": 2,
         "photon:street": 2
       },
-      "campusLevel": 1081,
+      "campusLevel": 1092,
       "cityCentroidOnly": 903,
       "countDefinitions": {
         "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited), nominatim:address, nominatim:road, nominatim:street, institution:official, photon:name, photon:street",
@@ -233,7 +233,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1956,
+        "2": 1967,
         "3": 1
       }
     },
@@ -244,8 +244,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1989,
-      "recordsWithDomain": 1988,
+      "recordsWithComputingTopic": 2000,
+      "recordsWithDomain": 1999,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",

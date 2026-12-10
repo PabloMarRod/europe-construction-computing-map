@@ -12196,11 +12196,13 @@
     "city": "Barreiro (Setúbal)",
     "programs": [
       "Mestrado em Engenharia Civil",
-      "Licenciatura em Engenharia Civil"
+      "Licenciatura em Engenharia Civil",
+      "CTeSP Tecnologias Avançadas de Construção (with Grupo Casais)"
     ],
     "programLinks": [
       "https://ips.pt/estudar/cursos/mestrados/",
-      "https://estbarreiro.ips.pt/estudar/licenciaturas-2/lec/"
+      "https://estbarreiro.ips.pt/estudar/licenciaturas-2/lec/",
+      "https://estbarreiro.ips.pt/curso-detalhes/?lang=pt&anoletivo=2025&cursoid=1243"
     ],
     "accreditation": [
       "A3ES Portugal",
@@ -12218,24 +12220,28 @@
       "Digital Construction",
       "CAD/CAM",
       "GIS & BIM Integration",
-      "Parametric & Generative Design"
+      "Parametric & Generative Design",
+      "BIM Software",
+      "Prefabrication & Modular Construction"
     ],
     "computingTopics": [
       "BIM",
       "Digital Construction",
       "CAD/CAM",
       "GIS & BIM Integration",
-      "Parametric & Generative Design"
+      "Parametric & Generative Design",
+      "BIM Software"
     ],
     "domains": [
-      "Civil Engineering"
+      "Civil Engineering",
+      "Prefabrication & Modular Construction"
     ],
     "verificationLevel": 2,
     "website": "https://ips.pt/",
     "lat": 38.67645,
     "lon": -9.05064,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR"
   },
@@ -16137,7 +16143,9 @@
       "3D Modeling & Scanning",
       "Construction Management",
       "Structural Engineering",
-      "Facility & Asset Management"
+      "Facility & Asset Management",
+      "VR/AR",
+      "Collaborative Workflows"
     ],
     "computingTopics": [
       "Parametric & Generative Design",
@@ -16145,7 +16153,9 @@
       "BIM",
       "nD BIM",
       "openBIM & IFC",
-      "3D Modeling & Scanning"
+      "3D Modeling & Scanning",
+      "VR/AR",
+      "Collaborative Workflows"
     ],
     "domains": [
       "Construction Management",
@@ -16157,7 +16167,7 @@
     "lat": 37.9878,
     "lon": 23.73177,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -16689,7 +16699,10 @@
       "BIM",
       "nD BIM",
       "Construction Management",
-      "Infrastructure Engineering"
+      "Infrastructure Engineering",
+      "Energy Performance",
+      "VR/AR",
+      "BIM Software"
     ],
     "computingTopics": [
       "AI & Machine Learning",
@@ -16698,7 +16711,10 @@
       "Programming",
       "Smart Cities & Buildings",
       "BIM",
-      "nD BIM"
+      "nD BIM",
+      "Energy Performance",
+      "VR/AR",
+      "BIM Software"
     ],
     "domains": [
       "Construction Management",
@@ -16709,7 +16725,7 @@
     "lat": 38.28693,
     "lon": 21.78511,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -94039,6 +94055,511 @@
     ],
     "domains": [
       "Construction Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Greek",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "University of West Attica (UNIWA)",
+    "country": "Greece",
+    "city": "Egaleo (Athens)",
+    "programs": [
+      "Undergraduate programme in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://civ.uniwa.gr/en/courses/undergraduate/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "costCurrency": "EUR",
+    "topics": [
+      "Programming",
+      "Digital Design",
+      "CAD/CAM",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "website": "https://www.uniwa.gr",
+    "lat": 38.003127,
+    "lon": 23.6760934,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "Programming",
+      "Digital Design",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Greek",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "International Hellenic University (IHU)",
+    "country": "Greece",
+    "city": "Serres",
+    "programs": [
+      "Integrated Master in Civil Engineering"
+    ],
+    "programLinks": [
+      "https://www.civil.ihu.gr/en/?p=115"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "Digital Fabrication",
+      "CAD/CAM",
+      "Civil Engineering"
+    ],
+    "website": "https://www.ihu.gr",
+    "lat": 41.0741908,
+    "lon": 23.5534676,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Parametric & Generative Design",
+      "Digital Fabrication",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Greek",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Hellenic Open University (HOU)",
+    "country": "Greece",
+    "city": "Patras",
+    "programs": [
+      "Lifelong learning programme \"Σχεδιάζοντας έργα με BIM: Αρχές και πρακτική κτιριακών έργων\" (Designing projects with BIM)"
+    ],
+    "programLinks": [
+      "https://kedivim.eap.gr/sxediazontas-erga-me-bim-4os-kyklos"
+    ],
+    "mode": "Part-time",
+    "delivery": "Online",
+    "cost": "950",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "ISO 19650",
+      "nD BIM",
+      "Collaborative Workflows",
+      "Architecture",
+      "Facility & Asset Management"
+    ],
+    "website": "https://www.eap.gr",
+    "lat": 38.2445817,
+    "lon": 21.7299537,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "ISO 19650",
+      "nD BIM",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Architecture",
+      "Facility & Asset Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Greek",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "University of Ioannina (UoI)",
+    "country": "Greece",
+    "city": "Ioannina",
+    "programs": [
+      "Integrated Master in Architecture (Department of Architecture)"
+    ],
+    "programLinks": [
+      "https://architecture.uoi.gr/en/spoydes/proptychiakes-spoydes/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Parametric & Generative Design",
+      "Digital Fabrication",
+      "CAD/CAM",
+      "Architecture"
+    ],
+    "website": "https://www.uoi.gr",
+    "lat": 39.6156591,
+    "lon": 20.8412647,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "Parametric & Generative Design",
+      "Digital Fabrication",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "English / Greek",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Metropolitan College",
+    "country": "Greece",
+    "city": "Athens",
+    "programs": [
+      "MSc Construction Engineering Management"
+    ],
+    "programLinks": [
+      "https://www.mitropolitiko.edu.gr/en/programmata-spoydon/polytechniki-scholi/msc-construction-engineering-management/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "1500 - 9000",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "VR/AR",
+      "nD BIM",
+      "Construction Management",
+      "Sustainability"
+    ],
+    "website": "https://www.mitropolitiko.edu.gr",
+    "lat": 37.9800836,
+    "lon": 23.735703,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "Digital Construction",
+      "VR/AR",
+      "nD BIM"
+    ],
+    "domains": [
+      "Construction Management",
+      "Sustainability"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Iscte – University Institute of Lisbon — Sintra",
+    "country": "Portugal",
+    "city": "Sintra",
+    "programs": [
+      "Licenciatura em Tecnologias Digitais, Edifícios e Construção Sustentável (Digital Technology and Sustainable Built Environment)"
+    ],
+    "programLinks": [
+      "https://iscte-iul.pt/cursos/curso/0429"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "697 - 7000",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Digital Construction",
+      "Programming",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning",
+      "Construction Management",
+      "Sustainability"
+    ],
+    "website": "https://www.iscte-iul.pt",
+    "lat": 38.8019855,
+    "lon": -9.3829938,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "Digital Construction",
+      "Programming",
+      "AI & Machine Learning",
+      "Robotics & Automation",
+      "3D Modeling & Scanning"
+    ],
+    "domains": [
+      "Construction Management",
+      "Sustainability"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Universidade da Madeira (UMa)",
+    "country": "Portugal",
+    "city": "Funchal",
+    "programs": [
+      "Mestrado em Engenharia Civil"
+    ],
+    "programLinks": [
+      "https://www.uma.pt/en/ensino/2o-ciclo/mestrado-em-engenharia-civil/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "697 - 4000",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "openBIM & IFC",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Parametric & Generative Design",
+      "Civil Engineering"
+    ],
+    "website": "https://www.uma.pt",
+    "lat": 32.6589053,
+    "lon": -16.9246509,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "openBIM & IFC",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "Parametric & Generative Design"
+    ],
+    "domains": [
+      "Civil Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Universidade Politécnica de Tomar (formerly Instituto Politécnico de Tomar, IPT)",
+    "country": "Portugal",
+    "city": "Tomar",
+    "programs": [
+      "Mestrado em Avaliação e Gestão de Ativos Imobiliários",
+      "Licenciatura em Engenharia Civil"
+    ],
+    "programLinks": [
+      "https://portal2.ipt.pt/en/cursos/tmr/M_-_AGAI/",
+      "https://portal2.ipt.pt/en/Cursos/estt/l_-_ec/"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "697 - 1500",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "IoT",
+      "AI & Machine Learning",
+      "3D Modeling & Scanning",
+      "Facility & Asset Management",
+      "CAD/CAM",
+      "Digital Design",
+      "Civil Engineering"
+    ],
+    "website": "https://www.ipt.pt",
+    "lat": 39.5994484,
+    "lon": -8.3897311,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "IoT",
+      "AI & Machine Learning",
+      "3D Modeling & Scanning",
+      "CAD/CAM",
+      "Digital Design"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Civil Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Instituto Superior de Engenharia de Lisboa (ISEL)",
+    "country": "Portugal",
+    "city": "Lisbon",
+    "programs": [
+      "Mestrado em Engenharia Civil"
+    ],
+    "programLinks": [
+      "https://www.isel.pt/curso/mestrado/mestrado-em-engenharia-civil"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "1063 - 6100",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Digital Design",
+      "Collaborative Workflows",
+      "Civil Engineering",
+      "Lean & Integrated Delivery",
+      "Prefabrication & Modular Construction"
+    ],
+    "website": "https://www.isel.pt",
+    "lat": 38.7564142,
+    "lon": -9.116317,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "Digital Design",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Lean & Integrated Delivery",
+      "Prefabrication & Modular Construction"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Politécnico de Viseu (UniViseu)",
+    "country": "Portugal",
+    "city": "Viseu",
+    "programs": [
+      "CTeSP Desenho e Modelação Digital"
+    ],
+    "programLinks": [
+      "https://estgv.univiseu.pt/estudar/oferta-formativa/ctesp/desenho-e-modelacao-digital/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "650 - 900",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Infrastructure BIM",
+      "Programming",
+      "CAD/CAM",
+      "Architecture",
+      "Facility & Asset Management"
+    ],
+    "website": "https://estgv.univiseu.pt",
+    "lat": 40.6449509,
+    "lon": -7.9206799,
+    "geoSource": "nominatim:name",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Infrastructure BIM",
+      "Programming",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Architecture",
+      "Facility & Asset Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Portuguese",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Universidade do Algarve (UAlg)",
+    "country": "Portugal",
+    "city": "Faro",
+    "programs": [
+      "CTeSP Desenho e Modelação Digital"
+    ],
+    "programLinks": [
+      "https://www.ualg.pt/curso/1843"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "609 - 1500",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "CAD/CAM",
+      "GIS & BIM Integration",
+      "Architecture"
+    ],
+    "website": "https://www.ualg.pt",
+    "lat": 37.027636,
+    "lon": -7.9223437,
+    "geoSource": "photon:name",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "3D Modeling & Scanning",
+      "CAD/CAM",
+      "GIS & BIM Integration"
+    ],
+    "domains": [
+      "Architecture"
     ]
   }
 ]
