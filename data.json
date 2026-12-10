@@ -3921,9 +3921,11 @@
     "language": "Polish",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "13000 - 17000",
+    "cost": "11500 - 17000",
     "graduatesPerYear": "15-20",
     "topics": [
+      "Infrastructure BIM",
+      "nD BIM",
       "Construction Management",
       "Parametric & Generative Design",
       "Programming",
@@ -3934,6 +3936,8 @@
       "openBIM & IFC"
     ],
     "computingTopics": [
+      "Infrastructure BIM",
+      "nD BIM",
       "Parametric & Generative Design",
       "Programming",
       "CAD/CAM",
@@ -3950,7 +3954,7 @@
     "lat": 52.22164,
     "lon": 21.00738,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "PLN",
     "graduatesEstimated": true
@@ -3984,6 +3988,9 @@
     "cost": "5800 - 17000",
     "graduatesPerYear": "50-70",
     "topics": [
+      "Infrastructure BIM",
+      "nD BIM",
+      "BIM",
       "BIM Software",
       "CAD/CAM",
       "Parametric & Generative Design",
@@ -3993,6 +4000,9 @@
       "ISO 19650"
     ],
     "computingTopics": [
+      "Infrastructure BIM",
+      "nD BIM",
+      "BIM",
       "BIM Software",
       "CAD/CAM",
       "Parametric & Generative Design",
@@ -4008,7 +4018,7 @@
     "lat": 50.06576,
     "lon": 19.91922,
     "geoSource": "nominatim:name (audited)",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "PLN",
     "graduatesEstimated": true
@@ -93751,6 +93761,284 @@
     ],
     "domains": [
       "Architecture"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish / English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Poznan University of Technology (PUT)",
+    "country": "Poland",
+    "city": "Poznań",
+    "programs": [
+      "MSc Civil Engineering (Structural Engineering; Construction Engineering and Management)"
+    ],
+    "programLinks": [
+      "https://put.poznan.pl/node/4300"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "9600 - 11500",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "nD BIM",
+      "ISO 19650",
+      "openBIM & IFC",
+      "3D Modeling & Scanning",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Construction Management"
+    ],
+    "website": "https://put.poznan.pl",
+    "lat": 52.4009836,
+    "lon": 16.9500662,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "nD BIM",
+      "ISO 19650",
+      "openBIM & IFC",
+      "3D Modeling & Scanning"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering",
+      "Construction Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Bialystok University of Technology (Politechnika Białostocka)",
+    "country": "Poland",
+    "city": "Białystok",
+    "programs": [
+      "MSc BIM – modelowanie i zarządzanie informacją o budynku (BIM – Building Information Modelling and Management)"
+    ],
+    "programLinks": [
+      "https://usos-ects.uci.pb.edu.pl/en/programme?q=BIM"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "0 - 11000",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "Programming",
+      "Parametric & Generative Design",
+      "Data Management",
+      "ISO 19650",
+      "openBIM & IFC",
+      "Civil Engineering",
+      "Architecture"
+    ],
+    "website": "https://pb.edu.pl",
+    "lat": 53.1179557,
+    "lon": 23.1522931,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "Programming",
+      "Parametric & Generative Design",
+      "Data Management",
+      "ISO 19650",
+      "openBIM & IFC"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Architecture"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Bydgoszcz University of Science and Technology (Politechnika Bydgoska)",
+    "country": "Poland",
+    "city": "Bydgoszcz",
+    "programs": [
+      "MSc Budownictwo (Civil Engineering), specialisation Konstrukcje budowlane i inżynierskie"
+    ],
+    "programLinks": [
+      "https://informator.pbs.edu.pl/en/programmes-all/B/SD-B/"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "0 - 19932",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Design",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "website": "https://pbs.edu.pl",
+    "lat": 53.1442535,
+    "lon": 18.129324,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Design"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish / English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Częstochowa University of Technology (Politechnika Częstochowska)",
+    "country": "Poland",
+    "city": "Częstochowa",
+    "programs": [
+      "BSc and MSc Budownictwo z wykorzystaniem technologii BIM (Civil Engineering with BIM Technology)"
+    ],
+    "programLinks": [
+      "https://wb.pcz.pl/kandydat/oferta-dydaktyczna/budownictwo-z-wykorzystaniem-technologii-bim"
+    ],
+    "mode": "Full-time / Part-time",
+    "delivery": "Presential",
+    "cost": "0 - 4500",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Digital Design",
+      "Data Management",
+      "CAD/CAM",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "website": "https://pcz.pl",
+    "lat": 50.8238873,
+    "lon": 19.1144654,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Digital Design",
+      "Data Management",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Rzeszow University of Technology (Politechnika Rzeszowska)",
+    "country": "Poland",
+    "city": "Rzeszów",
+    "programs": [
+      "Postgraduate studies: BIM technology in the design and construction investments"
+    ],
+    "programLinks": [
+      "https://wbisia.prz.edu.pl/en/education/study-in-polish/postgraduate-studies/bim-technology-in-the-design-and-construction-investments"
+    ],
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "cost": "10339 - 12660",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "3D Modeling & Scanning",
+      "nD BIM",
+      "Facility & Asset Management",
+      "Construction Management",
+      "Architecture"
+    ],
+    "website": "https://prz.edu.pl",
+    "lat": 50.0192665,
+    "lon": 21.9811465,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "3D Modeling & Scanning",
+      "nD BIM"
+    ],
+    "domains": [
+      "Facility & Asset Management",
+      "Construction Management",
+      "Architecture"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Polish",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "WSB Merito University Warsaw (Uniwersytet WSB Merito Warszawa)",
+    "country": "Poland",
+    "city": "Warsaw",
+    "programs": [
+      "Postgraduate studies: BIM Manager – nowoczesne zarządzanie inwestycjami budowlanymi"
+    ],
+    "programLinks": [
+      "https://www.merito.pl/warszawa/studia-i-szkolenia/studia-podyplomowe/bim-manager-nowoczesne-zarzadzanie-inwestycjami-budowlanymi"
+    ],
+    "mode": "Part-time",
+    "delivery": "Presential",
+    "cost": "8950",
+    "costCurrency": "PLN",
+    "topics": [
+      "BIM",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "openBIM & IFC",
+      "nD BIM",
+      "Construction Management"
+    ],
+    "website": "https://www.merito.pl/warszawa",
+    "lat": 52.2977803,
+    "lon": 21.0324272,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "ISO 19650",
+      "Collaborative Workflows",
+      "openBIM & IFC",
+      "nD BIM"
+    ],
+    "domains": [
+      "Construction Management"
     ]
   }
 ]
