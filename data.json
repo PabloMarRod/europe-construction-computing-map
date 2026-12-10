@@ -17531,14 +17531,16 @@
       "Professional Master (P.MSc) in Project Management in Construction Works with BIM",
       "Professional Master (P.MSc) in BIM for Project and Contract Management",
       "PhD Architecture, Built Environment and Construction Engineering",
-      "Master di II livello BIM. Metodi, Modelli e Applicazioni"
+      "Master di II livello BIM. Metodi, Modelli e Applicazioni",
+      "Corso di Perfezionamento \"Building Information Modeling negli uffici tecnici: la modellazione e la gestione dei progetti\" (online)"
     ],
     "programLinks": [
       "https://www.polimi.it/en/education/specializing-masters-and-postgraduate-programmes/master-detail/2863",
       "https://www.polimi.it/en/education/specializing-masters-and-postgraduate-programmes/master-detail/3008",
       "https://www.polimi.it/en/education/specializing-masters-and-postgraduate-programmes/master-detail/2865",
       "https://www.dottorato.polimi.it/en/phd-programmes/architecture/architecture-built-environment-and-construction-engineering",
-      "https://www.polimi.it/en/education/specializing-masters-and-postgraduate-programmes/master-detail/3389"
+      "https://www.polimi.it/en/education/specializing-masters-and-postgraduate-programmes/master-detail/3389",
+      "https://www.polimi.it/formazione/formazione-oltre-la-laurea/master-universitari-e-corsi-post-laurea/dettaglio-master/3018"
     ],
     "accreditation": [
       "Bologna Process"
@@ -17583,7 +17585,7 @@
     "lat": 45.48001,
     "lon": 9.22824,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -17653,11 +17655,13 @@
     "city": "Rome",
     "programs": [
       "Master Green BIM e Architectural Engineering - Level II Professional Master",
-      "PhD Engineering of Architecture and Urban Planning"
+      "PhD Engineering of Architecture and Urban Planning",
+      "Master di II livello in Heritage Building Information Modeling"
     ],
     "programLinks": [
       "https://www.uniroma1.it/it/offerta-formativa/master/2026/green-bim-e-architectural-engineering",
-      "https://phd.uniroma1.it/web/ingegneria-dellarchitettura-e-dellurbanistica_nd3511.aspx"
+      "https://phd.uniroma1.it/web/ingegneria-dellarchitettura-e-dellurbanistica_nd3511.aspx",
+      "https://www.uniroma1.it/it/offerta-formativa/master/2026/heritage-building-information-modeling"
     ],
     "accreditation": [
       "Bologna Process"
@@ -17665,7 +17669,7 @@
     "language": "Italian / English",
     "mode": "Full-time",
     "delivery": "Presential",
-    "cost": "157 - 3800",
+    "cost": "157 - 4000",
     "graduatesPerYear": "30-50",
     "topics": [
       "BIM",
@@ -17698,7 +17702,7 @@
     "lat": 41.89332,
     "lon": 12.48293,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-10-12",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -17711,13 +17715,15 @@
       "BSc Building Construction Engineering",
       "MSc Civil Engineering",
       "MSc Ingegneria Civile",
-      "PhD Civil, Chemical, Environmental and Materials Engineering"
+      "PhD Civil, Chemical, Environmental and Materials Engineering",
+      "MSc Ingegneria Edile-Architettura (Architectural Engineering)"
     ],
     "programLinks": [
       "https://corsi.unibo.it/1cycle/Building",
       "https://corsi.unibo.it/magistrale/CivilEngineering",
       "https://corsi.unibo.it/magistrale/civile",
-      "https://phd.unibo.it/dicam/en"
+      "https://phd.unibo.it/dicam/en",
+      "https://corsi.unibo.it/magistrale/IngegneriaEdileArchitettura"
     ],
     "accreditation": [
       "Bologna Process"
@@ -17758,7 +17764,7 @@
     "lat": 44.49829,
     "lon": 11.35446,
     "geoSource": "nominatim:name+city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -17978,7 +17984,7 @@
     "lat": 40.83588,
     "lon": 14.24877,
     "geoSource": "nominatim:city",
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-12-10",
     "region": "Europe",
     "costCurrency": "EUR",
     "graduatesEstimated": true
@@ -93409,6 +93415,342 @@
     "domains": [
       "Civil Engineering",
       "Sustainability"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi Roma Tre",
+    "country": "Italy",
+    "city": "Rome",
+    "programs": [
+      "Master di II livello in Restauro architettonico e culture del patrimonio"
+    ],
+    "programLinks": [
+      "https://architettura.uniroma3.it/didattica/offerta-formativa/master-restauro-architettonico/"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "4000",
+    "costCurrency": "EUR",
+    "topics": [
+      "Heritage BIM",
+      "GIS & BIM Integration",
+      "Architecture"
+    ],
+    "website": "https://www.uniroma3.it",
+    "lat": 41.8760144,
+    "lon": 12.4718625,
+    "geoSource": "photon:name",
+    "computingTopics": [
+      "Heritage BIM",
+      "GIS & BIM Integration"
+    ],
+    "domains": [
+      "Architecture"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università Telematica Internazionale UNINETTUNO",
+    "country": "Italy",
+    "city": "Rome",
+    "programs": [
+      "Master di I livello in Building Information Modeling (B.I.M.)",
+      "B.I.M. professional training courses (CDE Manager, BIM Manager, BIM Coordinator, BIM Specialist)"
+    ],
+    "programLinks": [
+      "https://www.uninettunouniversity.net/en/b-i-m-master.aspx",
+      "https://www.uninettunouniversity.net/en/b-i-m-master.aspx"
+    ],
+    "mode": "Part-time",
+    "delivery": "Online",
+    "cost": "750 - 2500",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Collaborative Workflows",
+      "Construction Management"
+    ],
+    "website": "https://www.uninettunouniversity.net",
+    "lat": 41.8994705,
+    "lon": 12.466479,
+    "geoSource": "photon:street",
+    "computingTopics": [
+      "BIM",
+      "Collaborative Workflows"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian / English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi di Salerno (UniSa)",
+    "country": "Italy",
+    "city": "Fisciano",
+    "programs": [
+      "Laurea in Ingegneria Civile per l'Ambiente ed il Territorio (L-7)",
+      "Laurea Magistrale in Ingegneria Civile (LM-23)"
+    ],
+    "programLinks": [
+      "https://corsi.unisa.it/0650106200700002",
+      "https://corsi.unisa.it/ingegneria-civile-magistrale"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0 - 2023",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Digital Design",
+      "CAD/CAM",
+      "Civil Engineering",
+      "Structural Engineering"
+    ],
+    "website": "https://www.unisa.it",
+    "lat": 40.7720081,
+    "lon": 14.7911797,
+    "geoSource": "photon:name",
+    "computingTopics": [
+      "BIM",
+      "Digital Design",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Structural Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi di Enna \"Kore\"",
+    "country": "Italy",
+    "city": "Enna",
+    "programs": [
+      "Laurea in Ingegneria dei Rischi Ambientali e delle Infrastrutture (L-7)"
+    ],
+    "programLinks": [
+      "https://uke.it/en/teaching/courses/environmental-risk-and-infrastructure-engineering"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "1000 - 3750",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Data Management",
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ],
+    "website": "https://uke.it",
+    "lat": 37.5398728,
+    "lon": 14.2841321,
+    "geoSource": "photon:name",
+    "computingTopics": [
+      "BIM",
+      "BIM Software",
+      "Data Management"
+    ],
+    "domains": [
+      "Civil Engineering",
+      "Infrastructure Engineering"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi di Parma (UniPR)",
+    "country": "Italy",
+    "city": "Parma",
+    "programs": [
+      "Laurea Magistrale in Architettura e Sostenibilità della Città (LM-4)"
+    ],
+    "programLinks": [
+      "https://corsi.unipr.it/en/cdlm-arch"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0 - 2000",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "3D Modeling & Scanning",
+      "Architecture",
+      "Sustainability"
+    ],
+    "website": "https://www.unipr.it",
+    "lat": 44.7647077,
+    "lon": 10.3074018,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "3D Modeling & Scanning"
+    ],
+    "domains": [
+      "Architecture",
+      "Sustainability"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi di Cagliari (UniCa)",
+    "country": "Italy",
+    "city": "Cagliari",
+    "programs": [
+      "Laurea a orientamento professionale in Tecniche per l'Edilizia e il Territorio (L-P01)"
+    ],
+    "programLinks": [
+      "https://unica.it/unica/it/crs_70_93.page"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0 - 4597",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "nD BIM",
+      "Data Management",
+      "CAD/CAM",
+      "Construction Management"
+    ],
+    "website": "https://www.unica.it",
+    "lat": 39.2284753,
+    "lon": 9.1106187,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "nD BIM",
+      "Data Management",
+      "CAD/CAM"
+    ],
+    "domains": [
+      "Construction Management"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian / English",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università degli Studi di Bergamo (UniBG)",
+    "country": "Italy",
+    "city": "Dalmine",
+    "programs": [
+      "Laurea in Ingegneria delle Tecnologie per l'Edilizia (L-23)",
+      "Laurea Magistrale in Ingegneria delle Costruzioni Edili (LM-24)"
+    ],
+    "programLinks": [
+      "https://lt-ie.unibg.it/it",
+      "https://www.unibg.it/studiare/corsi/offertaformativa/ingegneria-costruzioni-edili"
+    ],
+    "mode": "Full-time",
+    "delivery": "Presential",
+    "cost": "0 - 2083",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "Smart Cities & Buildings",
+      "Digital Design",
+      "Construction Engineering",
+      "Sustainability"
+    ],
+    "website": "https://www.unibg.it",
+    "lat": 45.647494,
+    "lon": 9.5985103,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "Smart Cities & Buildings",
+      "Digital Design"
+    ],
+    "domains": [
+      "Construction Engineering",
+      "Sustainability"
+    ]
+  },
+  {
+    "accreditation": [
+      "-"
+    ],
+    "language": "Italian",
+    "graduatesPerYear": "Not published",
+    "verificationLevel": 2,
+    "lastChecked": "2026-12-07",
+    "region": "Europe",
+    "name": "Università di Camerino (UNICAM) — Ascoli Piceno",
+    "country": "Italy",
+    "city": "Ascoli Piceno",
+    "programs": [
+      "Corso di formazione finalizzata e permanente \"BIM Specialist – Attuazione di processi produttivi BIM su tecnologia Autodesk Revit Architecture\""
+    ],
+    "programLinks": [
+      "https://saad.unicam.it/corsi/corso-di-aggiornamento-professionale-bim-specialist-20242025"
+    ],
+    "mode": "Part-time",
+    "delivery": "Online",
+    "cost": "2000",
+    "costCurrency": "EUR",
+    "topics": [
+      "BIM",
+      "BIM Software",
+      "Architecture"
+    ],
+    "website": "https://www.unicam.it",
+    "lat": 42.8515256,
+    "lon": 13.5721554,
+    "geoSource": "nominatim:address",
+    "computingTopics": [
+      "BIM",
+      "BIM Software"
+    ],
+    "domains": [
+      "Architecture"
     ]
   }
 ]

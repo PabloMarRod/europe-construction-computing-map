@@ -1,6 +1,6 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1975 institutions in 129 countries: Europe (388), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 1983 institutions in 129 countries: Europe (396), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
   "version": "1.6.0",
   "generated": "2026-12-07",
   "license": "CC BY 4.0",
@@ -9,7 +9,7 @@
   "maintainerContact": "Dr Pablo Martinez Rodriguez, Northumbria University — pablo.rodriguez@northumbria.ac.uk",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 1975,
+    "institutions": 1983,
     "countries": 129,
     "countryList": [
       "Afghanistan",
@@ -141,7 +141,7 @@
     ],
     "distinctTopics": 40,
     "regions": {
-      "Europe": 388,
+      "Europe": 396,
       "North America": 340,
       "Eastern Asia": 291,
       "South America": 286,
@@ -174,17 +174,15 @@
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "nominatim:locality": 17,
+        "photon:name": 23,
+        "nominatim:address": 11,
         "nominatim:road": 9,
-        "nominatim:address": 7,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
         "institution:official": 4,
-        "nominatim:landmark": 3,
-        "nominatim:district": 3,
-        "nominatim:postcode": 1,
-        "nominatim:mandal": 1,
-        "nominatim": 1
+        "photon:locality": 3,
+        "nominatim:locality": 2,
+        "photon:street": 2
       },
       "geoSourceCounts": {
         "manual:campus": 470,
@@ -193,19 +191,17 @@
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "nominatim:locality": 17,
+        "photon:name": 23,
+        "nominatim:address": 11,
         "nominatim:road": 9,
-        "nominatim:address": 7,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
         "institution:official": 4,
-        "nominatim:landmark": 3,
-        "nominatim:district": 3,
-        "nominatim:postcode": 1,
-        "nominatim:mandal": 1,
-        "nominatim": 1
+        "photon:locality": 3,
+        "nominatim:locality": 2,
+        "photon:street": 2
       },
-      "campusLevel": 1067,
+      "campusLevel": 1075,
       "cityCentroidOnly": 903,
       "countDefinitions": {
         "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited), nominatim:address, nominatim:road, nominatim:street, institution:official, photon:name, photon:street",
@@ -237,7 +233,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1942,
+        "2": 1950,
         "3": 1
       }
     },
@@ -248,8 +244,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 1975,
-      "recordsWithDomain": 1974,
+      "recordsWithComputingTopic": 1983,
+      "recordsWithDomain": 1982,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",
