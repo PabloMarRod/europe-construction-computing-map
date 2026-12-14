@@ -1,6 +1,6 @@
 {
   "name": "Construction-Computing Education Map",
-  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 2000 institutions in 129 countries: Europe (413), North America (340), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (90), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
+  "description": "Dataset of higher-education institutions offering programmes in digital construction, BIM, and construction informatics, with programme, cost, accreditation, delivery, and geographic detail. 2062 institutions in 129 countries: Europe (468), North America (342), Eastern Asia (291), South America (286), Southern Asia (266), South-eastern Asia (144), Western Asia (95), Oceania (43), Northern Africa (41), Central America (30), Southern Africa (16), Central Asia (15), Eastern Africa (13), Caribbean (6), Western Africa (6).",
   "version": "1.6.0",
   "generated": "2026-12-07",
   "license": "CC BY 4.0",
@@ -9,7 +9,7 @@
   "maintainerContact": "Dr Pablo Martinez Rodriguez, Northumbria University — pablo.rodriguez@northumbria.ac.uk",
   "repository": "https://github.com/PabloMarRod/europe-construction-computing-map",
   "coverage": {
-    "institutions": 2000,
+    "institutions": 2062,
     "countries": 129,
     "countryList": [
       "Afghanistan",
@@ -141,13 +141,13 @@
     ],
     "distinctTopics": 40,
     "regions": {
-      "Europe": 413,
-      "North America": 340,
+      "Europe": 468,
+      "North America": 342,
       "Eastern Asia": 291,
       "South America": 286,
       "Southern Asia": 266,
       "South-eastern Asia": 144,
-      "Western Asia": 90,
+      "Western Asia": 95,
       "Oceania": 43,
       "Northern Africa": 41,
       "Central America": 30,
@@ -168,14 +168,14 @@
       "method": "Geocoded with OpenStreetMap Nominatim, then a precision-audit pass that re-queried city-centroid fallbacks with a 25 km distance gate, plus manual verification of unresolved cases. Per-record method recorded in `geoSource`. Records Nominatim could only place at area level were re-geocoded with Photon (komoot), which searches the same OpenStreetMap data; these carry geoSource photon:*.",
       "derived": "2026-12-09",
       "geoSourceLegend": {
+        "nominatim:name": 489,
         "manual:campus": 470,
-        "nominatim:name": 469,
         "nominatim:name+city": 399,
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "photon:name": 24,
-        "nominatim:address": 18,
+        "nominatim:address": 42,
+        "photon:name": 42,
         "nominatim:road": 9,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
@@ -185,14 +185,14 @@
         "photon:street": 2
       },
       "geoSourceCounts": {
+        "nominatim:name": 489,
         "manual:campus": 470,
-        "nominatim:name": 469,
         "nominatim:name+city": 399,
         "manual:city": 304,
         "nominatim:city": 200,
         "nominatim:name (audited)": 85,
-        "photon:name": 24,
-        "nominatim:address": 18,
+        "nominatim:address": 42,
+        "photon:name": 42,
         "nominatim:road": 9,
         "nominatim:street": 6,
         "manual:campus (audited)": 5,
@@ -201,7 +201,7 @@
         "nominatim:locality": 2,
         "photon:street": 2
       },
-      "campusLevel": 1092,
+      "campusLevel": 1154,
       "cityCentroidOnly": 903,
       "countDefinitions": {
         "campusLevel": "geoSource manual:campus, manual:campus (audited), nominatim:name, nominatim:name (audited), nominatim:address, nominatim:road, nominatim:street, institution:official, photon:name, photon:street",
@@ -233,7 +233,7 @@
       },
       "counts": {
         "1": 32,
-        "2": 1967,
+        "2": 2029,
         "3": 1
       }
     },
@@ -244,8 +244,8 @@
         "computingTerms": 25,
         "domainTerms": 15
       },
-      "recordsWithComputingTopic": 2000,
-      "recordsWithDomain": 1999,
+      "recordsWithComputingTopic": 2062,
+      "recordsWithDomain": 2060,
       "tagging": {
         "rubric": "tagging-rubric.md",
         "rule": "Tag a topic only where the institution's own pages show a named course/module or an explicit programme learning outcome; applied uniformly to all institutions. CAD, programming, GIS or 3D visualisation on their own do not qualify a record.",
@@ -264,6 +264,45 @@
       "programmeLinks": "Each programme links to a live web page on the institution's own site, not to a PDF or Word file. Where an institution publishes no page for a programme, the link is the department or faculty page that names it, or the page that hosts its official document.",
       "removals": "Programmes no longer listed in the institution's own programme lists were removed; records left with no programme were deleted. Merged or renamed institutions were renamed or merged (e.g. Adelaide University).",
       "unchecked": "A small number of sites could not be reached from the checking environment (e.g. University of Niš faculty site, Hubei Polytechnic University); their links were left as found."
+    },
+    "programLevels": {
+      "description": "Each entry in programs has a matching entry in programLevels (same order). Levels were derived from programme titles with country- and institution-aware rules and reviewed for titles without an explicit level word.",
+      "categories": [
+        "Doctoral",
+        "Master",
+        "Bachelor with Integrated Master",
+        "Bachelor",
+        "Sub-degree/Vocational",
+        "CPD/Short course"
+      ],
+      "notes": "'Bachelor with Integrated Master' covers combined bachelor/master listings, integrated master degrees (e.g. Diplôme d'Ingénieur, civilingenjör, BAI/MAI) and 5-6 year first degrees (e.g. Ingeniería Civil, Engenharia Civil, Arquitectura in Latin America and Brazil; Mexican licenciaturas are counted as Bachelor).",
+      "counts": {
+        "Bachelor": 1487,
+        "Master": 876,
+        "Sub-degree/Vocational": 575,
+        "Doctoral": 404,
+        "Bachelor with Integrated Master": 331,
+        "CPD/Short course": 107
+      }
+    },
+    "providerType": {
+      "description": "Type of institution, assigned according to its degree-awarding role and status, following the institution categories of the European Tertiary Education Register (ETER; Lepori et al., 2023) extended beyond Europe and beyond higher education.",
+      "categories": {
+        "University": "awards its own degrees up to doctorate",
+        "Technical university": "awards its own degrees up to doctorate, with an engineering or technology focus",
+        "University of applied sciences / polytechnic": "awards its own, mostly professionally oriented degrees without doctoral rights",
+        "Affiliated college": "teaches degree programmes awarded by another (affiliating or validating) university",
+        "Vocational college": "provides sub-degree, short-cycle or vocational qualifications",
+        "Training provider": "provides non-formal training (private companies, standards and professional bodies, public continuing-education agencies)"
+      },
+      "counts": {
+        "University": 1112,
+        "Technical university": 352,
+        "Vocational college": 237,
+        "University of applied sciences / polytechnic": 211,
+        "Affiliated college": 125,
+        "Training provider": 25
+      }
     }
   },
   "provenanceFields": {
